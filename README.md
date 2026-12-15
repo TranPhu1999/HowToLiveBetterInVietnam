@@ -4,7 +4,7 @@
 
 # 高性价比人生指南
 
-**Cẩm nang sống ở Việt Nam (đang Việt hoá).** Bản này dựa trên [《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter) của eternity4719 (giấy phép CC BY 4.0), đang được viết lại cho người sống ở Việt Nam: luật, thủ tục, số liệu và đường dây nóng của Việt Nam. Đã xong: [Chương 1. Đừng chết sớm](book/01-dung-chet-som.md), [Chương 9. Lằn ranh pháp luật người thường hay vấp](book/09-lan-ranh-phap-luat.md), [Chương 2. Đừng chết dần mòn](book/02-dung-chet-dan-mon.md), [Chương 3. Đừng phí sức lực](book/03-dung-phi-suc-luc.md), [Chương 4. Đừng phí thời gian](book/04-dung-phi-thoi-gian.md), [Chương 5. Đừng phí tiền](book/05-dung-phi-tien.md), [Chương 6. Danh sách ngược](book/06-danh-sach-nguoc.md), [Chương 7. Khi không có tiền thì sống thế nào](book/07-khi-khong-co-tien.md), [Chương 8. Đừng tự đẩy mình vào rắc rối](book/08-dung-tu-hai-minh.md). Các chương còn lại vẫn là bản tiếng Trung. Quy ước xem [VIETNAM.md](VIETNAM.md).
+**Cẩm nang sống ở Việt Nam (đang Việt hoá).** Bản này dựa trên [《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter) của eternity4719 (giấy phép CC BY 4.0), đang được viết lại cho người sống ở Việt Nam: luật, thủ tục, số liệu và đường dây nóng của Việt Nam. Đã xong: [Chương 1. Đừng chết sớm](book/01-dung-chet-som.md), [Chương 9. Lằn ranh pháp luật người thường hay vấp](book/09-lan-ranh-phap-luat.md), [Chương 2. Đừng chết dần mòn](book/02-dung-chet-dan-mon.md), [Chương 3. Đừng phí sức lực](book/03-dung-phi-suc-luc.md), [Chương 4. Đừng phí thời gian](book/04-dung-phi-thoi-gian.md), [Chương 5. Đừng phí tiền](book/05-dung-phi-tien.md), [Chương 6. Danh sách ngược](book/06-danh-sach-nguoc.md), [Chương 7. Khi không có tiền thì sống thế nào](book/07-khi-khong-co-tien.md), [Chương 8. Đừng tự đẩy mình vào rắc rối](book/08-dung-tu-hai-minh.md), [Chương 34. Thuốc trong nhà](book/34-thuoc-trong-nha.md). Các chương còn lại vẫn là bản tiếng Trung. Quy ước xem [VIETNAM.md](VIETNAM.md).
 
 讲怎么活得久、怎么少生病，出了意外怎么救。讲怎么少花冤枉钱，哪些事会让人被骗、摊上官司。讲没工作没钱时能去领什么，开店、开公司、做网站要办什么手续。也讲恋爱结婚生孩子、出国和学手艺。法律、医保、社保这些制度上的内容，按中国大陆的现行规定写。<br>
 790 条建议，每条写明花掉什么、换回什么、证据有多硬，来源只引期刊论文和官方文件，少数官方不公开的案件引署名的原创新闻报道并附网页存档。
@@ -109,7 +109,7 @@ AI 助手 skill 支持 Claude Code 和 Codex。装上后直接问「替朋友担
 | 十八岁之后除了读书和打工还有哪几条路，各自的门槛是什么？ | [31. 十八岁之后有哪几条路](book/31-十八岁之后有哪几条路.md) |
 | 出国留学，签证身份怎么才算没断，回国这张文凭认不认？ | [32. 出国留学：身份、打工、保险和回国认证](book/32-出国留学.md) |
 | 自己或者家人残疾了，先防住哪些并发症，能申请哪些补贴，上学就业和监护怎么办？ | [33. 残疾之后怎么活](book/33-残疾之后怎么活.md) |
-| 感冒药、退烧药、胃药自己买来吃，哪些不能一起吃，孩子、孕妇和老人要避开哪些？ | [34. 家里的常备药别吃出事](book/34-家里的常备药别吃出事.md) |
+| Tự mua thuốc cảm, thuốc hạ sốt, thuốc dạ dày về uống thì thuốc nào không được uống chung; trẻ em, bà bầu, người già cần tránh thuốc gì? | [34. Thuốc trong nhà: dùng sao cho khỏi gặp chuyện](book/34-thuoc-trong-nha.md) |
 | 暴雨、热浪、大停电、地震、海啸、空难、核事故这类大灾难，值得花多少钱准备，碰上了先做什么？ | [35. 大灾难：准备到什么程度划算](book/35-大灾难.md) |
 
 ## 怎么读
@@ -305,7 +305,7 @@ A 级只说明「有具体数字、出处可核」，不说明这个数字一定
 31. [十八岁之后有哪几条路](book/31-十八岁之后有哪几条路.md)：十二条路的法定门槛；当兵（兵役登记、义务兵两年、拒服兵役的联合惩戒、学费补偿与升学、安置与 30 日报到、退役金与工龄税收）；基层服务项目的定向考录；特岗教师期满入编；消防员与军队文职；自考、成人高考与开放大学；公费师范生与定向医学生的 6 年履约；出国打工找什么样的公司；在家给境外公司远程干活的个税与收汇；创业担保贷款；灵活就业的社保；骑手的职业伤害保障、毕业两年内考公先查应届生认定。口径：金钱/时间，拒服兵役那条兼及人身自由。
 32. [出国留学：身份、打工、保险和回国认证](book/32-出国留学.md)：交学费前查认证院校名单；美国 F-1「最长四年、读完 30 天内走」的新规被法院暂停，眼下仍是读完为止与 60 天宽限期；美加英澳四国的打工时数上限；按国家、工作类型和在读状态核对打工资格；搬家 10 日内报备；教育部留学预警；澳大利亚 OSHC 不能断；英国医疗附加费；留服认证的 10 到 20 个工作日；被加强审查的院校名单、美国 OPT 失业天数上限、加拿大省级证明信。口径：金钱/人身自由。
 33. [残疾之后怎么活](book/33-残疾之后怎么活.md)：自主神经反射异常的现场三步、致残后十年的自杀窗口、精神障碍住院的自愿原则与两种例外、照护者自己的死亡风险、轮椅减压坐垫、治愈系骗局、办证之后该问全的六项待遇、长期护理保险不只给老人、0—6 岁康复救助、家庭无障碍改造补贴、按比例就业与残保金、个税减征、导盲犬与免费乘车、高考合理便利、学校不得拒收与送教上门、C5 驾照、康复机构怎么挑、助听器、行为能力认定与监护、脊髓损伤后别长期插着尿管。口径：死亡率/金钱/时间/人身自由。
-34. [家里的常备药别吃出事](book/34-家里的常备药别吃出事.md)：对乙酰氨基酚别吃重复、孩子退烧不用阿司匹林尼美舒利安乃近、布洛芬伤胃的高危人群、2 岁以下不自己喂复方感冒药、怀孕 20 周后不自己吃布洛芬、奥美拉唑自己吃最多 7 天、感冒不要抗生素、腹泻先补液与孩子不给止泻药、止痛药吃多了反而头痛、过期药和剩药投有害垃圾、头孢甲硝唑期间和停药后 7 天不喝酒、吃了犯困的感冒药抗过敏药别开车、吃降脂药降压药的看说明书别吃西柚和柚子、肾不好的人别自己长期吃布洛芬这类止痛药也别吃杨桃。口径：死亡率。
+34. [Thuốc trong nhà: dùng sao cho khỏi gặp chuyện](book/34-thuoc-trong-nha.md): paracetamol uống trùng, trẻ sốt không dùng aspirin, nimesulide, analgin, nhóm ibuprofen và xuất huyết dạ dày, trẻ dưới 2 tuổi và thuốc ho cảm, mang thai từ tuần 20, omeprazole tự mua, cảm lạnh không cần kháng sinh, tiêu chảy uống oresol, đau đầu do lạm dụng thuốc, dọn tủ thuốc, kháng sinh và rượu, thuốc chống dị ứng và lái xe, bưởi chùm và thuốc, bệnh thận và thuốc giảm đau, khế. Thước đo: tỷ lệ tử vong và biến cố sức khỏe.
 35. [大灾难：准备到什么程度划算](book/35-大灾难.md)：暴雨天别进积水的下穿隧道与车熄火马上下车、暴雨预警升级后别下地库与地下进水往地面走、山洪往两侧高处跑别回去、热浪天每天联系老人开空调别只靠电扇、停电时别在屋里用发电机和炭火、坐飞机数清离出口几排撤离不拿行李、海边感到地震不等警报往高处跑、核事故警报后进楼中间或地下室待一天以上、被埋在废墟里敲击发信号保存体力。囤装备的账见第 6 节。口径：死亡率。
 
 「不要早死」「不要浪费时间」这类节标题说的是这一节想防住的结果，条目本身要做还是别做，以条目标题为准。长文另见 [docs/家庭应急装备清单.md](docs/家庭应急装备清单.md)、[docs/做平台要办哪些证.md](docs/做平台要办哪些证.md)、[docs/结婚划不划算.md](docs/结婚划不划算.md) 、[docs/遇到陌生人出事该不该停.md](docs/遇到陌生人出事该不该停.md)、[docs/生物钟和夜班.md](docs/生物钟和夜班.md)，以及四份按时间排的场景清单：[docs/被裁了之后先做什么.md](docs/被裁了之后先做什么.md)、[docs/孩子出生前后要办的事.md](docs/孩子出生前后要办的事.md)、[docs/刚确诊慢性病之后.md](docs/刚确诊慢性病之后.md) 和 [docs/换工作、换城市之前.md](docs/换工作、换城市之前.md)。每条来源的核实过程记录在 [docs/核实记录](docs/核实记录/)。
