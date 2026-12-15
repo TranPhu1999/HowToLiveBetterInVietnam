@@ -26,7 +26,7 @@ description: 用《高性价比人生指南》(github.com/eternity4719/HowToLive
 
 **随包自带**：这份 SKILL.md 旁边有 `references/book/`，正文根目录就是 `references/`，不用联网。下面说的 `README.md` 是 `references/README.md`，不是包根上那份安装说明。`references/VERSION.txt` 写着这份正文是哪天打的包，答复里涉及金额、时限、名单时把这个日期带上。
 
-**本地仓库**：当前目录或上级目录里有 `README.md` 和 `book/01-不要早死.md`，正文根目录就是它，直接读。
+**本地仓库**：当前目录或上级目录里有 `README.md` 和 `book/01-dung-chet-som.md`，正文根目录就是它，直接读。
 
 **远程**：都没有就现取。浅克隆一次最省事，后面所有命令都能照常用：
 
