@@ -252,3 +252,7 @@ Mức lợi ích "lớn" là đánh giá dựa trên hậu quả (cháy nổ ch�
 - Điện giật khi ngập lụt.
 
 Dại đã có ở Chương 13, không đề xuất.
+
+## Bổ sung (2026-12-15)
+
+- Mục 10: Nghị định 238/2026/NĐ-CP, Công báo số 391 ngày 13/7/2026, <https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/13/469913-1783914973_v1_1783915444_signed.pdf>. Điều 2: "1. Bổ sung khoản 1a vào trước khoản 1 như sau: \"1a. Phạt cảnh cáo đối với người điều khiển xe ô tô thực hiện hành vi chở trẻ em dưới 10 tuổi và chiều cao dưới 1,35 mét trên xe mà không sử dụng thiết bị an toàn phù hợp cho trẻ em theo quy định (trừ xe ô tô kinh doanh vận tải hành khách).\" 2. Sửa đổi, bổ sung điểm m khoản 3 như sau: \"m) Chở trẻ em dưới 10 tuổi và chiều cao dưới 1,35 mét trên xe ô tô ngồi cùng hàng ghế với người lái xe (trừ xe ô tô chỉ có một hàng ghế);\"". Điều 20 khoản 1: "Nghị định này có hiệu lực thi hành từ ngày 15 tháng 8 năm 2026." Gemini tra, Claude đối chiếu PDF.
