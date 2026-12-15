@@ -39,9 +39,9 @@ function parseSection(file) {
       for (const kv of tag[1].split(/\s+/)) { const [k, v] = kv.split('='); e[k] = v; }
       continue;
     }
-    const grade = line.match(/^- 证据等级：\s*([ABC])/);
+    const grade = line.match(/^- (?:证据等级：|Mức bằng chứng:)\s*([ABC])/);
     if (grade) e.grade = grade[1];
-    if (/^- 备注：争议/.test(line)) e.dispute = true;
+    if (/^- (?:备注：争议|Ghi chú: Tranh cãi)/.test(line)) e.dispute = true;
   }
   return { file, sec: head[1], name: head[2].trim(), entries };
 }

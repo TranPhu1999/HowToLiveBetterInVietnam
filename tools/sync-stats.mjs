@@ -50,11 +50,11 @@ const badWho = [];
 for (const f of bookFiles) {
   for (const line of read(join('book', f)).split(/\r?\n/)) {
     if (line.startsWith('### ')) entries++;
-    const g = line.match(/^- 证据等级：([ABC])/);
+    const g = line.match(/^- (?:证据等级：|Mức bằng chứng:\s*)([ABC])/);
     if (g) grade[g[1]]++;
-    if (line.startsWith('- 备注：争议')) dispute++;
-    if (/待核实|TODO/.test(line)) todo++;
-    if (/^- (来源|备注)：/.test(line)) links += (line.match(/https?:\/\//g) ?? []).length;
+    if ((line.startsWith('- 备注：争议') || line.startsWith('- Ghi chú: Tranh cãi'))) dispute++;
+    if (/待核实|TODO|cần kiểm(?! tra)/i.test(line)) todo++;
+    if (/^- (?:(?:来源|备注)：|(?:Nguồn|Ghi chú):)/.test(line)) links += (line.match(/https?:\/\//g) ?? []).length;
     const t = line.match(/<!--\s*成本标签:\s*钱=(\S+)\s+时间=(\S+)\s+毅力=(\S+)\s+收益=(\S+)\s+口径=/);
     if (t) ratio[ratioOf(W.money[t[1]] + W.time[t[2]] + W.will[t[3]], t[4])]++;
     const w = line.match(/<!--\s*成本标签:.*\s人群=(\S+)/);
