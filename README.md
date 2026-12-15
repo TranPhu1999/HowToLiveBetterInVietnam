@@ -4,7 +4,7 @@
 
 # 高性价比人生指南
 
-**Cẩm nang sống ở Việt Nam (đang Việt hoá).** Bản này dựa trên [《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter) của eternity4719 (giấy phép CC BY 4.0), đang được viết lại cho người sống ở Việt Nam: luật, thủ tục, số liệu và đường dây nóng của Việt Nam. Đã xong: [Chương 1. Đừng chết sớm](book/01-dung-chet-som.md), [Chương 9. Lằn ranh pháp luật người thường hay vấp](book/09-lan-ranh-phap-luat.md), [Chương 4. Đừng phí thời gian](book/04-dung-phi-thoi-gian.md). Các chương còn lại vẫn là bản tiếng Trung. Quy ước xem [VIETNAM.md](VIETNAM.md).
+**Cẩm nang sống ở Việt Nam (đang Việt hoá).** Bản này dựa trên [《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter) của eternity4719 (giấy phép CC BY 4.0), đang được viết lại cho người sống ở Việt Nam: luật, thủ tục, số liệu và đường dây nóng của Việt Nam. Đã xong: [Chương 1. Đừng chết sớm](book/01-dung-chet-som.md), [Chương 9. Lằn ranh pháp luật người thường hay vấp](book/09-lan-ranh-phap-luat.md), [Chương 3. Đừng phí sức lực](book/03-dung-phi-suc-luc.md), [Chương 4. Đừng phí thời gian](book/04-dung-phi-thoi-gian.md). Các chương còn lại vẫn là bản tiếng Trung. Quy ước xem [VIETNAM.md](VIETNAM.md).
 
 讲怎么活得久、怎么少生病，出了意外怎么救。讲怎么少花冤枉钱，哪些事会让人被骗、摊上官司。讲没工作没钱时能去领什么，开店、开公司、做网站要办什么手续。也讲恋爱结婚生孩子、出国和学手艺。法律、医保、社保这些制度上的内容，按中国大陆的现行规定写。<br>
 790 条建议，每条写明花掉什么、换回什么、证据有多硬，来源只引期刊论文和官方文件，少数官方不公开的案件引署名的原创新闻报道并附网页存档。
@@ -78,7 +78,7 @@ AI 助手 skill 支持 Claude Code 和 Codex。装上后直接问「替朋友担
 | --- | --- |
 | Những việc gần như không tốn tiền mà giảm rõ nguy cơ chết sớm là gì? | [1. Đừng chết sớm](book/01-dung-chet-som.md) |
 | 抽烟、喝酒、久坐、熬夜到底折寿多少，烟和酒具体怎么戒，家常食用油怎么选怎么用？ | [2. 不要慢慢死](book/02-不要慢慢死.md) |
-| 每天精力不够用、总被打断，怎么改？ | [3. 不要浪费精力](book/03-不要浪费精力.md) |
+| Ngày nào cũng thấy cạn sức, cứ bị cắt ngang, sửa thế nào? | [3. Đừng phí sức lực](book/03-dung-phi-suc-luc.md) |
 | Thời gian đi đâu hết, làm sao bớt việc vô ích, chữa trì hoãn thế nào? | [4. Đừng phí thời gian](book/04-dung-phi-thoi-gian.md) |
 | 攒下的钱该怎么放，才不被利息、费率和骗局吃掉，买车怎么不被坑？ | [5. 不要浪费钱](book/05-不要浪费钱.md) |
 | 哪些保健品、体检套餐、智商税可以直接不买？ | [6. 反面清单](book/06-反面清单.md) |
@@ -274,7 +274,7 @@ A 级只说明「有具体数字、出处可核」，不说明这个数字一定
 
 1. [Đừng chết sớm](book/01-dung-chet-som.md): tai nạn giao thông, cháy nổ và gas, ngộ độc (rượu pha methanol, nấm, tiết canh), vắc xin, sàng lọc ung thư, sốt xuất huyết, lao, khủng hoảng tâm lý và ý nghĩ tự tử, di chứng sau khi được cứu sống
 2. [不要慢慢死](book/02-不要慢慢死.md)：烟酒、运动、睡眠、饮食（低钠盐、坚果、全谷物、加工肉、散装自榨花生油、植物油代替猪油）、久坐，以及戒烟戒酒的具体办法（戒烟药、戒烟日、戒烟门诊与热线、电子烟、酒精戒断不能自己硬扛）、午睡时长、熬夜之后怎么补、上夜班的年数账、做饭开抽油烟机、绝经前后潮热去评估激素治疗、养狗和寿命的账、定期查血脂、查出糖尿病前期靠少吃多动往后推、发霉的花生玉米坚果整包扔、别吃淡水鱼做的鱼生。口径：总死亡率 或特定死因。长文见 [docs/生物钟和夜班.md](docs/生物钟和夜班.md)。
-3. [不要浪费精力](book/03-不要浪费精力.md)：睡眠、打断、多任务、人际负债、和机构打交道时该有的预期、痛经别硬扛、长期失眠先做认知行为治疗、打鼾憋气去查睡眠呼吸暂停。口径：精力/时间。
+3. [Đừng phí sức lực](book/03-dung-phi-suc-luc.md): giấc ngủ, bị cắt ngang, làm nhiều việc cùng lúc, nợ quan hệ, mạng xã hội, giận dữ và tâm trạng sa sút, khi làm việc với cơ quan nên trông đợi điều gì, đau bụng kinh đừng cố chịu, mất ngủ kéo dài thì làm liệu pháp nhận thức hành vi, ngáy và ngừng thở khi ngủ thì đi đo giấc ngủ. Thước đo: sức lực và thời gian.
 4. [Đừng phí thời gian](book/04-dung-phi-thoi-gian.md): việc không sinh lợi, chi phí chìm, ước tính thời gian, họp, trì hoãn (né cảm giác khó chịu, đổi môi trường, đặt cược tiền, thói quen mất bao lâu, tài liệu tự giúp), thuê người làm việc nhà, video ngắn, đi làm xa. Thước đo: thời gian.
 5. [不要浪费钱](book/05-不要浪费钱.md)：订阅、彩票、利息与借钱先换成年化利率、保险、基金费率、个人养老金、车险、预付款、直播带货、医保个人账户、孩子被骗与充值退款、手串名表潮玩不按投资算、珠宝玉石的检测报告怎么核、盲盒抽卡、想买海外资产走哪条合法渠道，节末六条讲保险：只给扛不住的损失买、挣钱的人先买定期寿险、犹豫期退保、银行柜台别把保险当存款、别找代理退保、受益人和理赔时效；然后是别买虚拟货币，买币的交易不受法律保护，亏了要不回来；然后是没单位的人自己交职工养老保险怎么算账：按最低档交、先把年限交够最划算，按最低档也要领约 10 年才回本；节末三条讲买车：新车三包什么时候能换车退车，在车商那里买二手车被隐瞒事故、泡水怎么要退车和三倍赔偿，4S 店的金融服务费和捆绑保险、上牌不用交、跟团被带进购物店 30 天内找旅行社退货。口径：金钱。
 6. [反面清单](book/06-反面清单.md)：看起来性价比高但其实不高的东西，含「意志力会用完」这个说法，靠学搬运姿势防腰痛，骨折之后猛补钙、喝骨头汤，靠 AI 聊天机器人自己判断病情和法律问题，以及「人随时会死，早点把钱花完」这个说法、中老年膝盖退化疼别做关节镜清理、别靠褪黑素治长期失眠、感冒别要求输液。
