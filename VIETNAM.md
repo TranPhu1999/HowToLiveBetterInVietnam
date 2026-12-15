@@ -9,7 +9,8 @@ File này ghi các quyết định khi chuyển cuốn sách sang bối cảnh V
 | 1 | Viết bằng tiếng Việt | Tools kiểm tra (check-refs, check-plain, split rules) dựa trên chữ Hán, sẽ viết lại ở giai đoạn sau |
 | 2 | Ghi đè `book/`, repo riêng | Không merge ngược về repo tiếng Trung |
 | 3 | Mục chỉ có ở Trung Quốc: thay bằng thứ tương đương ở Việt Nam, không có thì xoá | Lý do xoá ghi trong file kiểm chứng |
-| 4 | Pilot chương 1 và chương 9 trước, duyệt xong mới làm 33 chương còn lại | |
+| 4 | Pilot chương 1 và chương 9 trước, duyệt xong mới làm 33 chương còn lại | Pilot đã duyệt 2026-12-15 |
+| 5 | Làm tiếp 33 chương còn lại và dịch giao diện (index.html, selfcheck.html, README) sang tiếng Việt | 2026-12-15 |
 
 ## Quyết định nhỏ (tự quyết, dễ đổi lại)
 
@@ -62,10 +63,59 @@ Ngưỡng tiền trong tag `钱`: `0` = không tốn hoặc tiết kiệm đư�
 - Báo chí: chỉ bài gốc có ký tên phóng viên (VnExpress, Tuổi Trẻ, Thanh Niên, Nhân Dân, VTV...), đủ 5 điều kiện trong CLAUDE.md, kèm link web.archive.org.
 - Văn bản thay đổi nhanh. Luôn kiểm tra tình trạng hiệu lực tại thời điểm viết. Các thay đổi lớn đã biết (cần tự kiểm lại): Bộ luật Hình sự sửa đổi 2025; Luật Trật tự, an toàn giao thông đường bộ 2024 và Nghị định 168/2024/NĐ-CP; Luật Bảo hiểm xã hội 2024; chính quyền địa phương hai cấp từ 1/7/2025 (bỏ cấp huyện, còn 34 tỉnh thành); sáp nhập bộ ngành năm 2025.
 
+## Quy trình cho 33 chương còn lại
+
+- Mỗi chương (hoặc mỗi phần chương, khoảng 15 mục) giao cho một tác tử con. Tác tử viết bản nháp vào `drafts/NN-pK.md` (thư mục `drafts/` không đưa lên git, không deploy) và ghi kiểm chứng vào `docs/kiem-chung/chNN-K.md`. Người điều phối ghép bản nháp thành `book/NN-<slug>.md`, đánh lại số, xoá file tiếng Trung cũ, sửa README.
+- Trong bản nháp, tiêu đề mục giữ **số gốc** của bản tiếng Trung: `### 12. ...`. Mục mới đánh `### MỚI-1. ...`, `### MỚI-2. ...`. Mục bị xoá thì bỏ khỏi bản nháp và ghi lý do trong file kiểm chứng.
+- Tham chiếu trong bản nháp viết bằng ngoặc vuông kép để người điều phối thay số tự động:
+  - Cùng chương: `xem mục [[12]] (từ khoá)`, số là số gốc.
+  - Chương khác chưa Việt hoá xong: `xem Chương 5, mục [[5:12]] (từ khoá)`, số là số gốc của chương 5.
+  - Chương 1 và 9 đã xong: viết thẳng số hiện tại, không dùng ngoặc: `xem Chương 1, mục 25 (ý nghĩ tự tử)`.
+- Nghiên cứu y học quốc tế đã kiểm ở dự án gốc thì giữ nguyên số liệu, không mở lại từng bài. Phần phải kiểm mới: luật, thủ tục, đường dây nóng, giá, số liệu Việt Nam.
+- Đoạn mở đầu chương do tác tử phần 1 viết. Phần điều hướng theo nhóm (chương từ 20 mục) do người điều phối viết sau khi ghép.
+
+### Tên file các chương
+
+| Chương | File |
+|---|---|
+| 2 | `02-dung-chet-dan-mon.md` |
+| 3 | `03-dung-phi-suc-luc.md` |
+| 4 | `04-dung-phi-thoi-gian.md` |
+| 5 | `05-dung-phi-tien.md` |
+| 6 | `06-danh-sach-nguoc.md` |
+| 7 | `07-khi-khong-co-tien.md` |
+| 8 | `08-dung-tu-hai-minh.md` |
+| 10 | `10-yeu-va-cuoi.md` |
+| 11 | `11-lan-ranh-cho-dan-cong-nghe.md` |
+| 12 | `12-khoi-nghiep-kinh-doanh.md` |
+| 13 | `13-tinh-huong-khan-cap.md` |
+| 14 | `14-tai-khoan-va-bao-mat.md` |
+| 15 | `15-thue-nha-mua-nha.md` |
+| 16 | `16-song-voi-benh-man-tinh.md` |
+| 17 | `17-nha-co-nguoi-gia.md` |
+| 18 | `18-nuoi-con-co-dang.md` |
+| 19 | `19-di-lam-nghi-viec-tai-nan-lao-dong.md` |
+| 20 | `20-cham-tre-so-sinh.md` |
+| 21 | `21-ra-nuoc-ngoai-du-lich.md` |
+| 22 | `22-thu-gian.md` |
+| 23 | `23-hoc-ky-nang-gi.md` |
+| 24 | `24-di-kham-benh.md` |
+| 25 | `25-khi-nguoi-than-qua-doi.md` |
+| 26 | `26-lam-website-nen-tang.md` |
+| 27 | `27-mang-thai-va-sinh-con.md` |
+| 28 | `28-lam-dep-dung-hai-than.md` |
+| 29 | `29-sau-cu-soc-lon.md` |
+| 30 | `30-con-di-hoc.md` |
+| 31 | `31-sau-18-tuoi.md` |
+| 32 | `32-du-hoc.md` |
+| 33 | `33-song-sau-khi-khuyet-tat.md` |
+| 34 | `34-thuoc-trong-nha.md` |
+| 35 | `35-tham-hoa-lon.md` |
+
 ## Tiến độ
 
 | Chương | Trạng thái |
 |---|---|
-| 1. Đừng chết sớm | pilot |
-| 9. Lằn ranh pháp luật người thường hay vấp | pilot |
-| Còn lại | chờ duyệt pilot |
+| 1. Đừng chết sớm | đã duyệt |
+| 9. Lằn ranh pháp luật người thường hay vấp | đã duyệt |
+| Còn lại | đang làm |
