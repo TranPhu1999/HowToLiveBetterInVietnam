@@ -35,6 +35,8 @@ File này ghi các quyết định khi chuyển cuốn sách sang bối cảnh V
 
 Đầu file chương: `[← Về mục lục](../README.md)`, dòng trống, `# N. Tên chương`.
 
+Ngưỡng tiền cho `收益` khi thước đo là tiền (quy đổi từ ngưỡng của CLAUDE.md, cũng là chú giải trên trang tra cứu): `大` = hàng chục triệu đồng; `中` = một đến vài triệu đồng; `小` = vài trăm nghìn đồng.
+
 Ngưỡng tiền trong tag `钱`: `0` = không tốn hoặc tiết kiệm được; `少` = vài chục nghìn đến vài trăm nghìn đồng, hoặc dưới khoảng 500 nghìn đồng/tháng; `多` = từ vài triệu đồng trở lên hoặc chi lâu dài đáng kể. Các khoá khác giữ nghĩa như CLAUDE.md.
 
 ## Cách viết

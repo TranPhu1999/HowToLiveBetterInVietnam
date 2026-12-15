@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="vi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>生活自查 · 高性价比人生指南</title>
-<meta name="description" content="回答一组是否题，看看书里哪些事你还没做到：哪一块漏得最多、先做哪几件、哪些一次办完就行。每条单独给出证据和出处，不汇总成「少活几年」。">
+<title>Tự kiểm tra cuộc sống · Cẩm nang sống ở Việt Nam</title>
+<meta name="description" content="Trả lời một loạt câu có/không để xem trong sách còn việc gì bạn chưa làm: mảng nào bỏ sót nhiều nhất, nên làm việc nào trước, việc nào làm một lần là xong. Mỗi mục có bằng chứng và nguồn riêng, không gộp thành «sống ngắn đi mấy năm».">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233451b2'/%3E%3Cpath d='M17 33l10 11 20-24' fill='none' stroke='white' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <script>(function(){try{var s=localStorage.getItem('theme');var d=s?s==='dark':matchMedia('(prefers-color-scheme: dark)').matches;if(d)document.documentElement.classList.add('dark')}catch(e){}})();</script>
 <style>
@@ -128,37 +128,37 @@ html.dark .btn{color:#1b1b1f}
 </head>
 <body>
 <header class="nav">
-  <a class="title" href="./">高性价比人生指南</a>
+  <a class="title" href="./">Cẩm nang sống ở Việt Nam</a>
   <span class="sp"></span>
-  <a class="back" href="./">回检索页</a>
+  <a class="back" href="./">Về trang tra cứu</a>
 </header>
 <main class="wrap">
-  <div id="status">正在读取正文 …</div>
+  <div id="status">Đang tải nội dung …</div>
 
   <section id="ask" hidden>
-    <h1>生活自查</h1>
-    <p class="lead">回答下面的问题，看看书里哪些事你还没做到。结果会告诉你哪一块漏得最多、先做哪几件、哪些一次办完就行。每条单独给出证据和出处，不汇总成一个分数。</p>
+    <h1>Tự kiểm tra cuộc sống</h1>
+    <p class="lead">Trả lời các câu hỏi dưới đây để xem trong sách còn việc gì bạn chưa làm. Kết quả cho biết mảng nào bỏ sót nhiều nhất, nên làm việc nào trước, việc nào làm một lần là xong. Mỗi mục có bằng chứng và nguồn riêng, không gộp thành một điểm số.</p><p class="lead">Các chương đang được Việt hoá nên tạm thời câu hỏi còn là tiếng Trung, và chương nào đã dịch xong thì câu hỏi của chương đó tạm chưa hiện.</p>
     <div id="qs"><div id="profile-qs"></div><div id="topic-qs"></div></div>
     <div class="bar">
       <span class="prog" id="prog"></span>
-      <button class="btn ghost" id="reset" type="button">清空</button>
-      <button class="btn" id="go" type="button">看结果</button>
+      <button class="btn ghost" id="reset" type="button">Xoá hết</button>
+      <button class="btn" id="go" type="button">Xem kết quả</button>
     </div>
   </section>
 
   <section id="out" hidden>
-    <h1>自查结果</h1>
+    <h1>Kết quả tự kiểm tra</h1>
     <p class="verdict" id="verdict"></p>
     <div class="sum" id="sum"></div>
-    <h2>哪一块漏得最多<small>按做到的比例从低到高排</small></h2>
+    <h2>Mảng nào bỏ sót nhiều nhất<small>xếp theo tỷ lệ đã làm được, từ thấp đến cao</small></h2>
     <div id="bars"></div>
     <div id="todo"></div>
-    <div class="note"><b>为什么不算「少活几年」：</b>每条的数字来自不同研究、不同人群，而且抽烟、不运动、睡得差这些习惯常常一起出现。把各条的风险乘到一起会重复计算，算出来的年数会偏大，偏多少也说不清。所以每条只给它自己那份证据。</div>
-    <h2 id="done-h">已经做到的</h2>
+    <div class="note"><b>Vì sao không tính «sống ngắn đi mấy năm»:</b> con số của mỗi mục đến từ những nghiên cứu khác nhau, trên những nhóm người khác nhau. Các thói quen như hút thuốc, ít vận động, ngủ kém lại thường đi cùng nhau. Nhân rủi ro của các mục với nhau sẽ tính trùng, số năm ra sẽ cao hơn thực tế mà không biết cao hơn bao nhiêu. Vì vậy mỗi mục chỉ đưa ra bằng chứng của riêng nó.</div>
+    <h2 id="done-h">Những việc đã làm được</h2>
     <ul class="done-list" id="done"></ul>
     <div class="bar">
-      <span class="prog">答案只存在你这台设备的浏览器里。</span>
-      <button class="btn ghost" id="back" type="button">改答案</button>
+      <span class="prog">Câu trả lời chỉ lưu trong trình duyệt trên máy này của bạn.</span>
+      <button class="btn ghost" id="back" type="button">Sửa câu trả lời</button>
     </div>
   </section>
 </main>
@@ -168,9 +168,9 @@ html.dark .btn{color:#1b1b1f}
    找不到就在控制台报错并跳过这题。
    when(p) 按基本情况决定这题问不问；also 是没做到时顺带列出的相关条目。 */
 const PROFILE = [
-  {id:'ageYears', text:'你的周岁年龄', type:'number'},
-  {id:'sex', text:'你的性别', opts:[['m','男'],['f','女']]},
-  {id:'kid', text:'家里有 4 岁以下的孩子吗', opts:[['y','有'],['n','没有']]},
+  {id:'ageYears', text:'Tuổi của bạn (tính tròn năm)', type:'number'},
+  {id:'sex', text:'Giới tính của bạn', opts:[['m','Nam'],['f','Nữ']]},
+  {id:'kid', text:'Nhà có con dưới 4 tuổi không', opts:[['y','Có'],['n','Không']]},
 ];
 const validAge = age => age !== undefined && age !== null && String(age).trim() !== ''
   && Number.isInteger(Number(age)) && Number(age) >= 0 && Number(age) <= 120;
@@ -277,6 +277,10 @@ const GROUPS = [
   ]},
 ];
 const MODS = ['身体', '急救常识', '精力', '钱', '账号与防骗'];
+// 模块名只管显示：键是题目表里的 mod 值（也存进 localStorage），值是给读者看的越南语
+const MOD_LABEL = {'身体':'Cơ thể', '急救常识':'Sơ cứu', '精力':'Sức lực', '钱':'Tiền', '账号与防骗':'Tài khoản và chống lừa đảo'};
+const RATIO_LABEL = {'极高':'rất cao','高':'cao','一般':'bình thường'}, LEVEL_LABEL = {'大':'lớn','中':'vừa','小':'nhỏ'};
+const LENS_LABEL = {'死亡率':'tuổi thọ','金钱':'tiền','时间':'thời gian, sức lực','自由':'tự do bản thân'};
 const modOn = m => ans['mod:' + m] !== 'off';
 
 /* 解析：和 index.html 的 parseReadme 同一套格式，只取这里用得到的字段 */
@@ -291,16 +295,16 @@ function parse(md){
     if ((m = /^\x3c!--\s*成本标签:\s*(.*?)\s*-->/.exec(line))){
       for (const kv of m[1].split(/\s+/)){ const [k,v] = kv.split('='); const p = {'钱':'money','时间':'time','毅力':'will','收益':'level','口径':'lens'}[k]; if (p) e[p] = v; }
     }
-    else if ((m = /^- 说人话：(.*)$/.exec(line))) e.human = m[1];
-    else if ((m = /^- 成本：(.*)$/.exec(line))) e.cost = m[1];
-    else if ((m = /^- 证据等级：\s*([ABC])/.exec(line))) e.grade = m[1];
-    else if ((m = /^- 备注：(.*)$/.exec(line))) e.note = m[1];
+    else if ((m = /^- (?:说人话：|Nói dễ hiểu: ?)(.*)$/.exec(line))) e.human = m[1];
+    else if ((m = /^- (?:成本：|Chi phí: ?)(.*)$/.exec(line))) e.cost = m[1];
+    else if ((m = /^- (?:证据等级：|Mức bằng chứng:)\s*([ABC])/.exec(line))) e.grade = m[1];
+    else if ((m = /^- (?:备注：|Ghi chú: ?)(.*)$/.exec(line))) e.note = m[1];
   }
   for (const x of out){
     x.cs = (COST_W.money[x.money] ?? 0) + (COST_W.time[x.time] ?? 0) + (COST_W.will[x.will] ?? 0);
     x.ratio = x.level === '大' ? (x.cs === 0 ? '极高' : (x.cs <= 2 ? '高' : '一般'))
             : x.level === '中' ? (x.cs === 0 ? '高' : '一般') : '一般';
-    x.dispute = /^争议/.test(x.note);
+    x.dispute = /^(?:争议|Tranh cãi)/.test(x.note);
   }
   return out;
 }
@@ -331,19 +335,19 @@ function seg(name, opts, cur){
   return `<div class="seg" role="group">` + opts.map(([v, t, cls]) =>
     `<button type="button" data-k="${esc(name)}" data-v="${v}" class="${cls||''}" aria-pressed="${cur === v}">${t}</button>`).join('') + `</div>`;
 }
-const YN = [['y','做到了','yes'],['n','没做到','no'],['s','跳过']];
+const YN = [['y','Đã làm','yes'],['n','Chưa làm','no'],['s','Bỏ qua']];
 
 function renderAsk(updateProfile = true){
   const p = profile();
-  let h = `<h2 style="border-top:0;padding-top:0;margin-top:0">基本情况<small>决定问哪些题</small></h2>`;
+  let h = `<h2 style="border-top:0;padding-top:0;margin-top:0">Thông tin cơ bản<small>để chọn những câu cần hỏi</small></h2>`;
   for (const f of PROFILE) {
     const control = f.type === 'number'
       ? `<input class="profile-age" id="profile-age" type="number" inputmode="numeric" min="0" max="120" step="1" data-k="p:${f.id}" aria-label="${f.text}" value="${esc(String(ans['p:'+f.id] ?? ''))}">`
       : seg('p:'+f.id, f.opts, ans['p:'+f.id]);
     h += `<div class="q"><div class="txt">${f.text}</div>${control}</div>`;
   }
-  h += `<div class="q"><div class="txt">想查哪几块<small>点一下取消，不查的整块不出题</small></div><div class="mods">`
-    + MODS.map(m => `<button type="button" data-mod="${m}" aria-pressed="${modOn(m)}">${m}</button>`).join('') + `</div></div>`;
+  h += `<div class="q"><div class="txt">Muốn kiểm tra những mảng nào<small>bấm để bỏ chọn; mảng nào bỏ chọn thì không hỏi</small></div><div class="mods">`
+    + MODS.map(m => `<button type="button" data-mod="${m}" aria-pressed="${modOn(m)}">${MOD_LABEL[m] || m}</button>`).join('') + `</div></div>`;
   if (updateProfile) document.getElementById('profile-qs').innerHTML = h;
   h = '';
   for (const g of GROUPS){
@@ -354,28 +358,28 @@ function renderAsk(updateProfile = true){
   }
   document.getElementById('topic-qs').innerHTML = h;
   const qs = activeQs(), n = qs.filter(q => ans[qid(q)]).length;
-  document.getElementById('prog').textContent = profileDone() ? `已答 ${n} / ${qs.length} 题` : '先填基本情况';
+  document.getElementById('prog').textContent = profileDone() ? `Đã trả lời ${n} / ${qs.length} câu` : 'Hãy điền thông tin cơ bản trước';
 }
 
 const RANK = {'极高':0,'高':1,'一般':2}, LV = {'大':0,'中':1,'小':2}, GR = {A:0,B:1,C:2};
 function card(e, also){
   const r = {'极高':'r3','高':'r2','一般':'r1'}[e.ratio];
-  const lens = e.lens ? `<span class="badge plain">口径 ${e.lens}</span>` : '';
-  const alsoH = also.length ? `<div class="also">相关做法：` + also.map(a =>
-    `<a href="./#e-${a.sec}-${a.n}">${esc(plain(a.title))}</a>`).join('；') + `</div>` : '';
+  const lens = e.lens ? `<span class="badge plain">Thước đo: ${LENS_LABEL[e.lens] || e.lens}</span>` : '';
+  const alsoH = also.length ? `<div class="also">Việc liên quan: ` + also.map(a =>
+    `<a href="./#e-${a.sec}-${a.n}">${esc(plain(a.title))}</a>`).join('; ') + `</div>` : '';
   return `<div class="card" id="c-${e.sec}-${e.n}">
-    <div class="h"><b>${esc(plain(e.title))}</b><a href="./#e-${e.sec}-${e.n}">第 ${e.sec} 节第 ${e.n} 条 →</a></div>
-    ${e.note ? `<details class="caution"><summary>适用条件与注意事项</summary>${esc(plain(e.note))}</details>` : ''}
+    <div class="h"><b>${esc(plain(e.title))}</b><a href="./#e-${e.sec}-${e.n}">Chương ${e.sec}, mục ${e.n} →</a></div>
+    ${e.note ? `<details class="caution"><summary>Điều kiện áp dụng và lưu ý</summary>${esc(plain(e.note))}</details>` : ''}
     ${e.human ? `<div class="human">${esc(plain(e.human))}</div>` : ''}
-    <div class="badges"><span class="badge ${r}">性价比 ${e.ratio}</span><span class="badge ${e.grade}">证据 ${e.grade} 级</span><span class="badge plain">收益 ${e.level}</span>${lens}${e.dispute ? '<span class="badge warn">有争议</span>' : ''}</div>
-    <div class="cost">要花的：${esc(plain(e.cost))}</div>${alsoH}
+    <div class="badges"><span class="badge ${r}">Hiệu quả/chi phí: ${RATIO_LABEL[e.ratio] || e.ratio}</span><span class="badge ${e.grade}">Bằng chứng mức ${e.grade}</span><span class="badge plain">Lợi ích ${LEVEL_LABEL[e.level] || e.level}</span>${lens}${e.dispute ? '<span class="badge warn">Có tranh cãi</span>' : ''}</div>
+    <div class="cost">Phải bỏ ra: ${esc(plain(e.cost))}</div>${alsoH}
   </div>`;
 }
 /* 没做到的事按「要不要改习惯」分三堆：成本标签里的毅力一项直接决定 */
 const PILES = [
-  {will:'否', name:'一次办完就行', sub:'做一次或者记住就够，不用改习惯'},
-  {will:'些', name:'要改一个习惯', sub:'要忍一点不适，坚持几周就成了习惯'},
-  {will:'是', name:'要长期坚持', sub:'和惯性长期对着干，最难，挑一件慢慢来'},
+  {will:'否', name:'Làm một lần là xong', sub:'làm một lần hoặc nhớ là đủ, không phải đổi thói quen'},
+  {will:'些', name:'Cần đổi một thói quen', sub:'chịu khó một chút, kiên trì vài tuần là thành thói quen'},
+  {will:'是', name:'Cần kiên trì lâu dài', sub:'phải chống lại thói quen lâu dài, khó nhất, chọn một việc làm từ từ'},
 ];
 const WILL = {'否':0,'些':1,'是':2};
 const byValue = (a, b) => RANK[a.entry.ratio] - RANK[b.entry.ratio] || LV[a.entry.level] - LV[b.entry.level]
@@ -391,53 +395,53 @@ function renderOut(){
     return {g, y, t:y + n, pct: y + n ? y / (y + n) : 1};
   }).filter(r => r.t).sort((a, b) => a.pct - b.pct || b.t - a.t);
   document.getElementById('bars').innerHTML = groups.map(r =>
-    `<div class="hbar" title="${esc(r.g.name)}：答了 ${r.t} 题，做到 ${r.y} 项"><span class="nm">${esc(r.g.name)}</span>`
+    `<div class="hbar" title="${esc(r.g.name)}: trả lời ${r.t} câu, làm được ${r.y} việc"><span class="nm">${esc(r.g.name)}</span>`
     + `<span class="tr"><span class="fl" style="display:block;width:${(r.pct * 100).toFixed(0)}%"></span></span>`
     + `<span class="v">${r.y} / ${r.t}</span></div>`).join('');
 
   const easy = no.filter(q => q.entry.will === '否'), free = easy.filter(q => q.entry.money === '0');
   const good = no.filter(q => q.entry.ratio !== '一般'), disp = no.filter(q => q.entry.dispute);
   const weak = groups.find(r => r.t >= 2 && r.pct < 1);
-  let v = `你答了 ${answered} 题，做到 <b>${yes.length}</b> 项，没做到 <b>${no.length}</b> 项。`;
-  if (answered > 0 && !no.length) v += '书里这些事你都做到了。';
-  else if (!answered) v += '你还没有回答任何具体题目，返回答题后查看分析。';
-  if (weak) v += `漏得最多的是「${esc(weak.g.name)}」，${weak.t} 项里做到 ${weak.y} 项。`;
-  if (easy.length) v += `没做到的里有 <b>${easy.length}</b> 项一次办完就行，不用改习惯` + (free.length ? `，其中 ${free.length} 项不花钱。` : '。');
-  if (disp.length) v += `有 ${disp.length} 项证据有争议，先看原条目的备注再决定。`;
+  let v = `Bạn đã trả lời ${answered} câu: làm được <b>${yes.length}</b> việc, chưa làm <b>${no.length}</b> việc. `;
+  if (answered > 0 && !no.length) v += 'Những việc này trong sách bạn đều đã làm. ';
+  else if (!answered) v += 'Bạn chưa trả lời câu cụ thể nào. Hãy quay lại trả lời rồi xem phân tích. ';
+  if (weak) v += `Mảng bỏ sót nhiều nhất là «${esc(weak.g.name)}»: ${weak.t} việc, làm được ${weak.y} việc. `;
+  if (easy.length) v += `Trong số việc chưa làm, có <b>${easy.length}</b> việc làm một lần là xong, không phải đổi thói quen` + (free.length ? `; trong đó ${free.length} việc không tốn tiền. ` : '. ');
+  if (disp.length) v += `Có ${disp.length} việc mà bằng chứng còn tranh cãi; hãy đọc phần Ghi chú của mục gốc trước khi quyết định.`;
   document.getElementById('verdict').innerHTML = v;
 
   document.getElementById('sum').innerHTML =
-    `<div class="tile"><b>${answered ? Math.round(yes.length / answered * 100) : 0}%</b><span>答过的题里做到的比例</span></div>` +
-    `<div class="tile"><b>${no.length}</b><span>还没做到</span></div>` +
-    `<div class="tile r3"><b>${good.length}</b><span>其中性价比高或极高</span></div>` +
-    `<div class="tile r2"><b>${easy.length}</b><span>其中一次办完就行</span></div>`;
+    `<div class="tile"><b>${answered ? Math.round(yes.length / answered * 100) : 0}%</b><span>Tỷ lệ đã làm trong số câu đã trả lời</span></div>` +
+    `<div class="tile"><b>${no.length}</b><span>Chưa làm</span></div>` +
+    `<div class="tile r3"><b>${good.length}</b><span>Trong đó hiệu quả/chi phí cao hoặc rất cao</span></div>` +
+    `<div class="tile r2"><b>${easy.length}</b><span>Trong đó làm một lần là xong</span></div>`;
 
   // 先做这三件：性价比最高的排前；同档里先挑不用改习惯的
   const top = no.slice(0, 3);
-  const topTitle = `先做这${top.length === 3 ? '三' : top.length === 2 ? '两' : '一'}件`;
+  const topTitle = `Làm ${top.length === 3 ? 'ba' : top.length === 2 ? 'hai' : 'một'} việc này trước`;
   const alsoOf = q => (q.also || []).map(a => find(a.sec, a.key)).filter(Boolean);
   let h = '';
-  if (top.length) h += `<h2>${topTitle}<small>没做到的里性价比最高的</small></h2><ol class="top3">`
-    + top.map(q => `<li><a href="#c-${q.entry.sec}-${q.entry.n}">${esc(plain(q.entry.title))}</a> <span class="why">性价比${q.entry.ratio}，证据 ${q.entry.grade} 级，${PILES.find(p => p.will === q.entry.will)?.name ?? ''}</span></li>`).join('') + '</ol>'
+  if (top.length) h += `<h2>${topTitle}<small>những việc chưa làm có hiệu quả so với chi phí cao nhất</small></h2><ol class="top3">`
+    + top.map(q => `<li><a href="#c-${q.entry.sec}-${q.entry.n}">${esc(plain(q.entry.title))}</a> <span class="why">hiệu quả/chi phí ${RATIO_LABEL[q.entry.ratio] || q.entry.ratio}, bằng chứng mức ${q.entry.grade}, ${PILES.find(p => p.will === q.entry.will)?.name ?? ''}</span></li>`).join('') + '</ol>'
     + `<div class="copy-tools">
-      <button class="btn" id="copy-actions" type="button">复制这几件事</button>
+      <button class="btn" id="copy-actions" type="button">Sao chép các việc này</button>
       <p class="copy-status" id="copy-status" role="status" aria-live="polite" aria-atomic="true"></p>
       <div id="copy-fallback" hidden>
-        <label for="copy-text">行动清单</label>
+        <label for="copy-text">Danh sách việc cần làm</label>
         <textarea id="copy-text" rows="10" readonly aria-describedby="copy-status"></textarea>
       </div>
     </div>`;
   for (const p of PILES){
     const list = no.filter(q => q.entry.will === p.will);
     if (!list.length) continue;
-    h += `<h2>${p.name}（${list.length} 项）<small>${p.sub}</small></h2>` + list.map(q => card(q.entry, alsoOf(q))).join('');
+    h += `<h2>${p.name} (${list.length} việc)<small>${p.sub}</small></h2>` + list.map(q => card(q.entry, alsoOf(q))).join('');
   }
   document.getElementById('todo').innerHTML = h;
-  if (top.length) document.getElementById('copy-text').value = `高性价比人生指南 · ${topTitle}\n\n` + top.map(({entry:e}) =>
+  if (top.length) document.getElementById('copy-text').value = `Cẩm nang sống ở Việt Nam · ${topTitle}\n\n` + top.map(({entry:e}) =>
     `- [ ] ${plain(e.title)}\n`
-    + `  性价比${e.ratio}，证据 ${e.grade} 级，${PILES.find(p => p.will === e.will)?.name ?? ''}${e.dispute ? '，有争议（先看原条目的备注）' : ''}\n`
-    + `  要花的：${plain(e.cost)}\n`
-    + (e.note ? `  适用条件与注意事项：${plain(e.note)}\n` : '')
+    + `  Hiệu quả/chi phí ${RATIO_LABEL[e.ratio] || e.ratio}, bằng chứng mức ${e.grade}, ${PILES.find(p => p.will === e.will)?.name ?? ''}${e.dispute ? ', có tranh cãi (đọc Ghi chú của mục gốc trước)' : ''}\n`
+    + `  Phải bỏ ra: ${plain(e.cost)}\n`
+    + (e.note ? `  Điều kiện áp dụng và lưu ý: ${plain(e.note)}\n` : '')
     + `  https://meotomo.com/howtolivebetterinvietnam/#e-${e.sec}-${e.n}`).join('\n\n');
   document.getElementById('done').innerHTML = yes.map(q =>
     `<li><a href="./#e-${q.entry.sec}-${q.entry.n}">${esc(plain(q.entry.title))}</a></li>`).join('');
@@ -456,15 +460,15 @@ document.getElementById('todo').addEventListener('click', async ev => {
   const text = document.getElementById('copy-text');
   b.disabled = true;
   fallback.hidden = true;
-  status.textContent = '正在复制…';
+  status.textContent = 'Đang sao chép…';
   try {
     await navigator.clipboard.writeText(text.value);
-    if (b.isConnected && !document.getElementById('out').hidden) status.textContent = '已复制，可以粘贴到备忘录或待办应用。';
+    if (b.isConnected && !document.getElementById('out').hidden) status.textContent = 'Đã sao chép, bạn có thể dán vào ghi chú hoặc ứng dụng việc cần làm.';
   } catch (err) {
     // 等待剪贴板权限时可能已经返回改答案，不把焦点拉回旧结果。
     if (!b.isConnected || document.getElementById('out').hidden) return;
     fallback.hidden = false;
-    status.textContent = '无法自动复制，请在下方手动复制清单。';
+    status.textContent = 'Không tự sao chép được, hãy tự sao chép danh sách ở dưới.';
     text.focus();
     text.select();
     text.scrollTop = 0;
@@ -487,7 +491,7 @@ document.getElementById('qs').addEventListener('input', ev => {
   save(); renderAsk(false);
 });
 document.getElementById('go').addEventListener('click', () => {
-  if (!profileDone()) { document.getElementById('prog').textContent = '请填完整基本情况，年龄填 0 到 120 的整数'; return; }
+  if (!profileDone()) { document.getElementById('prog').textContent = 'Hãy điền đủ thông tin cơ bản; tuổi là số nguyên từ 0 đến 120'; return; }
   renderOut(); show('out');
 });
 document.getElementById('back').addEventListener('click', () => show('ask'));
@@ -507,8 +511,8 @@ document.getElementById('reset').addEventListener('click', () => { ans = {}; sav
     renderAsk(); show('ask');
   } catch (err) {
     status.textContent = location.protocol === 'file:'
-      ? '这个页面要通过 http 打开才能读取正文。'
-      : `读取正文失败：${err.message}`;
+      ? 'Trang này phải mở qua http mới đọc được nội dung.'
+      : `Đọc nội dung thất bại: ${err.message}`;
   }
 })();
 </script>

@@ -51,9 +51,10 @@ html = html
   .replaceAll('href="book/"', `href="${REPO}/tree/main/book"`)
   .replaceAll('<a class="title" href="./"', `<a class="title" href="${SITE}"`);
 
-// 侧栏广告图和赞赏码转 data URI，否则离线打开是个裂图
+// 侧栏广告图和赞赏码转 data URI，否则离线打开是个裂图。
+// Việt hoá 版（723c320）把广告和赞赏码从 index.html 删了，页面里没有就跳过，不再当错误
 for (const [img, mime] of [['ads/mcyyy-side.webp', 'image/webp'], ['ads/wechat-reward.png', 'image/png']]) {
-  must(`src="${img}"`, `图片 ${img}`);
+  if (!html.includes(`src="${img}"`)) continue;
   const data = readFileSync(resolve(ROOT, img)).toString('base64');
   html = html.replace(`src="${img}"`, `src="data:${mime};base64,${data}"`);
 }
@@ -61,8 +62,8 @@ for (const [img, mime] of [['ads/mcyyy-side.webp', 'image/webp'], ['ads/wechat-r
 // 页脚注明这是哪一版的离线副本
 const foot = '<div class="foot">';
 must(foot, '页脚');
-const commitNote = COMMIT ? `，正文提交 ${COMMIT.slice(0, 7)}` : '';
-html = html.replace(foot, `${foot}离线副本，生成于 ${STAMP}（北京时间）${commitNote}；正文会继续更新，以 <a href="${SITE}">在线版</a> 为准。<br>`);
+const commitNote = COMMIT ? `, commit nội dung ${COMMIT.slice(0, 7)}` : '';
+html = html.replace(foot, `${foot}Bản offline, tạo lúc ${STAMP} (giờ Bắc Kinh, UTC+8)${commitNote}; nội dung còn tiếp tục được cập nhật, hãy lấy <a href="${SITE}">bản trực tuyến</a> làm chuẩn.<br>`);
 
 // 正文要在主脚本之前就位
 const mainScript = '\n<script>\n/* ---------- 调试面板';

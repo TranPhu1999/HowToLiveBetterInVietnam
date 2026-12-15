@@ -95,13 +95,13 @@ const EDITS = [
   ['README.md', '性价比段', /全书 (\d+) 条中性价比极高 \d+ 条（\d+%）、高 \d+ 条（\d+%）、一般 \d+ 条（\d+%）/g,
     `全书 ${entries} 条中性价比极高 ${ratio['极高']} 条（${pct['极高']}%）、高 ${ratio['高']} 条（${pct['高']}%）、一般 ${ratio['一般']} 条（${pct['一般']}%）`],
   ['README.md', '正文文件数', /正文按节拆成 (\d+) 个文件/g, `正文按节拆成 ${sections} 个文件`],
-  ['index.html', '五处描述', /(\d+) 条建议/g, `${entries} 条建议`],
+  ['index.html', '五处描述', /(\d+) lời khuyên/g, `${entries} lời khuyên`],
   ['index.html', 'numberOfPages', /numberOfPages":(\d+)/g, `numberOfPages":${entries}`],
-  ['index.html', '页头条目数', /\d+ 节 (\d+) 条/g, `${sections} 节 ${entries} 条`],
-  ['index.html', '页脚文件数', /下的 (\d+) 个文件/g, `下的 ${sections} 个文件`],
-  ['tools/og.html', 'og 条目数', /<b>(\d+)<\/b> 条建议/g, `<b>${entries}</b> 条建议`],
-  ['tools/og.html', 'og A 级数', /A 级证据 <b>(\d+)<\/b> 条/g, `A 级证据 <b>${grade.A}</b> 条`],
-  ['tools/og.html', 'og 链接数', /<b>(\d+)<\/b> 条原始文献链接/g, `<b>${links}</b> 条原始文献链接`],
+  ['index.html', '页头条目数', /\d+ chương, (\d+) mục/g, `${sections} chương, ${entries} mục`],
+  ['index.html', '侧栏文件数', /từ (\d+) file trong thư mục/g, `từ ${sections} file trong thư mục`],
+  ['tools/og.html', 'og 条目数', /<b>(\d+)<\/b> lời khuyên/g, `<b>${entries}</b> lời khuyên`],
+  ['tools/og.html', 'og A 级数', /<b>(\d+)<\/b> mục bằng chứng mức A/g, `<b>${grade.A}</b> mục bằng chứng mức A`],
+  ['tools/og.html', 'og 链接数', /<b>(\d+)<\/b> link tài liệu gốc/g, `<b>${links}</b> link tài liệu gốc`],
 ];
 
 const texts = new Map();
