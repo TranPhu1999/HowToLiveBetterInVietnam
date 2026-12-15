@@ -1,5 +1,5 @@
 {
   "framework": null,
-  "buildCommand": "",
-  "outputDirectory": "."
+  "buildCommand": "mkdir -p public && cp -R index.html selfcheck.html README.md VIETNAM.md LICENSE book docs og.png updates.json robots.txt sitemap.xml public/",
+  "outputDirectory": "public"
 }
