@@ -4,7 +4,7 @@
 
 # 高性价比人生指南
 
-**Cẩm nang sống ở Việt Nam (đang Việt hoá).** Bản này dựa trên [《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter) của eternity4719 (giấy phép CC BY 4.0), đang được viết lại cho người sống ở Việt Nam: luật, thủ tục, số liệu và đường dây nóng của Việt Nam. Đã xong: [Chương 1. Đừng chết sớm](book/01-dung-chet-som.md), [Chương 9. Lằn ranh pháp luật người thường hay vấp](book/09-lan-ranh-phap-luat.md), [Chương 2. Đừng chết dần mòn](book/02-dung-chet-dan-mon.md), [Chương 3. Đừng phí sức lực](book/03-dung-phi-suc-luc.md), [Chương 4. Đừng phí thời gian](book/04-dung-phi-thoi-gian.md), [Chương 5. Đừng phí tiền](book/05-dung-phi-tien.md), [Chương 6. Danh sách ngược](book/06-danh-sach-nguoc.md), [Chương 7. Khi không có tiền thì sống thế nào](book/07-khi-khong-co-tien.md), [Chương 8. Đừng tự đẩy mình vào rắc rối](book/08-dung-tu-hai-minh.md), [Chương 31. Sau 18 tuổi có những con đường nào](book/31-sau-18-tuoi.md), [Chương 35. Thảm hoạ lớn](book/35-tham-hoa-lon.md), [Chương 32. Du học](book/32-du-hoc.md), [Chương 33. Sống sau khi khuyết tật](book/33-song-sau-khi-khuyet-tat.md), [Chương 34. Thuốc trong nhà](book/34-thuoc-trong-nha.md). Các chương còn lại vẫn là bản tiếng Trung. Quy ước xem [VIETNAM.md](VIETNAM.md).
+**Cẩm nang sống ở Việt Nam (đang Việt hoá).** Bản này dựa trên [《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter) của eternity4719 (giấy phép CC BY 4.0), đang được viết lại cho người sống ở Việt Nam: luật, thủ tục, số liệu và đường dây nóng của Việt Nam. Đã xong: [Chương 1. Đừng chết sớm](book/01-dung-chet-som.md), [Chương 9. Lằn ranh pháp luật người thường hay vấp](book/09-lan-ranh-phap-luat.md), [Chương 2. Đừng chết dần mòn](book/02-dung-chet-dan-mon.md), [Chương 3. Đừng phí sức lực](book/03-dung-phi-suc-luc.md), [Chương 4. Đừng phí thời gian](book/04-dung-phi-thoi-gian.md), [Chương 5. Đừng phí tiền](book/05-dung-phi-tien.md), [Chương 6. Danh sách ngược](book/06-danh-sach-nguoc.md), [Chương 7. Khi không có tiền thì sống thế nào](book/07-khi-khong-co-tien.md), [Chương 8. Đừng tự đẩy mình vào rắc rối](book/08-dung-tu-hai-minh.md), [Chương 14. Tài khoản và bảo mật thông tin](book/14-tai-khoan-va-bao-mat.md), [Chương 31. Sau 18 tuổi có những con đường nào](book/31-sau-18-tuoi.md), [Chương 35. Thảm hoạ lớn](book/35-tham-hoa-lon.md), [Chương 32. Du học](book/32-du-hoc.md), [Chương 33. Sống sau khi khuyết tật](book/33-song-sau-khi-khuyet-tat.md), [Chương 34. Thuốc trong nhà](book/34-thuoc-trong-nha.md). Các chương còn lại vẫn là bản tiếng Trung. Quy ước xem [VIETNAM.md](VIETNAM.md).
 
 讲怎么活得久、怎么少生病，出了意外怎么救。讲怎么少花冤枉钱，哪些事会让人被骗、摊上官司。讲没工作没钱时能去领什么，开店、开公司、做网站要办什么手续。也讲恋爱结婚生孩子、出国和学手艺。法律、医保、社保这些制度上的内容，按中国大陆的现行规定写。<br>
 790 条建议，每条写明花掉什么、换回什么、证据有多硬，来源只引期刊论文和官方文件，少数官方不公开的案件引署名的原创新闻报道并附网页存档。
@@ -89,7 +89,7 @@ AI 助手 skill 支持 Claude Code 和 Codex。装上后直接问「替朋友担
 | 写哪些代码、接哪些单会被判刑？ | [11. 程序员和技术人容易踩的红线](book/11-程序员和技术人容易踩的红线.md) |
 | 借钱开店、开公司之前最该先想清楚什么？ | [12. 创业与做生意](book/12-创业与做生意.md) |
 | 有人倒地没了呼吸、大出血、火灾、迷路，先做什么？ | [13. 紧急情况：先做什么](book/13-紧急情况.md) |
-| 账号被盗、手机丢了，第一步做什么？ | [14. 账号与信息安全](book/14-账号与信息安全.md) |
+| Bị chiếm tài khoản, mất điện thoại thì việc đầu tiên là gì? | [14. Tài khoản và bảo mật thông tin](book/14-tai-khoan-va-bao-mat.md) |
 | 押金被扣、房东赶人、长租公寓暴雷怎么办，买期房钱该打到哪、交房晚了怎么办、房贷利率能不能往下谈，想搬去乡下住能不能买农村的房？ | [15. 租房与买房](book/15-租房与买房.md) |
 | 确诊慢性病之后，长期该怎么管、怎么少花钱？ | [16. 得了慢性病之后怎么活](book/16-得了慢性病之后怎么活.md) |
 | 老人的监护、遗嘱和钱该怎么提前安排？ | [17. 家里有老人](book/17-家里有老人.md) |
@@ -285,7 +285,7 @@ A 级只说明「有具体数字、出处可核」，不说明这个数字一定
 11. [程序员和技术人容易踩的红线](book/11-程序员和技术人容易踩的红线.md)：外挂、爬虫、抢票脚本、删库、带走源码、接单开发、竞业、开源许可、备案、跳过或屏蔽别家广告的工具、AI 中转站、破解补丁和注册机、DDoS 打流量。口径：人身自由/金钱。
 12. [创业与做生意：别把家底赔进去](book/12-创业与做生意.md)：本钱、担保、主体选择、注册登记、许可证、纳税申报、发票、涉税诈骗、合同、用人、量产、进货与用图的知识产权红线、退场，节末两条讲代运营、开店培训和「无货源」这类先收小钱再层层加钱的创业骗局，以及每年上半年要报的年报、凑钱做生意别公开招人投钱、租铺面先查能不能开店、合伙先写书面协议。口径：金钱/法律责任。
 13. [紧急情况：先做什么](book/13-紧急情况.md)：心脏骤停、卒中与后循环卒中、眼中风、心梗、主动脉夹层、霹雳样头痛、慢性硬膜下血肿、肺栓塞、大出血、咬伤、烧烫伤、过敏性休克、癫痫、低血糖、触电、一氧化碳、误服与化学品灼伤、扎进身体的异物、骨折固定、骗局、隐私威胁、中暑、火灾、溺水、迷路、失温、蛇咬、地震、野兽、雷击、高原病、蜱虫、野外饮水；还有救不救得起：老人摔倒怎么扶、撞见斗殴怎么办、救人受伤之后的钱找谁；节末是 1 岁以下婴儿噎住、婴儿心肺复苏、孩子吞纽扣电池和磁珠、照看喝醉的人、断指怎么保存、撞掉的恒牙怎么放回、黑色柏油样大便当天去急诊。口径：存活率与金钱，末几条兼及人身自由。
-14. [账号与信息安全](book/14-账号与信息安全.md)：二次验证、密码、SIM 卡、手机丢失、银行卡盗刷、登录设备、App 权限、人脸识别、查阅与删除权、来路不明的 AI 中转站、每年查名下的电话卡和银行卡、换号前先改绑账号。口径：金钱/个人信息。
+14. [Tài khoản và bảo mật thông tin](book/14-tai-khoan-va-bao-mat.md): xác thực hai bước, mật khẩu email, mã PIN SIM, mất điện thoại, thẻ bị trừ tiền lạ, thiết bị đang đăng nhập, quyền ứng dụng, quyền xem và xoá dữ liệu cá nhân, quét khuôn mặt và vân tay, «trạm trung chuyển» AI, kiểm tra số điện thoại đứng tên mình, đổi số thì chuyển tài khoản trước. Thước đo: tiền và thông tin cá nhân.
 15. [租房与买房](book/15-租房与买房.md)：押金、暴力腾退、中介代收、资金监管、买卖不破租赁、产权核对、交易资金专户、隔断房、城镇户口别买宅基地只能租农房；买房：期房资金监管账户、认购定金与贷款批不下来时退钱、面积误差与广告承诺、逾期交房办证、预告登记、存量房贷协商降利率、先用公积金贷款、物业不能停水停电催费、新房交付验房与保修期。口径：金钱。
 16. [得了慢性病之后怎么活](book/16-得了慢性病之后怎么活.md)：服药依从、门诊慢特病跨省结算、复查记录、别停药试偏方、长期处方、家庭医生签约、并发症筛查、肾结石复发预防、痛风的达标治疗与防发作、乙肝携带者每半年查 B 超和甲胎蛋白、慢阻肺的吸入剂和肺康复、有高血压糖尿病的每年查肾、结肠癌术后有人指导的运动。口径：总死亡率/金钱。长文见 [docs/刚确诊慢性病之后.md](docs/刚确诊慢性病之后.md)。
 17. [家里有老人](book/17-家里有老人.md)：意定监护、遗嘱形式、账户与话术、投资养老与以房养老骗局、长期护理保险、长期卧床的压疮防护、白内障影响看路就去评估手术、老人遛狗别被拽倒、送养老院先查备案与押金上限、子女护理假、记性变差去记忆门诊。口径：金钱/人身自由，压疮、白内障和遛狗三条为死亡率。
