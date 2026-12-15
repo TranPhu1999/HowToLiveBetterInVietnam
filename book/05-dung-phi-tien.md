@@ -81,7 +81,7 @@ Các mục trong chương chia theo chủ đề như dưới đây, số trong n
 - Lợi ích: Bộ luật Dân sự 2015, Điều 21, cho người từ đủ 15 tuổi trở lên tự mình xác lập giao dịch dân sự, trừ giao dịch liên quan bất động sản, động sản phải đăng ký và các trường hợp luật khác yêu cầu. Người trên 18 tuổi tự nạp tiền, tặng quà thì giao dịch có hiệu lực. Không có quy định riêng cho người lớn đòi lại khoản đã nạp hay đã tặng vì tiêu quá tay. Chưa tìm được thống kê chính thức của Việt Nam về số tiền người dùng chi cho game hay quà livestream.
 - Mức bằng chứng: C
 - Nguồn: Quốc hội (2015). Bộ luật Dân sự số 91/2015/QH13, Điều 21. <https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/01/91.signed.pdf>
-- Ghi chú: Định là C vì không có nghiên cứu nào đo việc không tặng quà, không nạp tiền giúp tiết kiệm bao nhiêu, và chưa có số tổng chi ở Việt Nam. Tắt thanh toán nhanh, đặt hạn mức là cách làm theo kinh nghiệm. Vợ hay chồng lấy tiền chung tặng quà người livestream số tiền lớn, xem Chương 10, mục [[10:22]] (tặng quà cho người livestream).
+- Ghi chú: Định là C vì không có nghiên cứu nào đo việc không tặng quà, không nạp tiền giúp tiết kiệm bao nhiêu, và chưa có số tổng chi ở Việt Nam. Tắt thanh toán nhanh, đặt hạn mức là cách làm theo kinh nghiệm. Vợ hay chồng lấy tiền chung tặng quà người livestream số tiền lớn, xem Chương 10, mục 22 (tặng quà cho người livestream).
 
 ### 8. Con dưới 15 tuổi tự nạp tiền game, tặng quà livestream mà bố mẹ không đồng ý thì có thể yêu cầu toà tuyên vô hiệu để đòi lại tiền; con từ 15 tuổi thì luật cho tự giao dịch
 <!-- 成本标签: 钱=0 时间=中 毅力=些 收益=中 口径=金钱 人群=孩子 -->

@@ -35,9 +35,9 @@ Chương này tính hai khoản: tiền và thời gian. Giống Chương 10 (y�
 <!-- 成本标签: 钱=0 时间=多 毅力=是 收益=大 口径=时间 -->
 - Chi phí: Không tốn tiền, tốn thời gian. Trước 3 tuổi, đứa trẻ gần như chiếm trọn ngày của người chăm. Cái khó là ngày nào cũng vậy, không thể cắn răng vài hôm là xong.
 - Nói dễ hiểu: Đổi số giờ trông con mỗi ngày và số lần bị đánh thức ban đêm ra giờ. Nhân với tiền công một giờ của người làm việc đó. Con số này thường lớn hơn nhiều so với tiền sữa, tiền tã. Vì vậy hai người nên bàn chia việc trước khi sinh.
-- Lợi ích: Đổi thời gian trông con mỗi ngày, số lần dậy ban đêm thành số giờ. Nhân với tiền công một giờ của người làm việc đó. Kết quả thường lớn hơn nhiều so với tiền sữa, tiền tã. Trông con, nấu ăn, dậy đêm tuy không ai trả tiền, vẫn tính vào chi phí theo cách này. Cách tính giống phần việc nhà ở Chương 10, mục [[10:9]] (lao động không được trả công). Bàn chia việc trước, rồi mới quyết định sinh hay không.
+- Lợi ích: Đổi thời gian trông con mỗi ngày, số lần dậy ban đêm thành số giờ. Nhân với tiền công một giờ của người làm việc đó. Kết quả thường lớn hơn nhiều so với tiền sữa, tiền tã. Trông con, nấu ăn, dậy đêm tuy không ai trả tiền, vẫn tính vào chi phí theo cách này. Cách tính giống phần việc nhà ở Chương 10, mục 9 (lao động không được trả công). Bàn chia việc trước, rồi mới quyết định sinh hay không.
 - Mức bằng chứng: C
-- Nguồn: Kinh nghiệm của tác giả, không có tài liệu trực tiếp; cách tính xem Chương 10, mục [[10:9]] (lao động không được trả công).
+- Nguồn: Kinh nghiệm của tác giả, không có tài liệu trực tiếp; cách tính xem Chương 10, mục 9 (lao động không được trả công).
 - Ghi chú: Không cần tính thật chính xác. Điều có ích là hai người nhìn cùng một bảng để bàn chia việc trước khi sinh, khỏi cãi nhau sau. Sinh xong đi làm lại mà bị điều chuyển, giảm lương, xem Chương 19, mục 22 (không đồng ý điều chuyển, giảm lương).
 
 ### 5. Tính khoản tiền theo ba giai đoạn: 0 đến 3 tuổi, tiểu học và trung học cơ sở, sau đó
