@@ -8,7 +8,7 @@ Các mục trong chương đều tính theo thước đo tử vong. Phần lớn
 
 Hộp thuốc có ký hiệu «Rx» và dòng chữ «Thuốc kê đơn» là thuốc mà nhà thuốc chỉ được bán khi có đơn của bác sĩ. Hộp không có hai dấu hiệu này thì bạn tự mua được, nhưng vẫn phải đọc tờ hướng dẫn trong hộp.
 
-Việc đã viết ở chương khác thì ở đây chỉ chỉ đường. Lỡ uống nhầm thuốc hoặc nước tẩy rửa, xem Chương 13, mục 20 (uống nhầm thuốc, hoá chất). Thuốc bệnh mạn tính phải uống đủ theo chỉ định, xem Chương 16, mục 1 (uống thuốc đủ theo chỉ định). Mua thuốc kê đơn trên mạng, xem Chương 28, mục [[28:6]] (thuốc giảm cân thì đến bệnh viện lấy đơn).
+Việc đã viết ở chương khác thì ở đây chỉ chỉ đường. Lỡ uống nhầm thuốc hoặc nước tẩy rửa, xem Chương 13, mục 20 (uống nhầm thuốc, hoá chất). Thuốc bệnh mạn tính phải uống đủ theo chỉ định, xem Chương 16, mục 1 (uống thuốc đủ theo chỉ định). Mua thuốc kê đơn trên mạng, xem Chương 28, mục 6 (thuốc giảm cân thì đến bệnh viện lấy đơn).
 
 Người được lợi từ các mục trong chương là bạn và người nhà, tức hai bậc cao nhất trong cách tính của cuốn sách.
 
