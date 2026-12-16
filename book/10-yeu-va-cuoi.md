@@ -2,7 +2,7 @@
 
 # 10. Yêu và cưới có đáng không
 
-Chương này tách câu hỏi «kết hôn có đáng không» thành năm khoản riêng: tiền, thời gian, sức khoẻ, rủi ro pháp lý và chất lượng mối quan hệ. Mỗi khoản chỉ dùng số liệu tra được nguồn, từ thống kê chính thức, luật Việt Nam hiện hành hoặc phân tích gộp nhiều nghiên cứu. Chương này không đánh giá đúng sai về đạo đức và không quyết định thay bạn. Phần sức khoẻ tính theo nguy cơ tử vong, phần thời gian tính theo giờ làm mỗi ngày, phần pháp lý tính theo điều luật quy định. Các thước đo này không quy đổi sang nhau. Phần luật hình sự dẫn bản hợp nhất năm 2025 đang có hiệu lực. Quốc hội đã thông qua Bộ luật Hình sự mới ngày 20/11/2026 (hiệu lực từ 01/3/2027), từ ngày đó một số điều và mức phạt có thể đổi. Cách tách khoản, bảng tự điền và các hiểu lầm thường gặp xem [docs/结婚划不划算.md](../docs/结婚划不划算.md) (bản tiếng Trung, chưa dịch).
+Chương này tách câu hỏi «kết hôn có đáng không» thành năm khoản riêng: tiền, thời gian, sức khoẻ, rủi ro pháp lý và chất lượng mối quan hệ. Mỗi khoản chỉ dùng số liệu tra được nguồn, từ thống kê chính thức, luật Việt Nam hiện hành hoặc phân tích gộp nhiều nghiên cứu. Chương này không đánh giá đúng sai về đạo đức và không quyết định thay bạn. Phần sức khoẻ tính theo nguy cơ tử vong, phần thời gian tính theo giờ làm mỗi ngày, phần pháp lý tính theo điều luật quy định. Các thước đo này không quy đổi sang nhau. Phần luật hình sự dẫn bản hợp nhất năm 2025 đang có hiệu lực. Quốc hội đã thông qua Bộ luật Hình sự mới ngày 20/11/2026 (hiệu lực từ 01/3/2027), từ ngày đó một số điều và mức phạt có thể đổi. Cách tách khoản, bảng tự điền và các hiểu lầm thường gặp xem [docs/ket-hon-co-dang-khong.md](../docs/ket-hon-co-dang-khong.md).
 
 Các mục trong chương chia theo chủ đề như dưới đây, số trong ngoặc là số mục.
 
@@ -160,7 +160,7 @@ Các mục trong chương chia theo chủ đề như dưới đây, số trong n
 - Lợi ích: Lợi ích của người lớn là có thật. Nhưng nó không tự chuyển thành lợi ích sức khoẻ của bạn, xem mục 8 (tính thêm lợi ích sức khoẻ). Nó cũng không thành chất lượng mối quan hệ, vốn được đo bằng cảm nhận của chính bạn ở mục 4 (cảm nhận của chính bạn). Khoản thời gian ở mục 9 (lao động không được trả công), khoản tiền ở mục 10 đến 12 và chi phí rút lui ở mục 15 (chi phí rút lui) thì người trong cuộc tự gánh toàn bộ. Tách sổ ra thì tự thấy «cưới vì người lớn» đáng hay không.
 - Mức bằng chứng: C
 - Nguồn: Kinh nghiệm của tác giả, gợi ý về cách làm; phần số liệu xem các mục trước trong chương.
-- Ghi chú: Cột của người lớn cũng có thể nặng ký, cân nhắc ra sao là quyền của bạn. Bảng tự điền xem [docs/结婚划不划算.md](../docs/结婚划不划算.md) (bản tiếng Trung, chưa dịch). Người được lợi là chính bạn.
+- Ghi chú: Cột của người lớn cũng có thể nặng ký, cân nhắc ra sao là quyền của bạn. Bảng tự điền xem [docs/ket-hon-co-dang-khong.md](../docs/ket-hon-co-dang-khong.md). Người được lợi là chính bạn.
 
 ### 17. Coi chất lượng mối quan hệ là một khoản tính sức khoẻ: cãi nhau thì nhắm vào việc, không nhắm vào người, không chửi, không mỉa mai
 <!-- 成本标签: 钱=0 时间=少 毅力=些 收益=小 口径=死亡率 -->
