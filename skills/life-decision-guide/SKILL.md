@@ -44,7 +44,7 @@ curl -fsSL --compressed "https://raw.githubusercontent.com/eternity4719/HowToLiv
 
 ## 第 2 步：定位到节
 
-先挑 1 到 3 节：读正文根目录 `README.md` 里「这本书想回答的问题」那张表（一节一行，写明这一节回答什么问题，并带着 `book/` 下对应的文件名），按用户问的事对上号。节的增删都反映在那张表里，这里不另留一份清单。
+先挑 1 到 3 节：读正文根目录 `README.md` 里「Cuốn sách này muốn trả lời câu hỏi gì」那张表（一节一行，写明这一节回答什么问题，并带着 `book/` 下对应的文件名），按用户问的事对上号。节的增删都反映在那张表里，这里不另留一份清单。
 
 节文件就在 `book/` 下，文件名自带节号和节名，`ls book/` 也能看全。
 

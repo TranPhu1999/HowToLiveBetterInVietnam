@@ -1,80 +1,59 @@
 <div align="center">
 
-<img src="og.png" alt="高性价比人生指南 —— 用最少的钱、时间和精力，换回最多的寿命、金钱和人身自由" width="820">
+<img src="og.png" alt="Cẩm nang sống ở Việt Nam: bỏ ra ít tiền, thời gian và sức lực nhất để đổi lấy nhiều tuổi thọ, tiền bạc và tự do nhất" width="820">
 
-# 高性价比人生指南
+# Cẩm nang sống ở Việt Nam
 
-**Cẩm nang sống ở Việt Nam (đang Việt hoá).** Bản này dựa trên [《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter) của eternity4719 (giấy phép CC BY 4.0), đang được viết lại cho người sống ở Việt Nam: luật, thủ tục, số liệu và đường dây nóng của Việt Nam. Cả 35 chương đã có bản tiếng Việt. Các bài dài trong thư mục docs/ vẫn là bản tiếng Trung. Quy ước xem [VIETNAM.md](VIETNAM.md).
+**Cẩm nang sống ở Việt Nam (đang Việt hoá).** Bản này dựa trên [《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter) của eternity4719 (giấy phép CC BY 4.0), đang được viết lại cho người sống ở Việt Nam: luật, thủ tục, số liệu và đường dây nóng của Việt Nam. Cả 35 chương đã có bản tiếng Việt. Quy ước xem [VIETNAM.md](VIETNAM.md).
 
-讲怎么活得久、怎么少生病，出了意外怎么救。讲怎么少花冤枉钱，哪些事会让人被骗、摊上官司。讲没工作没钱时能去领什么，开店、开公司、做网站要办什么手续。也讲恋爱结婚生孩子、出国和学手艺。法律、医保、社保这些制度上的内容，按中国大陆的现行规定写。<br>
-790 条建议，每条写明花掉什么、换回什么、证据有多硬，来源只引期刊论文和官方文件，少数官方不公开的案件引署名的原创新闻报道并附网页存档。
+Sách nói cách sống lâu, bớt ốm, và khi gặp nạn thì cứu thế nào. Sách nói cách bớt tiêu tiền oan, và việc gì dễ làm bạn bị lừa hay dính kiện. Sách nói khi mất việc, hết tiền thì nhận được gì, mở quán, mở công ty, làm website cần thủ tục gì. Sách cũng nói chuyện yêu, cưới, sinh con, ra nước ngoài và học nghề. Phần luật, bảo hiểm y tế, bảo hiểm xã hội viết theo quy định hiện hành của Việt Nam.<br>
+790 lời khuyên, mỗi lời khuyên ghi rõ bỏ ra gì, đổi lại gì và bằng chứng chắc đến đâu. Nguồn chỉ lấy bài báo khoa học và văn bản chính thức. Một số ít vụ việc không có công bố chính thức thì dẫn bài báo gốc có tên phóng viên, kèm bản lưu trang web.
 
-不用全做：这是一份备选单，不是任务清单——挑走一两条就算数，作者自己也没做到其中大部分。
+Bạn không cần làm hết. Đây là danh sách để chọn, không phải danh sách việc phải làm. Chọn được một hai mục là đủ. Chính người viết cũng chưa làm được phần lớn các mục này.
 
-书里的内容可能过时，也可能有错。不少政策各地执行不一样。真去办事、看病、打官司时，以当地部门、医生和律师的说法为准。发现写错了，欢迎[提 issue](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/issues)。
+Nội dung có thể đã cũ, cũng có thể có chỗ sai. Nhiều chính sách mỗi địa phương làm một kiểu. Khi thật sự đi làm thủ tục, đi khám hay ra toà, hãy lấy lời của cơ quan địa phương, bác sĩ và luật sư làm chuẩn. Thấy chỗ sai, mời bạn [mở issue](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/issues).
 
-**电子书平台上的官方版本由果麦文化独家出品**，2026 年 10 月上架，其他版本都不是官方的。本页的网页版、EPUB、PDF 照旧免费，更新也最快。
+[![Tra cứu trực tuyến](https://img.shields.io/badge/Tra%20c%E1%BB%A9u%20tr%E1%BB%B1c%20tuy%E1%BA%BFn-b%E1%BA%A5m%20v%C3%A0o%20%C4%91%C3%A2y-3451b2?style=flat-square)](https://meotomo.com/howtolivebetterinvietnam/)
+[![Số mục](https://img.shields.io/badge/S%E1%BB%91%20m%E1%BB%A5c-790%20m%E1%BB%A5c-18794e?style=flat-square)](#mục-lục)
+[![Mức bằng chứng](https://img.shields.io/badge/M%E1%BB%A9c%20b%E1%BA%B1ng%20ch%E1%BB%A9ng-A%20499%20%C2%B7%20B%20237%20%C2%B7%20C%2054-915930?style=flat-square)](#mức-bằng-chứng)
+[![Tài liệu gốc](https://img.shields.io/badge/T%C3%A0i%20li%E1%BB%87u%20g%E1%BB%91c-2638%20link-565a5f?style=flat-square)](docs/kiem-chung/)
+[![Giấy phép](https://img.shields.io/badge/Gi%E1%BA%A5y%20ph%C3%A9p-CC%20BY%204.0-565a5f?style=flat-square)](#giấy-phép)
+[![Claude Code hỗ trợ viết](https://img.shields.io/badge/Claude%20Code-h%E1%BB%97%20tr%E1%BB%A3%20vi%E1%BA%BFt-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.com/claude-code)
 
-[![在线检索](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E6%A3%80%E7%B4%A2-%E7%82%B9%E8%BF%99%E9%87%8C%E6%89%93%E5%BC%80-3451b2?style=flat-square)](https://meotomo.com/howtolivebetterinvietnam/)
-[![条目](https://img.shields.io/badge/%E6%9D%A1%E7%9B%AE-790%20%E6%9D%A1-18794e?style=flat-square)](#目录)
-[![证据分级](https://img.shields.io/badge/%E8%AF%81%E6%8D%AE%E5%88%86%E7%BA%A7-A%20499%20%C2%B7%20B%20237%20%C2%B7%20C%2054-915930?style=flat-square)](#证据分级)
-[![原始文献](https://img.shields.io/badge/%E5%8E%9F%E5%A7%8B%E6%96%87%E7%8C%AE-2638%20%E6%9D%A1%E9%93%BE%E6%8E%A5-565a5f?style=flat-square)](docs/核实记录/)
-[![许可](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-CC%20BY%204.0-565a5f?style=flat-square)](#许可)
-[![Claude Code 协助编写](https://img.shields.io/badge/Claude%20Code-%E5%8D%8F%E5%8A%A9%E7%BC%96%E5%86%99-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.com/claude-code)
+### [Mở trang tra cứu trực tuyến](https://meotomo.com/howtolivebetterinvietnam/) · [Nhờ AI trả lời theo sách (skill)](skills/life-decision-guide/README.md)
 
-### [打开在线检索页](https://meotomo.com/howtolivebetterinvietnam/) · [让 AI 照书回答（skill）](skills/life-decision-guide/README.md)
-
-AI 助手 skill 支持 Claude Code 和 Codex。装上后直接问「替朋友担保签不签」，它先查书里的条目再回答，并注明出自第几节第几条。
+Skill cho trợ lý AI chạy được trên Claude Code và Codex. Cài xong, bạn hỏi thẳng «có nên ký bảo lãnh cho bạn vay tiền không». Skill tra các mục trong sách trước rồi mới trả lời, và ghi rõ lấy từ chương mấy, mục mấy.
 
 <table>
-<tr><td align="right"><b>下载</b></td><td align="left">
+<tr><td align="right"><b>Tải về</b></td><td align="left">
 
-[PDF](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.pdf) · [EPUB](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.epub) · [离线单文件（HTML）](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.html) · [Anki 牌组](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.apkg)
-
-</td></tr>
-<tr><td align="right"><b>查阅</b></td><td align="left">
-
-[目录](#目录) · [术语表](#读懂数字术语表) · [核实记录](docs/核实记录/)
+[PDF](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.pdf) · [EPUB](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.epub) · [Một file HTML đọc offline](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.html) · [Bộ thẻ Anki](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.apkg)
 
 </td></tr>
-<tr><td align="right"><b>自查</b></td><td align="left">
+<tr><td align="right"><b>Tra cứu</b></td><td align="left">
 
-[生活自查](https://meotomo.com/howtolivebetterinvietnam/selfcheck.html)：回答几十道是否题，看看书里哪些事你还没做到、先做哪几件
-
-</td></tr>
-<tr><td align="right"><b>长文</b></td><td align="left">
-
-[结婚划不划算](docs/结婚划不划算.md) · [家庭应急装备清单](docs/家庭应急装备清单.md) · [遇到陌生人出事该不该停](docs/遇到陌生人出事该不该停.md) · [做平台要办哪些证](docs/做平台要办哪些证.md) · [生物钟和夜班](docs/生物钟和夜班.md) · [被裁了之后先做什么](docs/被裁了之后先做什么.md) · [孩子出生前后要办的事](docs/孩子出生前后要办的事.md) · [刚确诊慢性病之后](docs/刚确诊慢性病之后.md) · [换工作、换城市之前](docs/换工作、换城市之前.md)
+[Mục lục](#mục-lục) · [Thuật ngữ](#đọc-hiểu-con-số-thuật-ngữ) · [Hồ sơ kiểm chứng](docs/kiem-chung/)
 
 </td></tr>
-<tr><td align="right"><b>交流</b></td><td align="left">
+<tr><td align="right"><b>Tự kiểm tra</b></td><td align="left">
 
-[QQ 群 582670354](https://qm.qq.com/q/P1RNw3Rnqg)（点击加群）
-
-</td></tr>
-<tr><td align="right"><b>其他语言</b></td><td align="left">
-
-[English](其他语言.md) · [Русский](其他语言.md) · [Español](其他语言.md) · [Português](其他语言.md) · [العربية](其他语言.md) · [Bahasa Indonesia](其他语言.md) · [Tiếng Việt](其他语言.md) · [繁體中文（台灣）](其他语言.md)
-
-读者翻译的版本，各版本的网站和维护者见[其他语言](其他语言.md)
+[Tự kiểm tra cuộc sống](https://meotomo.com/howtolivebetterinvietnam/selfcheck.html): trả lời vài chục câu có hoặc không, xem việc nào trong sách bạn chưa làm và nên làm việc nào trước
 
 </td></tr>
-<tr><td align="right"><b>衍生工具</b></td><td align="left">
+<tr><td align="right"><b>Bài dài</b></td><td align="left">
 
-读者做的网站、App、小程序、浏览器插件和数据集，见[衍生项目](衍生项目.md)
+[Kết hôn có đáng không](docs/ket-hon-co-dang-khong.md) · [Đồ dự phòng trong nhà](docs/do-du-phong-trong-nha.md) · [Gặp người lạ gặp nạn](docs/gap-nguoi-la-gap-nan.md) · [Làm nền tảng cần giấy phép gì](docs/lam-nen-tang-can-giay-phep-gi.md) · [Đồng hồ sinh học và ca đêm](docs/dong-ho-sinh-hoc-va-ca-dem.md) · [Bị cho nghỉ việc thì làm gì trước](docs/bi-cho-nghi-viec-lam-gi-truoc.md) · [Việc cần làm trước và sau khi sinh](docs/viec-can-lam-truoc-sau-khi-sinh.md) · [Mới biết mắc bệnh mạn tính](docs/moi-biet-mac-benh-man-tinh.md) · [Trước khi đổi việc, đổi thành phố](docs/truoc-khi-doi-viec-doi-thanh-pho.md)
 
 </td></tr>
 </table>
-
-<sub>其他语言和衍生工具由他人维护，内容可能落后，以本仓库中文原文为准。</sub>
 
 </div>
 
 ---
 
-## 这本书想回答的问题
+## Cuốn sách này muốn trả lời câu hỏi gì
 
-| 问题 | 去哪看 |
+| Câu hỏi | Đọc ở đâu |
 | --- | --- |
 | Những việc gần như không tốn tiền mà giảm rõ nguy cơ chết sớm là gì? | [1. Đừng chết sớm](book/01-dung-chet-som.md) |
 | Hút thuốc, uống rượu bia, ngồi lâu, thức khuya làm giảm thọ bao nhiêu, cai thuốc lá và rượu bia thế nào, dầu ăn trong nhà chọn và dùng ra sao? | [2. Đừng chết dần mòn](book/02-dung-chet-dan-mon.md) |
@@ -112,40 +91,43 @@ AI 助手 skill 支持 Claude Code 和 Codex。装上后直接问「替朋友担
 | Tự mua thuốc cảm, thuốc hạ sốt, thuốc dạ dày về uống thì thuốc nào không được uống chung; trẻ em, bà bầu, người già cần tránh thuốc gì? | [34. Thuốc trong nhà: dùng sao cho khỏi gặp chuyện](book/34-thuoc-trong-nha.md) |
 | Mưa lớn, nắng nóng, mất điện, động đất, sóng thần, tai nạn máy bay, sự cố hạt nhân: người thường chuẩn bị đến đâu thì đáng, lúc xảy ra làm gì để sống? | [35. Thảm hoạ lớn: chuẩn bị đến mức nào thì đáng](book/35-tham-hoa-lon.md) |
 
-## 怎么读
+## Cách đọc
 
-- **不用全做**：这是一份备选单，不是任务清单。挑走一两条就算数，剩下的放着，需要时再回来查。「说着容易做着难」这个评价是对的——作者自己也没做到其中大部分，写下来是为了要用的时候找得到。想挑省力的，看下面「只想看最值得做的」那条。
-- **想让 AI 帮你查**：仓库里带了一个中文 skill（[skills/life-decision-guide](skills/life-decision-guide/)），Claude Code 和 Codex 都能装。装上以后直接问「替朋友担保签不签」「每天通勤两小时值不值」。它会先把相关条目从正文里查出来，再照书里的算账方式排序回答，并注明出自第几节第几条。查不到就说查不到，不自己编数字。装法见 [那个目录的说明](skills/life-decision-guide/README.md)。
-- **想按条件挑**：打开[在线检索页](https://meotomo.com/howtolivebetterinvietnam/)，可以按关键词、章节、证据等级来筛，也可以按「花不花钱、花多少时间、要不要毅力」这三样筛，几个条件能叠着用。页面上的内容直接取自 book/ 目录里的正文，正文一改，页面跟着改。
-- **条目之间会互相指路**（「见第 8 节第 17 条」这种）：在检索页里，这种指路带一条虚线。点一下，就地显示被指的那条的标题和「说人话」。想真的翻过去，再按「跳过去」。那一条正好被筛选条件藏起来了，页面会自动把筛选清掉。在 GitHub 上直接读正文点不动，但每处指路后面都写着指向什么（「见第 18 条（借钱写清借条）」）。不翻过去也知道说的是哪条。
-- **想按顺序读**：每节内的先后顺序不代表性价比高低。条目多的节开头有一段分组导览，按主题挑着看就行。
-- **想离线看、想发给别人**：下载 [离线单文件 HTML](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.html)，整本书连同检索和筛选都在这一个文件里，双击就开，不用服务器也不用联网，微信里也能直接传。
-- **想打印或在手机上翻**：下载 [PDF](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.pdf)，A4 排版、两百多页，带目录页码和书签，每节另起一页。
-- **想在 Kindle 或其他阅读器上读**：下载 [EPUB 电子书](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.epub)，Kindle 用 Send to Kindle 发过去即可。
-- **想记住、隔几天复习一遍**：下载 [Anki 牌组](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.apkg)，用 Anki 打开就导入。一条一张卡，按节分成子牌组。正面是建议，背面是说人话、成本和证据等级。可以只学其中几节，也可以按「性价比极高」这类标签筛。以后重新下载再导入一次，卡片内容会更新，复习记录不丢。
-- **这四样都是正文每次更新后自动重新生成的**，下载链接固定不变；转发出去的那一份不会跟着更新，以在线版为准。
-- **看不懂那串数字**：每条都有一行「说人话」。它把「收益」栏里那些研究里的写法，翻成「同期死亡的概率低约两成」「拘留几日、罚多少钱」这样的日常说法。它只用「收益」栏已经写到的内容，不添新数字。只看这一行就够拿主意。「收益」栏里原样留着全部数字，想自己核对就看那一栏。
-- **只想看结论最硬的**：在检索页里勾选证据等级 A，只留下有具体数字、来自荟萃分析或大型试验的 499 条。
-- **只想看最值得做的**：勾选性价比「极高」，得到 123 条不花钱、用时少、不需要毅力，收益又落在最大一档的条目。再叠加一个「换回什么」，就是该口径下的优先清单。
-- **看到「不要」开头的节标题不用紧张**：节标题说的是这一节想防住的事（不要早死、不要浪费时间），不是说底下每条都在让你别干什么。真正要做的动作写在条目标题里，一律动词开头，自己就写清了是「做什么」还是「别做什么」。同一节里两种都有：第 4 节既有「把『打算做』写成『几点、在哪、遇到什么就做什么』」，也有「不看电视和滚动新闻」。按条目标题读，不用往节标题的语气上套。
+- **Không cần làm hết**: đây là danh sách để chọn, không phải danh sách việc phải làm. Chọn một hai mục là đủ, phần còn lại khi cần thì quay lại tra. Nhiều người nói «nói thì dễ, làm mới khó», và nói vậy là đúng. Chính người viết cũng chưa làm được phần lớn các mục, viết ra để khi cần thì tìm được. Muốn chọn việc đỡ tốn công, xem gạch đầu dòng «Chỉ muốn xem việc đáng làm nhất» ở dưới.
+- **Muốn nhờ AI tra giúp**: kho có sẵn một skill ([skills/life-decision-guide](skills/life-decision-guide/)), cài được vào Claude Code và Codex. Cài xong, bạn hỏi thẳng «có nên ký bảo lãnh cho bạn vay tiền không», «mỗi ngày đi làm mất hai tiếng có đáng không». Skill tra các mục liên quan trong sách trước, rồi xếp câu trả lời theo cách tính của sách, và ghi rõ chương mấy, mục mấy. Không tìm thấy thì nói không tìm thấy, không tự bịa số. Hướng dẫn của skill hiện vẫn bằng tiếng Trung. Cách cài xem [hướng dẫn trong thư mục đó](skills/life-decision-guide/README.md).
+- **Muốn lọc theo điều kiện**: mở [trang tra cứu trực tuyến](https://meotomo.com/howtolivebetterinvietnam/). Bạn lọc được theo từ khoá, chương và mức bằng chứng. Bạn cũng lọc được theo ba loại chi phí: có tốn tiền không, mất bao nhiêu thời gian, có cần kiên trì không. Các điều kiện dùng chồng lên nhau được. Nội dung trên trang lấy thẳng từ các file trong thư mục book/, nên sách sửa thì trang cũng đổi theo.
+- **Các mục trỏ sang nhau** (kiểu «xem Chương 8, mục 17 (giấy vay nợ)»): trên trang tra cứu, chỗ trỏ này có gạch chân nét đứt. Bấm vào thì trang hiện ngay tiêu đề và phần «Nói dễ hiểu» của mục được trỏ tới. Muốn chuyển hẳn sang mục đó thì bấm «Nhảy tới». Nếu mục đó đang bị bộ lọc ẩn, trang tự bỏ bộ lọc. Đọc thẳng trên GitHub thì không bấm được, nhưng sau mỗi chỗ trỏ đều có từ khoá trong ngoặc. Không chuyển sang vẫn biết đang nói mục nào.
+- **Muốn đọc theo thứ tự**: thứ tự các mục trong một chương không phản ánh hiệu quả cao hay thấp. Chương có nhiều mục thì đầu chương có phần chia nhóm theo chủ đề, bạn chọn nhóm cần đọc.
+- **Muốn đọc offline hoặc gửi cho người khác**: tải [một file HTML đọc offline](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.html). Cả cuốn sách, kèm chức năng tra cứu và lọc, nằm trong một file này. Bấm đúp là mở, không cần máy chủ, không cần mạng, gửi qua Zalo cũng được.
+- **Muốn in hoặc đọc trên điện thoại**: tải [PDF](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.pdf). Bản PDF dàn trang khổ A4, có mục lục kèm số trang và dấu trang, mỗi chương bắt đầu ở trang mới.
+- **Muốn đọc trên Kindle hoặc máy đọc sách khác**: tải [sách điện tử EPUB](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.epub). Với Kindle, gửi file qua Send to Kindle là được.
+- **Muốn nhớ lâu, vài ngày ôn lại một lần**: tải [bộ thẻ Anki](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.apkg), mở bằng Anki là nhập được. Mỗi mục là một thẻ, chia thành bộ con theo chương. Mặt trước là lời khuyên, mặt sau là phần «Nói dễ hiểu», chi phí và mức bằng chứng. Bạn có thể chỉ học vài chương, hoặc lọc theo nhãn. Sau này tải lại và nhập lần nữa thì nội dung thẻ được cập nhật, lịch sử ôn tập vẫn còn.
+- **Bốn bản tải về này tự tạo lại mỗi lần sách được sửa**, đường link tải không đổi. Bản đã gửi cho người khác thì không tự cập nhật, nên lấy bản trực tuyến làm chuẩn.
+- **Không hiểu dãy số**: mỗi mục có một dòng «Nói dễ hiểu». Dòng này dịch cách viết của nghiên cứu ở cột «Lợi ích» thành lời thường, kiểu «nguy cơ tử vong thấp hơn khoảng 12%» hay «bị phạt bao nhiêu tiền». Dòng này chỉ dùng điều đã có ở cột «Lợi ích», không thêm số mới. Chỉ đọc dòng này cũng đủ để quyết định. Cột «Lợi ích» giữ nguyên mọi con số, muốn tự đối chiếu thì xem cột đó.
+- **Chỉ muốn xem kết luận chắc nhất**: trên trang tra cứu, chọn mức bằng chứng A, chỉ còn 499 mục có con số cụ thể, lấy từ phân tích gộp hoặc thử nghiệm lớn.
+- **Chỉ muốn xem việc đáng làm nhất**: chọn hiệu quả/chi phí «rất cao» sẽ được 123 mục. Đó là những mục không tốn tiền, tiện tay làm, không cần kiên trì, mà lợi ích ở mức lớn nhất. Chọn thêm một mục «Đổi lại được gì» thì có danh sách ưu tiên cho thước đo đó.
+- **Đừng lo khi tên chương bắt đầu bằng «Đừng»**: tên chương nói điều chương đó muốn tránh (đừng chết sớm, đừng phí thời gian). Tên chương không có nghĩa mọi mục bên dưới đều bảo bạn đừng làm gì. Việc thật sự phải làm nằm ở tiêu đề từng mục, luôn bắt đầu bằng động từ, tự nói rõ là «làm gì» hay «đừng làm gì». Một chương có cả hai loại. Chương 4 vừa có «Đổi câu "tôi định làm việc này" thành "mấy giờ, ở đâu, gặp tình huống gì thì làm gì"», vừa có «Không bật tivi và đọc tin cuộn liên tục». Hãy đọc theo tiêu đề mục, đừng suy từ giọng của tên chương.
 
-每条建议长这样：
+Mỗi lời khuyên trông như thế này (Chương 5, mục 4, chép nguyên văn):
 
 ```markdown
-### 5. 把家里的食盐换成低钠盐（钾盐）
-- 成本：一袋比普通盐贵几元。买的时候顺手换，不额外占时间。口味几乎不变。
-- 说人话：得过中风或 60 岁以上有高血压的人，把家里的盐换成低钠盐，五年内死亡的概率低约 12%，中风低约 14%。
-- 收益：一项把人随机分成两组的试验，在中国农村做的，20995 人，都是得过卒中的人或者 60 岁以上的高血压病人，跟踪了 4.74 年。结果：用低钠盐的那组比用普通盐的那组，死亡风险低约 12%（RR 0.88）。卒中低约 14%（RR 0.86）。主要心血管事件低约 13%（RR 0.87）。
-- 证据等级：A
-- 来源：Neal B 等 (2021). Effect of Salt Substitution on Cardiovascular Events and Death. NEJM. https://doi.org/10.1056/NEJMoa2105675
-- 备注：争议。试验对象是高危老人，健康年轻人换盐得到的好处要小得多。肾功能不全的人，或者正在吃保钾类药物的人，换盐前先问医生。
+### 4. Không mua vé số
+<!-- 成本标签: 钱=0 时间=少 毅力=否 收益=中 口径=金钱 -->
+- Chi phí: Không tốn tiền. Không mua là tiết kiệm.
+- Nói dễ hiểu: Với xổ số kiến thiết truyền thống, tổng giải thưởng tối đa chỉ bằng 50% tổng giá trị vé phát hành. Nghĩa là cứ 10.000 đồng tiền vé, lâu dài trung bình lấy lại nhiều nhất 5.000 đồng. Trúng giải lớn còn bị trừ thuế 10% trên phần vượt 20 triệu đồng.
+- Lợi ích: Thông tư 75/2013/TT-BTC (bản hợp nhất 2025), Điều 9 khoản 1, quy định tỷ lệ trả thưởng của xổ số truyền thống "tối đa là 50% trên tổng giá trị vé xổ số phát hành". Xổ số cào, bóc biết kết quả ngay tối đa 55%. Xổ số lô tô thủ công tối đa 60%. Tự tính: mỗi 10.000 đồng mua vé xổ số truyền thống, về lâu dài trung bình quay lại người chơi nhiều nhất 5.000 đồng, mất ít nhất một nửa. Nghị định 253/2026/NĐ-CP, Điều 58: tiền trúng thưởng chịu thuế 10% trên phần "vượt trên 20 triệu đồng", tính theo từng vé, từng lần quay (Việt Nam, quy định hiện hành).
+- Mức bằng chứng: A
+- Nguồn: Bộ Tài chính (2025). Văn bản hợp nhất 13/VBHN-BTC hợp nhất Thông tư hướng dẫn hoạt động kinh doanh xổ số, Điều 9. <https://luatvietnam.vn/tai-chinh/van-ban-hop-nhat-13-vbhn-btc-nam-2025-do-bo-tai-chinh-ban-hanh-hop-nhat-thong-tu-huong-dan-chi-tiet-ve-hoat-dong-kinh-doanh-xo-so-407306-d5.html> (bản sao); Chính phủ (2026). Nghị định 253/2026/NĐ-CP, Điều 58. <https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/16/469959-1784171413_v1_1784174315_signed.pdf>
+- Ghi chú: Lâu dài chắc chắn lỗ là do luật định sẵn tỷ lệ trả thưởng, không liên quan đến may rủi. Muốn mua thì coi đó là tiền chơi, không coi là cách để dành tiền. Tỷ lệ trả thưởng của xổ số điện toán (Vietlott) theo văn bản riêng, chưa kiểm.
 ```
 
-## 自己跑一份
+Dòng chú thích `<!-- 成本标签: ... -->` không hiện trên GitHub. Trang tra cứu đọc dòng này để lọc theo chi phí, nên dòng này vẫn giữ cú pháp gốc.
 
-多数人用不着部署：[在线检索页](https://meotomo.com/howtolivebetterinvietnam/)是现成的，要离线就下[离线单文件 HTML](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.html)，双击就开。
+## Tự chạy một bản
 
-真要在自己电脑或服务器上跑：
+Phần lớn người đọc không cần tự dựng: [trang tra cứu trực tuyến](https://meotomo.com/howtolivebetterinvietnam/) đã có sẵn. Muốn đọc offline thì tải [một file HTML đọc offline](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.html), bấm đúp là mở.
+
+Nếu thật sự muốn chạy trên máy mình hoặc máy chủ của mình:
 
 ```bash
 git clone https://github.com/TranPhu1999/HowToLiveBetterAtVietnam.git
@@ -153,127 +135,125 @@ cd HowToLiveBetterAtVietnam
 python -m http.server 8000
 ```
 
-然后浏览器开 `http://localhost:8000/`。检索页是纯静态的，`README.md` 和 `book/` 就是它的数据，没有后端、没有数据库、不用装依赖；把整个目录丢给任何静态服务器（Nginx、GitHub Pages、对象存储）效果一样。注意 `index.html` 必须经 http 打开，直接双击本地文件会空白——浏览器不许网页读本地文件，那种场景请用上面的离线单文件版。
+Sau đó mở trình duyệt ở `http://localhost:8000/`. Trang tra cứu là trang tĩnh. Dữ liệu của nó chính là `README.md` và thư mục `book/`, không có máy chủ ứng dụng, không có cơ sở dữ liệu, không cần cài gói nào. Đặt cả thư mục lên bất kỳ máy chủ tĩnh nào (Nginx, GitHub Pages, kho lưu trữ đối tượng) cũng chạy như nhau. Lưu ý `index.html` phải mở qua http. Bấm đúp file trên máy thì trang trắng, vì trình duyệt không cho trang web đọc file trên máy. Trường hợp đó hãy dùng bản một file HTML ở trên.
 
-想自己生成这四样（平时用不着，Release 里的就是自动生成的）。下面的命令都在仓库根目录（`HowToLiveBetterAtVietnam/`）运行：
+Muốn tự tạo bốn bản tải về (thường không cần, bản trong Release đã được tạo tự động), chạy các lệnh dưới đây ở thư mục gốc của kho (`HowToLiveBetterAtVietnam/`):
 
 ```bash
-npm --prefix tools/epub ci                 # 安装 EPUB 依赖
+npm --prefix tools/epub ci                 # cài thư viện cho EPUB
 npm --prefix tools/epub run build          # EPUB
-node tools/offline/build.mjs               # 离线单文件 HTML
-node tools/pdf/build.mjs                   # PDF，另需 pandoc ≥ 3.1 和 typst ≥ 0.13
-node tools/anki/build.mjs                  # Anki 牌组，要 Node ≥ 22.13（用自带的 node:sqlite）
+node tools/offline/build.mjs               # một file HTML đọc offline
+node tools/pdf/build.mjs                   # PDF, cần thêm pandoc ≥ 3.1 và typst ≥ 0.13
+node tools/anki/build.mjs                  # bộ thẻ Anki, cần Node ≥ 22.13 (dùng node:sqlite có sẵn)
 ```
 
-产物都在 `dist/`。
+Các file tạo ra nằm trong `dist/`.
 
-## 四种资源
+## Bốn thứ cuốn sách muốn giúp bạn giữ
 
-这本书想帮你多留住的不只是寿命，一共四样东西：
+Cuốn sách muốn giúp bạn giữ lại không chỉ tuổi thọ, mà tổng cộng bốn thứ:
 
-- **寿命**：活得更久，少死于本来可以避免的事
-- **时间与精力**：活着的时间不花在没有回报的事上，每天的注意力和体力少被白白耗掉
-- **金钱**：少花冤枉钱，把钱花在收益确定的地方
-- **人身自由**：不因为不知道一条红线，把自己送进拘留所或者看守所
+- **Tuổi thọ**: sống lâu hơn, bớt chết vì những việc lẽ ra tránh được
+- **Thời gian và sức lực**: không tiêu thời gian sống vào việc không có ích, mỗi ngày bớt hao phí sự chú ý và thể lực
+- **Tiền**: bớt tiêu tiền oan, tiêu tiền vào chỗ chắc chắn có lợi
+- **Tự do thân thể**: không vì không biết một lằn ranh pháp luật mà tự đưa mình vào nhà tạm giữ, trại tạm giam
 
-每一条建议都回答两个问题：要花掉什么（钱/时间/精力/毅力），能换回什么（总死亡率变化 / 特定死因下降 / 时间与精力节省 / 金钱节省 / 保障与人身自由）。每条的性价比档由检索页按收益大小和三项成本算出来，想挑划算的就按它筛选。
+Mỗi lời khuyên trả lời hai câu hỏi. Bỏ ra gì: tiền, thời gian, sức lực, sự kiên trì. Đổi lại gì: tổng tỷ lệ tử vong thay đổi, tử vong do một nguyên nhân cụ thể giảm, tiết kiệm thời gian và sức lực, tiết kiệm tiền, có thêm bảo đảm và tự do thân thể. Mức hiệu quả trên chi phí của từng mục do trang tra cứu tính từ độ lớn lợi ích và ba loại chi phí. Muốn chọn việc đáng làm thì lọc theo mức này.
 
-**一条建议的好处落在谁身上，是分档的。** 按「这份好处将来有多大可能回到你自己身上」从高到低：① **你自己**；② **配偶和直系亲属**（父母、子女、祖父母外祖父母、孙子女外孙子女）；③ **朋友、同事和其他亲属**——互惠关系，帮出去的将来可能回来；④ **陌生人**——最低一档，但不是零：回报的概率小，而且你不了解对方性格，还有被讹、被反咬、被报复的一面。不同档不合并计算，写到第 ④ 档时好处和风险一起写。
+**Lợi ích của một lời khuyên rơi vào ai thì chia bậc.** Xếp theo khả năng lợi ích đó sau này quay lại với chính bạn, từ cao xuống thấp: ① **bản thân bạn**; ② **vợ chồng và người thân trực hệ** (cha mẹ, con, ông bà nội ngoại, cháu nội ngoại); ③ **bạn bè, đồng nghiệp và họ hàng khác**, là quan hệ có qua có lại, giúp đi thì sau này có thể được giúp lại; ④ **người lạ**, bậc thấp nhất nhưng không phải bằng không. Khả năng được đền đáp nhỏ, bạn không biết tính người đó, và còn có rủi ro bị vu vạ, bị cắn ngược, bị trả thù. Các bậc không cộng gộp với nhau. Khi viết về bậc ④, lợi ích và rủi ro luôn được viết cùng nhau.
 
-急救那一节照这个读：中国 38,227 例院外心脏骤停里 79.2% 发生在家里，学按压首先是为了按在自家人身上；「看到有人溺水自己不下水」「撞见斗殴别上手拉架」这类规则本身就是自保规则，防的是你从旁观者变成第二个伤者。对陌生人要不要出手是你自己的权衡，条目会把免责条款、自保动作和风险面都写清楚，不替你把它算成非做不可的理由。
+Chương sơ cứu nên đọc theo cách này. Ở ba bệnh viện lớn tại Việt Nam, hai phần ba ca ngừng tim ngoài bệnh viện xảy ra tại nhà. Vì vậy học ép tim trước hết là để cứu người trong nhà. Các quy tắc như «thấy người đuối nước thì đừng tự nhảy xuống», «gặp đánh nhau đừng xông vào can» vốn là quy tắc tự bảo vệ. Chúng giúp bạn không biến từ người đứng xem thành người bị thương thứ hai. Có ra tay giúp người lạ hay không là việc bạn tự cân nhắc. Các mục ghi rõ điều khoản miễn trách nhiệm, động tác tự bảo vệ và rủi ro, không tính sẵn thành lý do bắt buộc bạn phải làm.
 
-死亡率的数字、时间精力的数字、金钱的数字和法律后果，各算各的，不互相折算。这四样对应检索页上那四个「换回什么」，彼此之间不比大小。
+Số về tỷ lệ tử vong, số về thời gian và sức lực, số về tiền và hậu quả pháp lý được tính riêng, không quy đổi sang nhau. Bốn loại này ứng với bốn lựa chọn «Đổi lại được gì» trên trang tra cứu, không so lớn nhỏ giữa chúng.
 
-## 证据分级
+## Mức bằng chứng
 
-每条建议都标注证据等级：
+Mỗi lời khuyên đều ghi mức bằng chứng:
 
-| 等级 | 含义 |
+| Mức | Nghĩa |
 | --- | --- |
-| A | 有具体数字可查，出处是多项研究合并起来的荟萃分析、跟踪很多人很多年的大型队列，或者随机分组的试验（RCT），能说出降了多少（HR、RR、下降百分比） |
-| B | 有研究支持，但说不出一个确切数字；或者只有小样本、单独一项研究撑着 |
-| C | 作者自己的经验，或者大家公认的做法，没有直接的研究文献 |
+| A | Có con số cụ thể để tra. Nguồn là phân tích gộp (gộp kết quả nhiều nghiên cứu), nghiên cứu đoàn hệ lớn theo dõi nhiều người trong nhiều năm, hoặc thử nghiệm chia nhóm ngẫu nhiên (RCT). Nói được giảm bao nhiêu (HR, RR, phần trăm giảm) |
+| B | Có nghiên cứu ủng hộ nhưng không nói được một con số chắc chắn; hoặc chỉ dựa vào mẫu nhỏ, một nghiên cứu đơn lẻ |
+| C | Kinh nghiệm của người viết, hoặc cách làm được thừa nhận rộng rãi, không có tài liệu nghiên cứu trực tiếp |
 
-全书 790 条中 A 级 499 条、B 级 237 条、C 级 54 条，另有 91 条标注了争议、0 处标注了 TODO 待核实。有争议的 A/B 级条目会标注「争议」并列出反方证据。所有来源只引原始文献（期刊论文附 DOI 或 PubMed 链接，或 WHO/CDC/国家统计局等官方机构报告），不引二手转述。官方不公开的案件，少数条目引了有记者署名的原创新闻报道，只用来说明「发生过这类事」，来源栏附网页存档，备注写明「只有媒体报道」。不确定的数字标「待核实」。
+Cả cuốn có 790 mục, trong đó mức A 499 mục, mức B 237 mục, mức C 54 mục. Có 91 mục ghi tranh cãi, 0 chỗ ghi «cần kiểm». Mục mức A hoặc B có tranh cãi thì ghi «Tranh cãi» và nêu bằng chứng phía ngược lại. Nguồn chỉ lấy tài liệu gốc: bài báo khoa học kèm DOI hoặc link PubMed, báo cáo của cơ quan chính thức như WHO, CDC, Cục Thống kê, văn bản luật trên cổng thông tin chính thức. Không dẫn bài thuật lại. Với vụ việc không có công bố chính thức, một số ít mục dẫn bài báo gốc có tên phóng viên. Bài đó chỉ dùng để chứng minh «đã có chuyện như vậy xảy ra». Cột Nguồn kèm bản lưu trang web, cột Ghi chú ghi rõ «chỉ có báo chí đưa tin». Con số chưa chắc thì ghi «cần kiểm».
 
-A 级只说明「有具体数字、出处可核」，不说明这个数字一定是因果。A 级里既有随机分组的试验，也有只跟踪记录、不分组的研究，后者分不清是这件事起了作用，还是做这件事的人本来就更健康。哪一种看收益栏：写着「随机分成两组」的是前者，写着「只记录、不分组」的是后者。法律和政策类条目的 A 级，指的是引到了法条或官方文件原文。
+Mức A chỉ nói «có con số cụ thể, nguồn kiểm được», không nói con số đó chắc chắn là quan hệ nhân quả. Trong mức A có thử nghiệm chia nhóm ngẫu nhiên, cũng có nghiên cứu chỉ theo dõi và ghi lại, không chia nhóm. Loại sau không tách được là việc đó có tác dụng, hay người làm việc đó vốn đã khoẻ hơn. Muốn biết là loại nào thì xem cột Lợi ích. Ghi «chia nhóm ngẫu nhiên» là loại trước, ghi «chỉ theo dõi, không chia nhóm» là loại sau. Với mục về luật và chính sách, mức A nghĩa là đã dẫn được nguyên văn điều luật hoặc văn bản chính thức.
 
-收益栏和说人话里的百分比，多数是比没做的人低几成，不是每一百人里少几个。同样低 12%，本来风险就高的老人少掉的死亡人数，远多于本来风险就很低的年轻人。所以先看说人话里写的是哪些人，再看那个百分比。
+Phần trăm ở cột Lợi ích và dòng Nói dễ hiểu phần lớn là thấp hơn bao nhiêu phần so với người không làm. Đó không phải là cứ một trăm người thì bớt được mấy người. Cùng thấp hơn 12%, người già vốn có nguy cơ cao bớt được nhiều ca tử vong hơn hẳn người trẻ vốn có nguy cơ thấp. Vì vậy hãy xem dòng Nói dễ hiểu nói về nhóm người nào trước, rồi mới xem con số phần trăm.
 
-## 性价比档
+## Mức hiệu quả trên chi phí
 
-证据等级只回答「这个数字可不可信」，不回答「这件事值不值得做」。所以每条还另外标了两样：收益量级（好处有多大）和口径（换回的是哪一类东西）。检索页拿这两样加上三项成本，合出一个性价比档：
+Mức bằng chứng chỉ trả lời «con số này có tin được không», không trả lời «việc này có đáng làm không». Vì vậy mỗi mục còn ghi thêm hai thứ: độ lớn lợi ích (lợi được nhiều hay ít) và thước đo (đổi lại loại gì). Trang tra cứu lấy hai thứ này cộng với ba loại chi phí để ghép thành mức hiệu quả trên chi phí:
 
-| 维度 | 取值 | 怎么定的 |
+| Tiêu chí | Giá trị | Cách định |
 | --- | --- | --- |
-| 口径 | 换寿命 / 换钱 / 换时间精力 / 换人身自由 | 看这条主要换回的是什么。**不同口径之间不做比较**，「总死亡率降 12%」和「每年省 500 元」不在一把尺子上，没法分高下 |
-| 收益量级 | 大 / 中 / 小 | 尽量照着条目自己的「收益」栏，按事先定好的界线套，不凭感觉：换寿命看降了百分之几（≥20% 为大，10% 及以上、不到 20% 为中，<10%、或者只量到中间指标而没量到最终结果的为小）；换钱看金额（万元级为大，数百到数千为中，几十元为小）；换人身自由看后果（避免刑事责任为大，避免拘留或行政处罚为中，避免民事纠纷为小）；换时间精力看省下多少（每天省出小时级为大，每周小时级为中，只省一次的为小） |
-| 性价比 | 极高 / 高 / 一般 | 好处大、三项成本都在最低档 = 极高；好处大、成本不高，或者好处中等、三项成本都在最低档 = 高；剩下的 = 一般 |
+| Thước đo | Đổi lấy tuổi thọ / Đổi lấy tiền / Đổi lấy thời gian, sức lực / Đổi lấy tự do bản thân | Xem mục này chủ yếu đổi lại được gì. **Không so giữa các thước đo**: «tổng tỷ lệ tử vong giảm 12%» và «mỗi năm tiết kiệm 500 nghìn đồng» không đo bằng cùng một thước, không phân cao thấp được |
+| Độ lớn lợi ích | Lớn / Vừa / Nhỏ | Cố gắng lấy theo cột «Lợi ích» của chính mục đó, áp vào ngưỡng định sẵn, không theo cảm tính. Đổi lấy tuổi thọ: xem giảm bao nhiêu phần trăm (từ 20% trở lên là lớn; từ 10% đến dưới 20% là vừa; dưới 10%, hoặc chỉ đo được chỉ số trung gian mà chưa đo được kết cục cuối là nhỏ). Đổi lấy tiền: xem số tiền (cỡ hàng chục triệu đồng trở lên là lớn, cỡ một đến vài triệu đồng là vừa, cỡ vài trăm nghìn đồng là nhỏ). Đổi lấy tự do: xem hậu quả (tránh được trách nhiệm hình sự là lớn, tránh bị tạm giữ hoặc xử phạt hành chính là vừa, tránh tranh chấp dân sự là nhỏ). Đổi lấy thời gian, sức lực: xem tiết kiệm được bao nhiêu (mỗi ngày cỡ hàng giờ là lớn, mỗi tuần cỡ hàng giờ là vừa, chỉ tiết kiệm một lần là nhỏ) |
+| Hiệu quả/chi phí | Rất cao / Cao / Bình thường | Lợi ích lớn, ba loại chi phí đều ở mức thấp nhất thì rất cao. Lợi ích lớn mà chi phí không cao, hoặc lợi ích vừa mà ba loại chi phí đều ở mức thấp nhất thì cao. Còn lại là bình thường |
 
-三项成本的最低档是「不花钱、用时少、不需要毅力」。「用时少」指一次花几分钟以内，或顺手就能做。
+Mức thấp nhất của ba loại chi phí là «không tốn tiền, tiện tay làm, không cần kiên trì». «Tiện tay làm» nghĩa là mỗi lần chỉ mất vài phút, hoặc làm luôn khi đang làm việc khác.
 
-全书 790 条中性价比极高 123 条（16%）、高 349 条（44%）、一般 318 条（40%）。中间那档条数多是有意的：底下的收益量级本来就只分大、中、小三级，再往细里切就是装出来的精确。
+Cả cuốn có 790 mục: hiệu quả/chi phí rất cao 123 mục (16%), cao 349 mục (44%), bình thường 318 mục (40%). Mức giữa có nhiều mục là cố ý. Độ lớn lợi ích bên dưới chỉ chia ba bậc lớn, vừa, nhỏ, chia nhỏ hơn nữa chỉ là làm ra vẻ chính xác.
 
-**这一档是作者自己的判断，不是证据**，按本书的标准它本身只算 C 级；它和证据等级是两回事，谁也不影响谁。一条可以证据是 A 级、性价比却只算一般（带状疱疹疫苗有 97.2% 效力的三期 RCT，但两针三四千元、带状疱疹很少致命），也可以证据只有 C 级、性价比却极高（手机设锁屏密码、SIM 卡设 PIN 码）。「一般」不等于不该做——全书的条目都是建议做的，只是这一档得你自己掂量那笔花销值不值。
+**Mức này là đánh giá của người viết, không phải bằng chứng.** Theo chuẩn của sách, bản thân nó chỉ tính là mức C. Nó và mức bằng chứng là hai chuyện khác nhau, không cái nào ảnh hưởng cái nào. Một mục có thể có bằng chứng mức A mà hiệu quả/chi phí chỉ bình thường. Ví dụ vắc xin zona có thử nghiệm giai đoạn 3 cho hiệu lực 97.2%, nhưng hai mũi khoảng 7,4 triệu đồng, và zona hiếm khi gây tử vong. Một mục cũng có thể chỉ có bằng chứng mức C mà hiệu quả/chi phí rất cao, như đặt mật khẩu khoá màn hình điện thoại và mã PIN cho SIM. «Bình thường» không có nghĩa là không nên làm. Mọi mục trong sách đều là việc nên làm, chỉ là ở mức này bạn phải tự cân nhắc khoản chi đó có đáng không.
 
-## 读懂数字（术语表）
+## Đọc hiểu con số (thuật ngữ)
 
-正文尽量用日常说法，但引用研究的时候免不了出现几个统计名词。看不懂就查这张表；在线检索页里，把鼠标停在带虚线的词上（手机上点一下）也会弹出解释。
+Nội dung cố gắng dùng lời thường, nhưng khi dẫn nghiên cứu thì khó tránh vài thuật ngữ thống kê. Không hiểu thì tra bảng này. Trên trang tra cứu, để chuột lên chữ có gạch chân nét đứt (trên điện thoại thì chạm vào) cũng sẽ hiện lời giải thích.
 
 <details>
-<summary>展开 41 条术语（总死亡率、HR、RR、95% CI、荟萃分析、BMI、LPR、定金与订金……）</summary>
+<summary>Mở 40 thuật ngữ (tổng tỷ lệ tử vong, HR, RR, 95% CI, phân tích gộp, BMI, đặt cọc…)</summary>
 
-| 术语 | 意思 |
+| Thuật ngữ | Nghĩa |
 | --- | --- |
-| 总死亡率 | 一段时间里，一群人当中死掉的人占多大比例，不管死于什么原因。本书用它衡量「活得久不久」。研究原文里叫全因死亡率，英文缩写 ACM |
-| HR | 瞬时风险比。比较的是随访过程中，仍未出事的人在当时出事的快慢。HR 0.87 表示这一风险低 13%，不等于一段时间内出事的概率低 13% |
-| RR | 相对风险。两组人在相同观察期内出事的概率之比。RR 0.87 表示相对低 13%，不是每一百人少出事 13 个 |
-| OR | 比值比。先分别算出两组「出事的概率 ÷ 不出事的概率」，再比较这两个比值。它不等于概率之比，只有结局很少见时才近似 RR，不能一律换算成概率高几成、低几成 |
-| IRR | 发病率之比。发病率是一段时间里新得这个病的人占多大比例，两组相除，读法同 RR |
-| RaR | 发生次数之比。比的是事情发生了多少次（比如摔了多少跤），不是多少人出事，读法同 RR |
-| 标准化死亡比 | 英文缩写 SMR。这群人实际死了多少人，除以「同样年龄的普通人本该死多少人」。5.86 就是死的人数是同龄人的 5.86 倍 |
-| 风险差 | 两组出事的概率相减，直接得出「每一千人里多出几个」。倍数只说翻了几倍，风险差说的是实实在在多了多少人 |
-| 95% CI | 95% 置信区间。研究算出的数字总有误差，这是真实情况很可能落在的范围。倍数类的数字，范围跨过了 1；加减类的数字，范围跨过了 0，就说明两组的差别可能只是碰巧，文中会写「无统计学意义」 |
-| RCT | 随机对照试验。用抽签一样的办法把人分成两组，一组做这件事，一组不做，过后比结果差多少。要证明「是这件事起了作用」，这种做法最有说服力 |
-| 荟萃分析 | 把很多项研究的结果凑到一起重新算，得出一个总的数字。也叫 meta 分析 |
-| 队列 | 队列研究。挑一大群人跟踪很多年，记录谁出了事。能看出两件事常一起出现，但不足以证明是前一件造成了后一件 |
-| 观察性 | 观察性研究。研究者只在旁边记录，不安排谁做、谁不做。结果容易被别的因素带偏（见本表的混杂、反向因果两条），数字要打点折看 |
-| 混杂 | 有第三个因素同时牵动着前因和后果，让两件事看起来像有因果。比如爱吃菜的人往往也更爱运动，分不清是哪一样在起作用 |
-| 反向因果 | 因果的方向弄反了：看着像前一件引起后一件，其实是后一件引起前一件。不是睡得多让人早死，而是病重的人睡得多 |
-| d、g | 效应量，表示两组的差距有多大。把差距换算成「相当于几倍的常见波动幅度」：0.2 算小，0.5 中等，0.8 大 |
-| r | 相关系数。两件事跟着一起变的紧密程度，取值从 -1 到 1，0.1 算弱、0.3 中等、0.5 算强 |
-| MET | 运动强度的单位。安静坐着是 1 MET，快走约 3 到 4 MET。写成 MET·h，就是强度乘以做了几小时，表示一共动了多少 |
-| GRADE | 国际上通用的一套打分办法，给一项证据有多可靠评级，分高、中、低、极低四档 |
-| 意向筛查分析 | 算效果时按「通知了谁去做筛查」算，不按「谁真的去做了」算。被通知的人里总有没去的，所以这种算法会把筛查对真去做的人的好处算低 |
-| 包年 | 统计一个人一共抽了多少烟的单位。每天抽几包乘以抽了几年，30 包年就是每天一包抽了 30 年 |
-| BMI | 体重指数，看胖瘦常用的一个数：体重的公斤数，除以身高米数的平方 |
-| LDL | 低密度脂蛋白胆固醇，俗称坏胆固醇 |
-| eGFR | 估算肾小球滤过率，衡量肾脏过滤能力的一项指标，单位 mL/min/1.73 m²。数越低说明肾功能越差，慢性肾病分几期就按它定 |
-| HBsAg | 乙肝表面抗原，化验单上的一项。结果是阳性，表示已经感染了乙肝病毒 |
-| HPV | 人乳头瘤病毒。它分很多型，其中一部分型长期感染会导致宫颈癌 |
-| LDCT | 低剂量胸部 CT，辐射量约为普通 CT 的五分之一到十分之一 |
-| PM2.5 | 飘在空气里的细颗粒物，直径在 2.5 微米以下 |
-| NOVA | 一种给食品分类的办法，按加工得有多厉害分成四类，「超加工食品」就是其中的第四类 |
-| LPR | 贷款市场报价利率。国内贷款利率的基准，每月 20 日公布一次，房贷利率和民间借贷的利息上限都照着它算 |
-| 一裁终局 | 劳动仲裁的结果下来就直接生效，单位不能再拿这件事去法院起诉 |
-| 粗结婚率、粗离婚率 | 每一千人里，当年登记结婚、登记离婚的对数。另外还有个数叫离结比，是当年离婚对数除以结婚对数，和这两个不是一回事，别混着看 |
-| AED | 自动体外除颤器。公共场所常见的红色或黄色急救箱，开机以后跟着语音提示做就行，要不要电击由它自己判断 |
-| CPR | 心肺复苏。心脏骤停时用力按压胸口，让血继续流动 |
-| 3C 认证 | 中国强制性产品认证。列进目录的那些产品，没印这个标志就不准出厂、不准卖 |
-| ICP 备案 | 网站或 App 正式上线之前，到工信部的系统里登记一道手续 |
-| 等级保护 | 网络安全等级保护制度。按一套系统有多重要分成几个级别，级别越高，要做的安全措施越多 |
-| GPL | 一种开源许可证。用了这类代码做出来的东西，往外发的时候通常也得把自己的代码一起公开 |
-| 竞业限制 | 和公司签的一种约定：离职后一段时间内不去同行的对手那里上班。这段时间公司要按月给你补偿，最长 2 年 |
-| 认缴出资 | 注册公司时承诺要投进去的钱。承诺了就得在法律定的期限内真掏出来，不是写个数字好看 |
-| 定金与订金 | 两个词只差一个字，效力差很多：定金有罚则，收钱的一方反悔要双倍退还，金额最多为合同额的 20%；订金只是提前付的钱，反悔没有这个罚则 |
-| 一审按规定 6 个月内审完 | 书里说的是法律给法院定的期限，不是实际要等多久。民事案子一审走普通程序，法院要在立案后 6 个月内审完，有特殊情况经批准可以延长。走简易程序的是 3 个月。做鉴定、公告送达的时间不算在里面，所以实际常常比这更久 |
+| tổng tỷ lệ tử vong、tử vong do mọi nguyên nhân | Trong một khoảng thời gian, trong một nhóm người có bao nhiêu phần chết, không kể chết vì nguyên nhân gì. Sách dùng nó để đo «sống lâu hay không». Tiếng Anh viết tắt là ACM |
+| HR | Tỷ số nguy cơ (hazard ratio). So tốc độ xảy ra sự việc ở những người chưa gặp sự việc đó, tại từng thời điểm trong lúc theo dõi. HR 0.87 nghĩa là nguy cơ này thấp hơn 13%, không có nghĩa xác suất xảy ra trong cả giai đoạn thấp hơn 13% |
+| RR | Nguy cơ tương đối. Tỷ số giữa xác suất xảy ra sự việc ở hai nhóm trong cùng thời gian theo dõi. RR 0.87 nghĩa là thấp hơn 13% so với nhóm kia, không phải cứ một trăm người thì bớt 13 người |
+| OR | Tỷ số chênh. Mỗi nhóm tính «xác suất xảy ra chia cho xác suất không xảy ra», rồi so hai con số đó với nhau. Nó không bằng tỷ số xác suất. Chỉ khi kết cục hiếm thì nó mới gần với RR, không được đổi thẳng thành xác suất cao hơn hay thấp hơn bao nhiêu |
+| IRR | Tỷ số tỷ suất mới mắc. Đọc như RR (nguy cơ tương đối). Dùng khi so số ca mới mắc trên mỗi người-năm giữa hai nhóm. Có chỗ trong sách gọi là tỷ số tỷ lệ mắc |
+| RaR | Tỷ số tần suất. So số lần sự việc xảy ra (ví dụ ngã bao nhiêu lần), không so số người gặp chuyện. Đọc như RR |
+| SMR | Tỷ số tử vong chuẩn hoá. Số người thực tế đã chết trong nhóm này, chia cho số người lẽ ra sẽ chết ở người bình thường cùng tuổi. 5.86 nghĩa là số người chết gấp 5.86 lần người cùng tuổi |
+| chênh lệch nguy cơ | Lấy xác suất gặp chuyện của hai nhóm trừ cho nhau, ra luôn «cứ một nghìn người thì nhiều hơn mấy người». Con số gấp mấy lần chỉ nói tăng mấy lần, chênh lệch nguy cơ nói thật sự nhiều hơn bao nhiêu người |
+| 95% CI | Khoảng tin cậy 95%. Con số nghiên cứu tính ra luôn có sai số, đây là khoảng mà giá trị thật rất có thể nằm trong. Với số dạng tỷ số, khoảng này vắt qua 1; với số dạng cộng trừ, khoảng này vắt qua 0, nghĩa là khác biệt giữa hai nhóm có thể chỉ là ngẫu nhiên. Khi đó sách ghi «không có ý nghĩa thống kê» |
+| RCT | Thử nghiệm ngẫu nhiên có đối chứng. Chia người thành hai nhóm theo cách giống bốc thăm, một nhóm làm việc đó, một nhóm không làm, sau đó so kết quả. Muốn chứng minh «chính việc này có tác dụng» thì cách này thuyết phục nhất |
+| phân tích gộp | Gom kết quả của nhiều nghiên cứu rồi tính lại, ra một con số chung. Còn gọi là meta-analysis |
+| đoàn hệ | Nghiên cứu đoàn hệ. Chọn một nhóm lớn rồi theo dõi nhiều năm, ghi lại ai gặp chuyện gì. Cách này cho thấy hai việc hay đi cùng nhau, nhưng chưa đủ chứng minh việc trước gây ra việc sau |
+| nghiên cứu quan sát | Người nghiên cứu chỉ đứng ngoài ghi lại, không sắp xếp ai làm, ai không làm. Kết quả dễ bị yếu tố khác kéo lệch (xem hai dòng gây nhiễu và nhân quả ngược trong bảng này), nên con số cần đọc dè dặt |
+| gây nhiễu | Có một yếu tố thứ ba cùng lúc tác động lên cả nguyên nhân và kết quả, làm hai việc trông như có quan hệ nhân quả. Ví dụ người hay ăn rau thường cũng hay vận động, không tách được thứ nào có tác dụng |
+| nhân quả ngược | Hướng nhân quả bị đảo: trông như việc trước gây ra việc sau, thật ra việc sau gây ra việc trước. Ví dụ không phải ngủ nhiều làm người ta chết sớm, mà người bệnh nặng thì ngủ nhiều |
+| SMD、d、g | Độ lớn hiệu ứng, cho biết hai nhóm chênh nhau bao nhiêu. Khoảng chênh được quy ra «bằng mấy lần mức dao động thường gặp»: 0.2 là nhỏ, 0.5 là vừa, 0.8 là lớn |
+| r | Hệ số tương quan. Hai việc thay đổi theo nhau chặt đến đâu, từ -1 đến 1. 0.1 là yếu, 0.3 là vừa, 0.5 là mạnh |
+| MET | Đơn vị đo cường độ vận động. Ngồi yên là 1 MET, đi bộ nhanh khoảng 3 đến 4 MET. Viết MET·giờ là cường độ nhân số giờ, cho biết tổng cộng đã vận động bao nhiêu |
+| GRADE | Một cách chấm điểm dùng phổ biến trên thế giới, để xếp hạng một bằng chứng đáng tin đến đâu. Có bốn mức: cao, vừa, thấp, rất thấp |
+| phân tích theo lời mời sàng lọc | Khi tính hiệu quả, tính theo «ai được mời đi sàng lọc», không tính theo «ai thật sự đã đi». Trong số người được mời luôn có người không đi, nên cách tính này làm lợi ích với người thật sự đi sàng lọc trông thấp hơn |
+| bao-năm | Đơn vị đo một người đã hút tổng cộng bao nhiêu thuốc lá. Số bao mỗi ngày nhân số năm đã hút. 30 bao-năm là mỗi ngày một bao trong 30 năm |
+| BMI | Chỉ số khối cơ thể, con số hay dùng để xem béo hay gầy: cân nặng tính bằng kg, chia cho bình phương chiều cao tính bằng mét |
+| LDL | Cholesterol LDL, thường gọi là mỡ máu xấu |
+| eGFR | Mức lọc cầu thận ước tính, chỉ số đo khả năng lọc của thận, đơn vị mL/phút/1.73 m². Số càng thấp thì thận càng yếu. Bệnh thận mạn chia giai đoạn theo chỉ số này |
+| HBsAg | Kháng nguyên bề mặt viêm gan B, một dòng trên phiếu xét nghiệm. Kết quả dương tính nghĩa là đã nhiễm virus viêm gan B |
+| HPV | Virus gây u nhú ở người. Có nhiều type, trong đó một số type nhiễm lâu dài sẽ gây ung thư cổ tử cung |
+| LDCT | Chụp CT ngực liều thấp, liều tia khoảng một phần năm đến một phần mười CT thường |
+| PM2.5 | Bụi mịn lơ lửng trong không khí, đường kính từ 2.5 micromet trở xuống |
+| NOVA | Một cách phân loại thực phẩm theo mức độ chế biến, chia bốn nhóm. «Thực phẩm siêu chế biến» là nhóm thứ tư |
+| AED | Máy khử rung tim tự động ngoài cơ thể. Bật máy lên rồi làm theo lời máy hướng dẫn, máy tự quyết định có cần sốc điện hay không |
+| CPR | Hồi sức tim phổi. Khi tim ngừng đập thì ấn mạnh vào ngực để máu tiếp tục chảy |
+| dấu hợp quy | Dấu CR trên hàng hoá thuộc danh mục bắt buộc phải chứng nhận hoặc công bố phù hợp quy chuẩn kỹ thuật. Đồ điện, đồ chơi trẻ em và nhiều loại hàng khác thiếu dấu này thì nên bỏ qua |
+| thông báo website bán hàng | Thủ tục báo với Bộ Công Thương trước khi website hoặc ứng dụng bán hàng chính thức hoạt động |
+| GPL | Một loại giấy phép mã nguồn mở. Dùng mã nguồn loại này làm sản phẩm thì khi phát hành ra ngoài thường cũng phải công khai mã nguồn của mình |
+| không cạnh tranh | Thoả thuận trong hợp đồng: sau khi nghỉ việc, trong một thời gian không sang làm cho đối thủ cùng ngành. Khi ký, đọc kỹ thời hạn cấm, ngành bị cấm và khoản phạt |
+| vốn điều lệ | Số vốn các thành viên cam kết góp khi lập công ty. Đã cam kết thì phải góp thật trong thời hạn luật định, công ty trách nhiệm hữu hạn là 90 ngày từ ngày được cấp giấy chứng nhận đăng ký doanh nghiệp. Không phải ghi cho đẹp |
+| đặt cọc | Bên đặt cọc từ chối giao kết hoặc thực hiện hợp đồng thì mất tiền cọc. Bên nhận cọc từ chối thì phải trả lại tiền cọc và thêm một khoản bằng tiền cọc, trừ khi hai bên thoả thuận khác. Tiền trả trước chỉ là trả trước một phần tiền, không có khoản phạt này |
+| thủ tục rút gọn | Cách toà giải quyết nhanh vụ án dân sự đơn giản, chứng cứ rõ, thời hạn ngắn hơn thủ tục thường |
+| thời hạn chuẩn bị xét xử | Sách ghi thời hạn luật đặt ra cho toà, không phải thời gian bạn thật sự phải chờ. Vụ án dân sự: 4 tháng từ ngày toà thụ lý, có thể gia hạn tối đa 2 tháng. Vụ án lao động: 2 tháng, gia hạn không quá 1 tháng. Thực tế thường lâu hơn |
+| trọng tài lao động | Hội đồng trọng tài lao động giải quyết tranh chấp giữa người lao động và công ty. Hội đồng chỉ giải quyết khi hai bên cùng đồng ý chọn, không thì ra toà |
 
 </details>
 
-## 目录
+## Mục lục
 
 1. [Đừng chết sớm](book/01-dung-chet-som.md): tai nạn giao thông, cháy nổ và gas, ngộ độc (rượu pha methanol, nấm, tiết canh), vắc xin, sàng lọc ung thư, sốt xuất huyết, lao, khủng hoảng tâm lý và ý nghĩ tự tử, di chứng sau khi được cứu sống
-2. [Đừng chết dần mòn](book/02-dung-chet-dan-mon.md): thuốc lá, thuốc lào, trầu cau, rượu bia và cách cai (thuốc hỗ trợ, ngày bỏ thuốc, tổng đài 1800 6606, không chuyển sang thuốc lá điện tử vì đã bị cấm, đừng tự cai khi đã nghiện rượu nặng), vận động, giấc ngủ, ăn uống (muối ít natri, các loại hạt, ngũ cốc nguyên hạt, thịt chế biến sẵn, dầu ăn đóng chai, dầu thực vật thay mỡ lợn), ngồi lâu, ngủ trưa, thức khuya, làm ca đêm, máy hút mùi, bốc hoả quanh tuổi mãn kinh, nuôi chó, xét nghiệm mỡ máu, tiền đái tháo đường, đồ khô bị mốc, gỏi cá và sán lá gan nhỏ. Thước đo: tỷ lệ tử vong chung hoặc theo bệnh. Bài dài xem [docs/生物钟和夜班.md](docs/生物钟和夜班.md) (tiếng Trung, chưa dịch).
+2. [Đừng chết dần mòn](book/02-dung-chet-dan-mon.md): thuốc lá, thuốc lào, trầu cau, rượu bia và cách cai (thuốc hỗ trợ, ngày bỏ thuốc, tổng đài 1800 6606, không chuyển sang thuốc lá điện tử vì đã bị cấm, đừng tự cai khi đã nghiện rượu nặng), vận động, giấc ngủ, ăn uống (muối ít natri, các loại hạt, ngũ cốc nguyên hạt, thịt chế biến sẵn, dầu ăn đóng chai, dầu thực vật thay mỡ lợn), ngồi lâu, ngủ trưa, thức khuya, làm ca đêm, máy hút mùi, bốc hoả quanh tuổi mãn kinh, nuôi chó, xét nghiệm mỡ máu, tiền đái tháo đường, đồ khô bị mốc, gỏi cá và sán lá gan nhỏ. Thước đo: tỷ lệ tử vong chung hoặc theo bệnh. Bài dài xem [docs/dong-ho-sinh-hoc-va-ca-dem.md](docs/dong-ho-sinh-hoc-va-ca-dem.md).
 3. [Đừng phí sức lực](book/03-dung-phi-suc-luc.md): giấc ngủ, bị cắt ngang, làm nhiều việc cùng lúc, nợ quan hệ, mạng xã hội, giận dữ và tâm trạng sa sút, khi làm việc với cơ quan nên trông đợi điều gì, đau bụng kinh đừng cố chịu, mất ngủ kéo dài thì làm liệu pháp nhận thức hành vi, ngáy và ngừng thở khi ngủ thì đi đo giấc ngủ. Thước đo: sức lực và thời gian.
 4. [Đừng phí thời gian](book/04-dung-phi-thoi-gian.md): việc không sinh lợi, chi phí chìm, ước tính thời gian, họp, trì hoãn (né cảm giác khó chịu, đổi môi trường, đặt cược tiền, thói quen mất bao lâu, tài liệu tự giúp), thuê người làm việc nhà, video ngắn, đi làm xa. Thước đo: thời gian.
 5. [Đừng phí tiền](book/05-dung-phi-tien.md): gia hạn tự động, vé số, thẻ tín dụng và vay tiêu dùng, trẻ nạp tiền game và tặng quà livestream, quyết toán thuế thu nhập cá nhân, phí quỹ và quỹ chỉ số, bảo hiểm hưu trí tự nguyện, bảo hiểm xe, trả trước, mua online và livestream, thực phẩm không an toàn, vòng tay đá và đồng hồ không tính là đầu tư, giấy kiểm định đá quý, tám mục về bảo hiểm (chỉ mua cho tổn thất không gánh nổi, tử kỳ cho người kiếm tiền, huỷ trong 21 ngày, vay ngân hàng không bắt buộc mua bảo hiểm, người thụ hưởng), sàn tiền mã hoá chưa được cấp phép, tự đóng bảo hiểm xã hội tự nguyện, mua xe mới, xe cũ và phí đại lý, đi tour bị đưa vào cửa hàng, nhân viên ngân hàng mời mua sản phẩm lãi cao. Thước đo: tiền.
@@ -308,27 +288,27 @@ A 级只说明「有具体数字、出处可核」，不说明这个数字一定
 34. [Thuốc trong nhà: dùng sao cho khỏi gặp chuyện](book/34-thuoc-trong-nha.md): paracetamol uống trùng, trẻ sốt không dùng aspirin, nimesulide, analgin, nhóm ibuprofen và xuất huyết dạ dày, trẻ dưới 2 tuổi và thuốc ho cảm, mang thai từ tuần 20, omeprazole tự mua, cảm lạnh không cần kháng sinh, tiêu chảy uống oresol, đau đầu do lạm dụng thuốc, dọn tủ thuốc, kháng sinh và rượu, thuốc chống dị ứng và lái xe, bưởi chùm và thuốc, bệnh thận và thuốc giảm đau, khế. Thước đo: tỷ lệ tử vong và biến cố sức khỏe.
 35. [Thảm hoạ lớn: chuẩn bị đến mức nào thì đáng](book/35-tham-hoa-lon.md): đừng vào hầm chui, đường ngập khi mưa lớn, đừng xuống tầng hầm khi đường đã ngập, lũ quét và sạt lở ở vùng núi, nắng nóng và người già, máy phát điện trong nhà, đi máy bay đếm hàng ghế tới lối thoát, sóng thần, sự cố hạt nhân, bị vùi trong nhà sập, bão. Thước đo: tỷ lệ tử vong. Tích trữ đồ «ngày tận thế» xem Chương 6, mục 36.
 
-「不要早死」「不要浪费时间」这类节标题说的是这一节想防住的结果，条目本身要做还是别做，以条目标题为准。长文另见 [docs/家庭应急装备清单.md](docs/家庭应急装备清单.md)、[docs/做平台要办哪些证.md](docs/做平台要办哪些证.md)、[docs/结婚划不划算.md](docs/结婚划不划算.md) 、[docs/遇到陌生人出事该不该停.md](docs/遇到陌生人出事该不该停.md)、[docs/生物钟和夜班.md](docs/生物钟和夜班.md)，以及四份按时间排的场景清单：[docs/被裁了之后先做什么.md](docs/被裁了之后先做什么.md)、[docs/孩子出生前后要办的事.md](docs/孩子出生前后要办的事.md)、[docs/刚确诊慢性病之后.md](docs/刚确诊慢性病之后.md) 和 [docs/换工作、换城市之前.md](docs/换工作、换城市之前.md)。每条来源的核实过程记录在 [docs/核实记录](docs/核实记录/)。
+Những tên chương như «Đừng chết sớm», «Đừng phí thời gian» nói kết quả mà chương đó muốn tránh. Mỗi mục nên làm hay đừng làm thì theo tiêu đề của mục. Bài dài xem thêm [docs/do-du-phong-trong-nha.md](docs/do-du-phong-trong-nha.md) (đồ dự phòng trong nhà), [docs/lam-nen-tang-can-giay-phep-gi.md](docs/lam-nen-tang-can-giay-phep-gi.md) (làm nền tảng cần giấy phép gì), [docs/ket-hon-co-dang-khong.md](docs/ket-hon-co-dang-khong.md) (kết hôn có đáng không), [docs/gap-nguoi-la-gap-nan.md](docs/gap-nguoi-la-gap-nan.md) (gặp người lạ gặp nạn), [docs/dong-ho-sinh-hoc-va-ca-dem.md](docs/dong-ho-sinh-hoc-va-ca-dem.md) (đồng hồ sinh học và ca đêm). Có thêm bốn danh sách việc cần làm xếp theo thời gian: [docs/bi-cho-nghi-viec-lam-gi-truoc.md](docs/bi-cho-nghi-viec-lam-gi-truoc.md) (bị cho nghỉ việc thì làm gì trước), [docs/viec-can-lam-truoc-sau-khi-sinh.md](docs/viec-can-lam-truoc-sau-khi-sinh.md) (việc cần làm trước và sau khi sinh), [docs/moi-biet-mac-benh-man-tinh.md](docs/moi-biet-mac-benh-man-tinh.md) (mới biết mắc bệnh mạn tính) và [docs/truoc-khi-doi-viec-doi-thanh-pho.md](docs/truoc-khi-doi-viec-doi-thanh-pho.md) (trước khi đổi việc, đổi thành phố). Quá trình kiểm chứng nguồn của từng mục ghi trong [docs/kiem-chung](docs/kiem-chung/).
 
-本书在 Claude Code 协助下编写：查找原始文献、逐条核对数字与原文是否一致、维护交叉引用和构建脚本。选题、取舍和最终审定由作者负责，每条数字都能在来源栏的原文里找到。
+Cuốn sách được viết với sự hỗ trợ của Claude Code: tìm tài liệu gốc, đối chiếu từng con số với nguyên văn, giữ tham chiếu chéo và các script dựng sách. Chọn chủ đề, chọn bỏ và duyệt cuối cùng là việc của người viết. Mọi con số đều tìm được trong nguyên văn ở cột Nguồn.
 
-仓库根目录的 `index.html` 是在线检索页：按关键词、章节、证据等级和成本维度（花钱、花时间、要毅力）筛选条目，章节目录和术语表从本文件读取，条目正文从 `book/` 下的章节文件读取。在仓库设置里开启 GitHub Pages（Deploy from a branch，分支 main，目录 /）后即可访问。`tools/epub/` 是电子书生成脚本，在仓库根目录跑 `npm --prefix tools/epub ci && npm --prefix tools/epub run build` 在本地出一本 EPUB 到 `dist/`；GitHub Actions 在正文改动后自动跑同一个脚本并更新 Release。
+File `index.html` ở thư mục gốc của kho là trang tra cứu trực tuyến. Trang này lọc mục theo từ khoá, chương, mức bằng chứng và các loại chi phí (tốn tiền, tốn thời gian, cần kiên trì). Mục lục và bảng thuật ngữ lấy từ file này, nội dung các mục lấy từ các file chương trong `book/`. Bật GitHub Pages trong phần cài đặt của kho (Deploy from a branch, nhánh main, thư mục /) là xem được. `tools/epub/` là script tạo sách điện tử. Chạy `npm --prefix tools/epub ci && npm --prefix tools/epub run build` ở thư mục gốc của kho để tạo một file EPUB vào `dist/`. GitHub Actions tự chạy script này mỗi khi nội dung sách thay đổi và cập nhật bản trong Release.
 
-## 正文
+## Nội dung chính
 
-正文按节拆成 35 个文件放在 [book/](book/)，点上面目录里的节名进入。拆开是因为单文件已经超过 GitHub 渲染 Markdown 的 512 KB 上限，后面的节显示不出来；[在线检索页](https://meotomo.com/howtolivebetterinvietnam/)会把这些文件合起来读，用法不变。
+Nội dung chia theo chương thành 35 file trong [book/](book/), bấm tên chương trong mục lục ở trên để đọc. Sách được tách ra vì một file duy nhất đã vượt giới hạn 512 KB khi GitHub hiển thị Markdown, các chương phía sau không hiện ra được. [Trang tra cứu trực tuyến](https://meotomo.com/howtolivebetterinvietnam/) đọc gộp các file này, cách dùng không đổi.
 
-## 许可
+## Giấy phép
 
-正文用 [CC BY 4.0](LICENSE) 发布，范围是 book/、docs/ 和本 README 的文字。你可以转载、改编、商用，不用来问作者，但要做到三件事：
+Nội dung phát hành theo [CC BY 4.0](LICENSE), gồm phần chữ trong book/, docs/ và README này. Bạn được đăng lại, chỉnh sửa, dùng vào việc thương mại mà không cần hỏi người viết, nhưng phải làm ba việc:
 
-- 写明出处：「高性价比人生指南」，附上仓库链接 https://github.com/TranPhu1999/HowToLiveBetterAtVietnam 。
-- 附上许可证链接 https://creativecommons.org/licenses/by/4.0/ 。
-- 改过内容的要写明改过。书里的法条、补贴标准和截止日期经常更新，建议同时写上你同步的是哪一天的版本。
+- Ghi nguồn: «Cẩm nang sống ở Việt Nam», kèm link kho https://github.com/TranPhu1999/HowToLiveBetterAtVietnam . Bản này phỏng theo «高性价比人生指南» của eternity4719 (https://github.com/eternity4719/HowToLiveBetter), cũng theo giấy phép CC BY 4.0.
+- Kèm link giấy phép https://creativecommons.org/licenses/by/4.0/deed.vi .
+- Nếu đã sửa nội dung thì ghi rõ là đã sửa. Điều luật, mức hỗ trợ và hạn chót trong sách thay đổi thường xuyên, nên ghi thêm bạn lấy bản của ngày nào.
 
-代码用 [MIT](LICENSE-CODE)，范围是 tools/、skills/、index.html 和 .github/。
+Mã nguồn dùng giấy phép [MIT](LICENSE-CODE), gồm tools/, skills/, index.html và .github/.
 
-## Star 走势
+## Lượt gắn sao theo thời gian
 
 [![Star History Chart](https://api.star-history.com/svg?repos=TranPhu1999/HowToLiveBetterAtVietnam&type=Date)](https://star-history.com/#TranPhu1999/HowToLiveBetterAtVietnam&Date)
 

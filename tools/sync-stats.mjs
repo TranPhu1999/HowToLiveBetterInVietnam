@@ -84,17 +84,18 @@ console.log(`性价比 极高 ${ratio['极高']}（${pct['极高']}%） 高 ${ra
 console.log('');
 
 const EDITS = [
-  ['README.md', '首屏条目数', /(\d+) 条建议/g, `${entries} 条建议`],
-  ['README.md', '条目徽章', /%E6%9D%A1%E7%9B%AE-(\d+)%20%E6%9D%A1/g, `%E6%9D%A1%E7%9B%AE-${entries}%20%E6%9D%A1`],
+  // README 已 Việt hoá（2026-12-16）：下面每条正则对的是 README 里带数字的越南语句子和徽章
+  ['README.md', '首屏条目数', /(\d+) lời khuyên, mỗi lời khuyên/g, `${entries} lời khuyên, mỗi lời khuyên`],
+  ['README.md', '条目徽章', /S%E1%BB%91%20m%E1%BB%A5c-(\d+)%20m%E1%BB%A5c/g, `S%E1%BB%91%20m%E1%BB%A5c-${entries}%20m%E1%BB%A5c`],
   ['README.md', '证据分级徽章', /A%20(\d+)%20%C2%B7%20B%20\d+%20%C2%B7%20C%20\d+/g, `A%20${grade.A}%20%C2%B7%20B%20${grade.B}%20%C2%B7%20C%20${grade.C}`],
-  ['README.md', '文献链接徽章', /-(\d+)%20%E6%9D%A1%E9%93%BE%E6%8E%A5/g, `-${links}%20%E6%9D%A1%E9%93%BE%E6%8E%A5`],
-  ['README.md', '怎么读里的 A 级数', /大型试验的 (\d+) 条/g, `大型试验的 ${grade.A} 条`],
-  ['README.md', '怎么读里的极高条数', /勾选性价比「极高」，得到 (\d+) 条/g, `勾选性价比「极高」，得到 ${ratio['极高']} 条`],
-  ['README.md', '证据分级段', /全书 (\d+) 条中 A 级 \d+ 条、B 级 \d+ 条、C 级 \d+ 条，另有 \d+ 条标注了争议、\d+ 处/g,
-    `全书 ${entries} 条中 A 级 ${grade.A} 条、B 级 ${grade.B} 条、C 级 ${grade.C} 条，另有 ${dispute} 条标注了争议、${todo} 处`],
-  ['README.md', '性价比段', /全书 (\d+) 条中性价比极高 \d+ 条（\d+%）、高 \d+ 条（\d+%）、一般 \d+ 条（\d+%）/g,
-    `全书 ${entries} 条中性价比极高 ${ratio['极高']} 条（${pct['极高']}%）、高 ${ratio['高']} 条（${pct['高']}%）、一般 ${ratio['一般']} 条（${pct['一般']}%）`],
-  ['README.md', '正文文件数', /正文按节拆成 (\d+) 个文件/g, `正文按节拆成 ${sections} 个文件`],
+  ['README.md', '文献链接徽章', /-(\d+)%20link-/g, `-${links}%20link-`],
+  ['README.md', '怎么读里的 A 级数', /chỉ còn (\d+) mục có con số cụ thể/g, `chỉ còn ${grade.A} mục có con số cụ thể`],
+  ['README.md', '怎么读里的极高条数', /chọn hiệu quả\/chi phí «rất cao» sẽ được (\d+) mục/g, `chọn hiệu quả/chi phí «rất cao» sẽ được ${ratio['极高']} mục`],
+  ['README.md', '证据分级段', /Cả cuốn có (\d+) mục, trong đó mức A \d+ mục, mức B \d+ mục, mức C \d+ mục\. Có \d+ mục ghi tranh cãi, \d+ chỗ/g,
+    `Cả cuốn có ${entries} mục, trong đó mức A ${grade.A} mục, mức B ${grade.B} mục, mức C ${grade.C} mục. Có ${dispute} mục ghi tranh cãi, ${todo} chỗ`],
+  ['README.md', '性价比段', /Cả cuốn có (\d+) mục: hiệu quả\/chi phí rất cao \d+ mục \(\d+%\), cao \d+ mục \(\d+%\), bình thường \d+ mục \(\d+%\)/g,
+    `Cả cuốn có ${entries} mục: hiệu quả/chi phí rất cao ${ratio['极高']} mục (${pct['极高']}%), cao ${ratio['高']} mục (${pct['高']}%), bình thường ${ratio['一般']} mục (${pct['一般']}%)`],
+  ['README.md', '正文文件数', /Nội dung chia theo chương thành (\d+) file/g, `Nội dung chia theo chương thành ${sections} file`],
   ['index.html', '五处描述', /(\d+) lời khuyên/g, `${entries} lời khuyên`],
   ['index.html', 'numberOfPages', /numberOfPages":(\d+)/g, `numberOfPages":${entries}`],
   ['index.html', '页头条目数', /\d+ chương, (\d+) mục/g, `${sections} chương, ${entries} mục`],

@@ -20,7 +20,7 @@ const plain = html => html.replace(/<[^>]+>/g, '');
 // ---------- 从 README 取内容与文件清单 ----------
 const book = readBook();
 const { description, frontMd, bookFiles, docFiles } = book;
-const contentsMd = book.contentsMd.replace(/^## 目录/, '# 各节简介');
+const contentsMd = book.contentsMd.replace(/^## Mục lục/, '# Tóm tắt các chương');
 
 // ---------- 页面清单 ----------
 // 每页：xhtml 文件名、来源 md 的仓库路径（用来解析相对链接）、md 正文
