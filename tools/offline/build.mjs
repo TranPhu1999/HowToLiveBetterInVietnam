@@ -4,7 +4,7 @@
 // 站内相对链接改成线上地址，侧栏图片转成 data URI，其余一个字不动。
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
-import { ROOT, REPO, SITE, read, gitCommit, buildStamp } from '../lib/book.mjs';
+import { ROOT, REPO, SITE, STAMP_TZ, read, gitCommit, buildStamp } from '../lib/book.mjs';
 
 const OUT = resolve(ROOT, process.argv[2] ?? 'dist/HowToLiveBetter.html');
 const STAMP = buildStamp();
@@ -63,7 +63,7 @@ for (const [img, mime] of [['ads/mcyyy-side.webp', 'image/webp'], ['ads/wechat-r
 const foot = '<div class="foot">';
 must(foot, '页脚');
 const commitNote = COMMIT ? `, commit nội dung ${COMMIT.slice(0, 7)}` : '';
-html = html.replace(foot, `${foot}Bản offline, tạo lúc ${STAMP} (giờ Bắc Kinh, UTC+8)${commitNote}; nội dung còn tiếp tục được cập nhật, hãy lấy <a href="${SITE}">bản trực tuyến</a> làm chuẩn.<br>`);
+html = html.replace(foot, `${foot}Bản offline, tạo lúc ${STAMP} (${STAMP_TZ})${commitNote}; nội dung còn tiếp tục được cập nhật, hãy lấy <a href="${SITE}">bản trực tuyến</a> làm chuẩn.<br>`);
 
 // 正文要在主脚本之前就位
 const mainScript = '\n<script>\n/* ---------- 调试面板';
