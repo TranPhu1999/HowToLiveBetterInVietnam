@@ -1,0 +1,28 @@
+name: Đề xuất nội dung mới
+description: Chủ đề sách chưa viết mà anh chị thấy đáng thêm
+labels: ["nội dung mới"]
+body:
+  - type: markdown
+    attributes:
+      value: Sách chỉ nhận lời khuyên trả lời được câu hỏi «bỏ ra cái gì, đổi lại được gì». Nguồn chỉ lấy bài báo khoa học và văn bản chính thức. Bản dịch sang ngôn ngữ khác xin giữ ở fork riêng, không gộp vào kho này; có thể thêm link trong ngon-ngu-khac.md.
+  - type: input
+    id: topic
+    attributes:
+      label: Chủ đề
+      placeholder: "Ví dụ: xin cấp lại sổ đỏ bị mất"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Muốn sách trả lời câu hỏi gì
+      description: Viết cụ thể một chút, ví dụ «phải đến cơ quan nào, chuẩn bị giấy tờ gì».
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Nguồn anh chị biết (không bắt buộc)
+      description: Link bài báo khoa học, văn bản luật, văn bản chính thức.
+    validations:
+      required: false

@@ -1,0 +1,27 @@
+name: "Sửa lỗi: mục viết sai hoặc đã cũ"
+description: Số liệu sai, luật đã đổi, link nguồn không mở được, nói chưa đúng
+title: "Chương X, mục Y: "
+labels: ["sửa lỗi"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Mục nào
+      description: Ghi số chương và số mục, ví dụ «Chương 32, mục 2».
+      placeholder: Chương X, mục Y
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Sai ở đâu
+      description: Chép lại nguyên câu trong sách, rồi nói đúng ra phải là gì.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Căn cứ
+      description: Bài báo khoa học (có DOI hoặc link PubMed), nguyên văn văn bản luật, trang của cơ quan nhà nước hoặc tổ chức chính thức. Bài đăng lại trên báo mạng, mạng xã hội, blog không dùng được.
+    validations:
+      required: true

@@ -51,14 +51,6 @@ html = html
   .replaceAll('href="book/"', `href="${REPO}/tree/main/book"`)
   .replaceAll('<a class="title" href="./"', `<a class="title" href="${SITE}"`);
 
-// 侧栏广告图和赞赏码转 data URI，否则离线打开是个裂图。
-// Việt hoá 版（723c320）把广告和赞赏码从 index.html 删了，页面里没有就跳过，不再当错误
-for (const [img, mime] of [['ads/mcyyy-side.webp', 'image/webp'], ['ads/wechat-reward.png', 'image/png']]) {
-  if (!html.includes(`src="${img}"`)) continue;
-  const data = readFileSync(resolve(ROOT, img)).toString('base64');
-  html = html.replace(`src="${img}"`, `src="data:${mime};base64,${data}"`);
-}
-
 // 页脚注明这是哪一版的离线副本
 const foot = '<div class="foot">';
 must(foot, 'chân trang');
