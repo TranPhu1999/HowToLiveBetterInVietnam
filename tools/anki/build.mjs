@@ -217,4 +217,4 @@ writeFileSync(OUT, zip([
   { name: 'media', data: Buffer.from('{}') },
 ], NOW));
 const missing = notes.filter(x => !x.fields[2]).length;
-console.log(`已生成 ${OUT}：${sections.length} 节 ${notes.length} 张卡${missing ? `，其中 ${missing} 张缺说人话` : ''}`);
+console.log(`Đã tạo ${OUT}: ${sections.length} chương, ${notes.length} thẻ${missing ? `, trong đó ${missing} thẻ thiếu «Nói dễ hiểu»` : ''}`);

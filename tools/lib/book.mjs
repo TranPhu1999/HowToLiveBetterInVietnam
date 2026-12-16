@@ -47,7 +47,7 @@ export function readBook() {
   const between = (from, to) => {
     const a = lines.findIndex(l => l.startsWith(from));
     const b = lines.findIndex((l, i) => i > a && l.startsWith(to));
-    if (a < 0 || b < 0) throw new Error(`README 里找不到 ${from} 到 ${to} 这一段`);
+    if (a < 0 || b < 0) throw new Error(`README không có đoạn từ ${from} đến ${to}`);
     return lines.slice(a, b).join('\n');
   };
   const description = between('# Cẩm nang sống ở Việt Nam', '[![')
@@ -57,7 +57,7 @@ export function readBook() {
     .split('\n\n').filter(p => !p.includes('index.html')).join('\n\n');
   const bookFiles = unique([...contentsMd.matchAll(/\]\((book\/[^)#]+\.md)\)/g)].map(m => m[1]));
   const docFiles = unique([...readme.matchAll(/\]\((docs\/[^)#/]+\.md)\)/g)].map(m => m[1]));
-  if (bookFiles.length === 0) throw new Error('README 目录里没找到 book/ 文件');
+  if (bookFiles.length === 0) throw new Error('Mục lục README không có file book/ nào');
   return { readme, description, frontMd, contentsMd, bookFiles, docFiles };
 }
 

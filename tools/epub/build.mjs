@@ -216,5 +216,5 @@ const entries = [
 mkdirSync(dirname(OUT), { recursive: true });
 writeFileSync(OUT, zip(entries, NOW));
 const entryCount = pages.filter(p => p.file.startsWith('ch')).reduce((n, p) => n + p.headings.filter(h => h.depth === 3).length, 0);
-console.log(`已生成 ${OUT}：${bookFiles.length} 节 ${entryCount} 条，附录 ${docFiles.length} 篇，${(entries.reduce((n, e) => n + e.data.length, 0) / 1024 | 0)} KB 未压缩`);
+console.log(`Đã tạo ${OUT}: ${bookFiles.length} chương, ${entryCount} mục, ${docFiles.length} bài dài, ${(entries.reduce((n, e) => n + e.data.length, 0) / 1024 | 0)} KB chưa nén`);
 

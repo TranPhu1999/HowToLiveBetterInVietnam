@@ -66,7 +66,7 @@ const body = pages.map(p => {
   const md = rewriteLinks(p.md, p.src)
     .replace(/<!--[\s\S]*?-->/g, '')                       // 成本标签这类 HTML 注释不进 PDF
     .replace(/^(# .+?)\s*$/m, `$1 {#${p.anchor}}`);        // 给这一页的一级标题挂锚点
-  if (!md.includes(`{#${p.anchor}}`)) throw new Error(`${p.src} 里没找到一级标题，挂不上锚点`);
+  if (!md.includes(`{#${p.anchor}}`)) throw new Error(`${p.src} không có tiêu đề cấp 1, không gắn được neo`);
   return md.trim();
 }).join('\n\n');
 
@@ -78,8 +78,8 @@ const run = (cmd, args) => {
   try {
     return execFileSync(cmd, args, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
   } catch (err) {
-    if (err.code === 'ENOENT') throw new Error(`找不到 ${cmd}，装上它或用环境变量 ${cmd === PANDOC ? 'PANDOC' : 'TYPST'} 指到可执行文件`);
-    throw new Error(`${cmd} 失败：\n${err.stderr || err.stdout || err.message}`);
+    if (err.code === 'ENOENT') throw new Error(`Không tìm thấy ${cmd}. Cài nó, hoặc đặt biến môi trường ${cmd === PANDOC ? 'PANDOC' : 'TYPST'} trỏ tới file chạy`);
+    throw new Error(`${cmd} lỗi:\n${err.stderr || err.stdout || err.message}`);
   }
 };
 
@@ -102,4 +102,4 @@ if (log.trim()) console.log(log.trim());
 
 const entries = pages.filter(p => bookFiles.includes(p.src))
   .reduce((n, p) => n + p.md.split('\n').filter(l => l.startsWith('### ')).length, 0);
-console.log(`已生成 ${OUT}：${bookFiles.length} 节 ${entries} 条，附录 ${docFiles.length} 篇，${(statSync(OUT).size / 1048576).toFixed(1)} MB`);
+console.log(`Đã tạo ${OUT}: ${bookFiles.length} chương, ${entries} mục, ${docFiles.length} bài dài, ${(statSync(OUT).size / 1048576).toFixed(1)} MB`);
