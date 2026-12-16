@@ -4,7 +4,7 @@
 #   离线单文件  https://github.com/eternity4719/HowToLiveBetter/releases/download/epub-latest/HowToLiveBetter.html
 #   Anki 牌组  https://github.com/eternity4719/HowToLiveBetter/releases/download/epub-latest/HowToLiveBetter.apkg
 # PR 只生成并校验，不发布，产物在 Actions 页面的 artifact 里。
-name: 电子书
+name: Sách điện tử
 
 on:
   push:
@@ -49,7 +49,7 @@ jobs:
   # 本地那条链路（sync-stats.mjs）要记得跑才会跑，
   # 外部 PR 更是完全跑不到，所以这道检查得在 CI 里有一份。零依赖，几秒钟。
   refs:
-    name: 交叉引用检查
+    name: Kiểm tra tham chiếu chéo
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -60,7 +60,7 @@ jobs:
 
   # 说人话检查：长度、研究行话、抽象说法。理由同上，单独一个 job，不挡发布。
   plain:
-    name: 说人话检查
+    name: Kiểm tra «Nói dễ hiểu»
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -72,7 +72,7 @@ jobs:
   # 拆分规则一致性检查：超长收益、备注和来源的拆分规则有两份（tools/lib/split-items.mjs 给 EPUB、PDF，
   # index.html 里 <split-rules> 那段给网页和离线版），只改了一边就会四个出口长得不一样。理由同上，不挡发布。
   split:
-    name: 拆分规则一致性检查
+    name: Kiểm tra quy tắc tách mục khớp nhau
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -85,7 +85,7 @@ jobs:
   # 本地 sync-stats.mjs 要记得跑才会更新，网页上直接合并的 PR 完全经过不了它。理由同上，不挡发布。
   # 只查不改：让 CI 往 main 推提交会和本地分叉，而且 Ubuntu 没有微软雅黑，og.png 截不对。
   stats:
-    name: 统计数字检查
+    name: Kiểm tra số liệu thống kê
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -98,7 +98,7 @@ jobs:
       - run: node tools/updates.mjs --check
 
   selfcheck:
-    name: 自查条件检查
+    name: Kiểm tra trang tự kiểm tra
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -124,13 +124,13 @@ jobs:
       - name: EPUB
         run: node tools/epub/build.mjs
 
-      - name: 离线单文件 HTML
+      - name: HTML một file dùng offline
         run: node tools/offline/build.mjs
 
-      - name: Anki 牌组
+      - name: Bộ thẻ Anki
         run: node tools/anki/build.mjs
 
-      - name: 装 pandoc、typst 和中文字体
+      - name: Cài pandoc, typst và phông CJK
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends fonts-noto-cjk
@@ -164,7 +164,7 @@ jobs:
             dist/HowToLiveBetter.html
             dist/HowToLiveBetter.apkg
 
-      - name: 发布到 Release epub-latest
+      - name: Phát hành lên Release epub-latest
         if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ github.token }}

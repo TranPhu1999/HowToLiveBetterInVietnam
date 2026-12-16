@@ -26,7 +26,7 @@ const FIELDS = ['标题', '成本', '说人话', '收益', '证据等级', '备�
 const day = sec => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Shanghai' }).format(new Date(sec * 1000));
 const git = (args, input) => {
   const r = spawnSync('git', ['-c', 'core.quotepath=false', ...args], { cwd: ROOT, input, maxBuffer: 1 << 30 });
-  if (r.status !== 0) throw new Error(`git ${args.join(' ')} 失败：${r.stderr}`);
+  if (r.status !== 0) throw new Error(`git ${args.join(' ')} thất bại: ${r.stderr}`);
   return r.stdout;
 };
 
@@ -134,7 +134,7 @@ let SEQ = 0;
 // ---------- 取历史 ----------
 const sinceTs = Math.floor(new Date(`${SINCE}T00:00:00+08:00`).getTime() / 1000);
 const base = git(['rev-list', '-1', '--first-parent', `--before=${sinceTs}`, 'HEAD']).toString().trim();
-if (!base) throw new Error(`找不到 ${SINCE} 之前的提交。CI 上 checkout 要加 fetch-depth: 0`);
+if (!base) throw new Error(`Không tìm thấy commit nào trước ${SINCE}. Trên CI, bước checkout phải có fetch-depth: 0`);
 const log = git(['log', '--first-parent', '--reverse', '--diff-merges=first-parent', '--name-only',
   '--format=@%H %ct', `${base}..HEAD`, '--', 'book/']).toString();
 const commits = [];
@@ -191,14 +191,14 @@ const keys = Object.keys(items).sort((a, b) => {
 const json = `{"since":"${SINCE}","items":{\n${keys.map(k => `${JSON.stringify(k)}:${JSON.stringify(items[k])}`).join(',\n')}\n}}\n`;
 
 const nAdd = keys.filter(k => items[k].added).length, nChg = keys.length - nAdd;
-console.log(`最近更新：${SINCE} 起新增 ${nAdd} 条、改过 ${nChg} 条（比对了 ${commits.length} 个提交${dirty ? '加工作区' : ''}）`);
+console.log(`Cập nhật gần đây: từ ${SINCE} thêm mới ${nAdd} mục, sửa ${nChg} mục (đã so ${commits.length} commit${dirty ? ' và thư mục làm việc' : ''})`);
 
 const strip = s => JSON.stringify(Object.fromEntries(Object.entries(JSON.parse(s).items)
   .map(([k, v]) => [k, v.added ? 'added' : v.fields.join()])));
 const old = existsSync(join(ROOT, OUT)) ? readFileSync(join(ROOT, OUT), 'utf8') : '';
 if (CHECK) {
-  if (old && strip(old) === strip(json)) { console.log('updates.json 检查通过'); process.exit(0); }
-  console.log('updates.json 过时了。本地跑 node tools/sync-stats.mjs（或 node tools/updates.mjs），然后提交。');
+  if (old && strip(old) === strip(json)) { console.log('Kiểm tra updates.json: đạt'); process.exit(0); }
+  console.log('updates.json đã cũ. Chạy node tools/sync-stats.mjs (hoặc node tools/updates.mjs) ở máy, rồi commit.');
   process.exit(1);
 }
 if (old.replace(/\r\n/g, '\n') !== json) writeFileSync(join(ROOT, OUT), json);

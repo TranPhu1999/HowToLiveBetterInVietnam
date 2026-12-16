@@ -35,8 +35,8 @@ const read = f => readFileSync(join(ROOT, f), 'utf8');
 const indexText = read('index.html');
 const COST_W_LINE = "const COST_W = { money:{'0':0,'少':1,'多':2}, time:{'少':0,'中':1,'多':2}, will:{'否':0,'些':1,'是':2} };";
 const RATIO_LINE = "e.ratio = e.level === '大' ? (e.cs === 0 ? '极高' : (e.cs <= 2 ? '高' : '一般'))";
-if (!indexText.includes(COST_W_LINE)) throw new Error('index.html 的 COST_W 行变了，请同步 tools/lib/book.mjs 里的成本权重');
-if (!indexText.includes(RATIO_LINE)) throw new Error('index.html 的 e.ratio 行变了，请同步 tools/lib/book.mjs 里的档位规则');
+if (!indexText.includes(COST_W_LINE)) throw new Error('Dòng COST_W trong index.html đã đổi; hãy sửa trọng số chi phí trong tools/lib/book.mjs cho khớp');
+if (!indexText.includes(RATIO_LINE)) throw new Error('Dòng e.ratio trong index.html đã đổi; hãy sửa quy tắc xếp hạng hiệu quả/chi phí trong tools/lib/book.mjs cho khớp');
 
 const bookFiles = readdirSync(join(ROOT, 'book')).filter(f => f.endsWith('.md')).sort();
 const sections = bookFiles.length;
@@ -58,14 +58,14 @@ for (const f of bookFiles) {
     const t = line.match(/<!--\s*成本标签:\s*钱=(\S+)\s+时间=(\S+)\s+毅力=(\S+)\s+收益=(\S+)\s+口径=/);
     if (t) ratio[ratioOf(W.money[t[1]] + W.time[t[2]] + W.will[t[3]], t[4])]++;
     const w = line.match(/<!--\s*成本标签:.*\s人群=(\S+)/);
-    if (w) for (const v of w[1].split(/[,+]/)) if (!WHO.has(v)) badWho.push(`${f}：${v}`);
+    if (w) for (const v of w[1].split(/[,+]/)) if (!WHO.has(v)) badWho.push(`${f}: ${v}`);
   }
 }
-if (badWho.length) { console.error(`人群标签有不认识的值（只许 ${[...WHO].join('、')}）：\n  ${badWho.join('\n  ')}`); process.exitCode = 1; }
+if (badWho.length) { console.error(`Nhãn 人群= có giá trị không nhận ra (chỉ được dùng ${[...WHO].join(', ')}):\n  ${badWho.join('\n  ')}`); process.exitCode = 1; }
 
 const tagged = ratio['极高'] + ratio['高'] + ratio['一般'];
-if (tagged !== entries) console.warn(`警告：有 ${entries - tagged} 条缺成本标签，性价比三档对不上条目数`);
-if (grade.A + grade.B + grade.C !== entries) console.warn('警告：证据等级行数和条目数对不上，检查有没有条目漏写证据等级');
+if (tagged !== entries) console.warn(`Cảnh báo: ${entries - tagged} mục thiếu dòng 成本标签, tổng ba hạng hiệu quả/chi phí không khớp số mục`);
+if (grade.A + grade.B + grade.C !== entries) console.warn('Cảnh báo: số dòng «Mức bằng chứng» không khớp số mục; kiểm tra xem mục nào thiếu mức bằng chứng');
 
 // 三档百分比用最大余数法分配：先向下取整，剩下的百分点按小数部分从大到小补。
 // 三个数各自四舍五入会凑出 99 或者 101（2026-09-21 加第 33 节时碰到过），这里保证加起来正好 100。
@@ -79,30 +79,30 @@ for (const k of ORDER) {
 const short = 100 - ORDER.reduce((s, k) => s + pct[k], 0);
 for (const k of [...ORDER].sort((a, b) => rem[b] - rem[a]).slice(0, Math.max(short, 0))) pct[k]++;
 
-console.log(`条目 ${entries} ｜ 节 ${sections} ｜ A ${grade.A} B ${grade.B} C ${grade.C} ｜ 争议 ${dispute} ｜ TODO ${todo} ｜ 链接 ${links}`);
-console.log(`性价比 极高 ${ratio['极高']}（${pct['极高']}%） 高 ${ratio['高']}（${pct['高']}%） 一般 ${ratio['一般']}（${pct['一般']}%）`);
+console.log(`Mục ${entries} | chương ${sections} | A ${grade.A} B ${grade.B} C ${grade.C} | tranh cãi ${dispute} | TODO ${todo} | link ${links}`);
+console.log(`Hiệu quả/chi phí: rất cao ${ratio['极高']} (${pct['极高']}%), cao ${ratio['高']} (${pct['高']}%), bình thường ${ratio['一般']} (${pct['一般']}%)`);
 console.log('');
 
 const EDITS = [
   // README 已 Việt hoá（2026-12-16）：下面每条正则对的是 README 里带数字的越南语句子和徽章
-  ['README.md', '首屏条目数', /(\d+) lời khuyên, mỗi lời khuyên/g, `${entries} lời khuyên, mỗi lời khuyên`],
-  ['README.md', '条目徽章', /S%E1%BB%91%20m%E1%BB%A5c-(\d+)%20m%E1%BB%A5c/g, `S%E1%BB%91%20m%E1%BB%A5c-${entries}%20m%E1%BB%A5c`],
-  ['README.md', '证据分级徽章', /A%20(\d+)%20%C2%B7%20B%20\d+%20%C2%B7%20C%20\d+/g, `A%20${grade.A}%20%C2%B7%20B%20${grade.B}%20%C2%B7%20C%20${grade.C}`],
-  ['README.md', '文献链接徽章', /-(\d+)%20link-/g, `-${links}%20link-`],
-  ['README.md', '怎么读里的 A 级数', /chỉ còn (\d+) mục có con số cụ thể/g, `chỉ còn ${grade.A} mục có con số cụ thể`],
-  ['README.md', '怎么读里的极高条数', /chọn hiệu quả\/chi phí «rất cao» sẽ được (\d+) mục/g, `chọn hiệu quả/chi phí «rất cao» sẽ được ${ratio['极高']} mục`],
-  ['README.md', '证据分级段', /Cả cuốn có (\d+) mục, trong đó mức A \d+ mục, mức B \d+ mục, mức C \d+ mục\. Có \d+ mục ghi tranh cãi, \d+ chỗ/g,
+  ['README.md', 'số lời khuyên ở đầu trang', /(\d+) lời khuyên, mỗi lời khuyên/g, `${entries} lời khuyên, mỗi lời khuyên`],
+  ['README.md', 'huy hiệu số mục', /S%E1%BB%91%20m%E1%BB%A5c-(\d+)%20m%E1%BB%A5c/g, `S%E1%BB%91%20m%E1%BB%A5c-${entries}%20m%E1%BB%A5c`],
+  ['README.md', 'huy hiệu mức bằng chứng', /A%20(\d+)%20%C2%B7%20B%20\d+%20%C2%B7%20C%20\d+/g, `A%20${grade.A}%20%C2%B7%20B%20${grade.B}%20%C2%B7%20C%20${grade.C}`],
+  ['README.md', 'huy hiệu số link', /-(\d+)%20link-/g, `-${links}%20link-`],
+  ['README.md', 'số mục mức A ở phần cách đọc', /chỉ còn (\d+) mục có con số cụ thể/g, `chỉ còn ${grade.A} mục có con số cụ thể`],
+  ['README.md', 'số mục «rất cao» ở phần cách đọc', /chọn hiệu quả\/chi phí «rất cao» sẽ được (\d+) mục/g, `chọn hiệu quả/chi phí «rất cao» sẽ được ${ratio['极高']} mục`],
+  ['README.md', 'đoạn phân cấp bằng chứng', /Cả cuốn có (\d+) mục, trong đó mức A \d+ mục, mức B \d+ mục, mức C \d+ mục\. Có \d+ mục ghi tranh cãi, \d+ chỗ/g,
     `Cả cuốn có ${entries} mục, trong đó mức A ${grade.A} mục, mức B ${grade.B} mục, mức C ${grade.C} mục. Có ${dispute} mục ghi tranh cãi, ${todo} chỗ`],
-  ['README.md', '性价比段', /Cả cuốn có (\d+) mục: hiệu quả\/chi phí rất cao \d+ mục \(\d+%\), cao \d+ mục \(\d+%\), bình thường \d+ mục \(\d+%\)/g,
+  ['README.md', 'đoạn hiệu quả/chi phí', /Cả cuốn có (\d+) mục: hiệu quả\/chi phí rất cao \d+ mục \(\d+%\), cao \d+ mục \(\d+%\), bình thường \d+ mục \(\d+%\)/g,
     `Cả cuốn có ${entries} mục: hiệu quả/chi phí rất cao ${ratio['极高']} mục (${pct['极高']}%), cao ${ratio['高']} mục (${pct['高']}%), bình thường ${ratio['一般']} mục (${pct['一般']}%)`],
-  ['README.md', '正文文件数', /Nội dung chia theo chương thành (\d+) file/g, `Nội dung chia theo chương thành ${sections} file`],
-  ['index.html', '五处描述', /(\d+) lời khuyên/g, `${entries} lời khuyên`],
+  ['README.md', 'số file nội dung', /Nội dung chia theo chương thành (\d+) file/g, `Nội dung chia theo chương thành ${sections} file`],
+  ['index.html', 'năm chỗ mô tả', /(\d+) lời khuyên/g, `${entries} lời khuyên`],
   ['index.html', 'numberOfPages', /numberOfPages":(\d+)/g, `numberOfPages":${entries}`],
-  ['index.html', '页头条目数', /\d+ chương, (\d+) mục/g, `${sections} chương, ${entries} mục`],
-  ['index.html', '侧栏文件数', /từ (\d+) file trong thư mục/g, `từ ${sections} file trong thư mục`],
-  ['tools/og.html', 'og 条目数', /<b>(\d+)<\/b> lời khuyên/g, `<b>${entries}</b> lời khuyên`],
-  ['tools/og.html', 'og A 级数', /<b>(\d+)<\/b> mục bằng chứng mức A/g, `<b>${grade.A}</b> mục bằng chứng mức A`],
-  ['tools/og.html', 'og 链接数', /<b>(\d+)<\/b> link tài liệu gốc/g, `<b>${links}</b> link tài liệu gốc`],
+  ['index.html', 'số mục ở đầu trang', /\d+ chương, (\d+) mục/g, `${sections} chương, ${entries} mục`],
+  ['index.html', 'số file ở cột bên', /từ (\d+) file trong thư mục/g, `từ ${sections} file trong thư mục`],
+  ['tools/og.html', 'og: số lời khuyên', /<b>(\d+)<\/b> lời khuyên/g, `<b>${entries}</b> lời khuyên`],
+  ['tools/og.html', 'og: số mục mức A', /<b>(\d+)<\/b> mục bằng chứng mức A/g, `<b>${grade.A}</b> mục bằng chứng mức A`],
+  ['tools/og.html', 'og: số link', /<b>(\d+)<\/b> link tài liệu gốc/g, `<b>${links}</b> link tài liệu gốc`],
 ];
 
 const texts = new Map();
@@ -110,26 +110,26 @@ const stale = [];
 for (const [file, label, pattern, repl] of EDITS) {
   const text = texts.get(file) ?? read(file);
   const found = [...text.matchAll(pattern)];
-  if (found.length === 0) throw new Error(`${file} 里找不到「${label}」，模式：${pattern}`);
+  if (found.length === 0) throw new Error(`Không tìm thấy «${label}» trong ${file}, mẫu: ${pattern}`);
   const old = found[0][1];
   // 用函数做替换值，免得替换串里的 $ 被当成分组引用
   const updated = text.replace(pattern, () => repl);
   texts.set(file, updated);
   if (updated === text) {
-    console.log(`  ${file} ${label}：${old}（未变）`);
+    console.log(`  ${file} ${label}: ${old} (không đổi)`);
     continue;
   }
   stale.push(`${file} ${label}`);
-  console.log(`  ${file} ${label}：${old} -> ${CHECK ? '过时' : `已更新（${found.length} 处）`}`);
+  console.log(`  ${file} ${label}: ${old} -> ${CHECK ? 'đã cũ' : `đã cập nhật (${found.length} chỗ)`}`);
 }
 
 if (CHECK) {
   if (stale.length === 0 && !badWho.length) {
-    console.log('\n统计数字检查通过');
+    console.log('\nKiểm tra số liệu thống kê: đạt');
     process.exit(0);
   }
   if (stale.length === 0) process.exit(1);   // 只有人群标签的错，上面已经报过
-  console.log(`\n有 ${stale.length} 处统计数字过时。本地跑 node tools/sync-stats.mjs（顺带重出 og.png），然后提交。`);
+  console.log(`\nCó ${stale.length} chỗ số liệu thống kê đã cũ. Chạy node tools/sync-stats.mjs ở máy (sẽ chụp lại og.png luôn), rồi commit.`);
   process.exit(1);
 }
 
@@ -140,16 +140,16 @@ for (const [file, text] of texts) if (text !== read(file)) writeFileSync(join(RO
 // diff 才看得见。放在截图之前，--no-screenshot 也要跑到
 const runTool = name => spawnSync(process.execPath, [join(ROOT, 'tools', name)], { stdio: 'inherit' }).status;
 console.log('');
-if (runTool('check-refs.mjs') !== 0) throw new Error('check-refs.mjs 失败');
+if (runTool('check-refs.mjs') !== 0) throw new Error('check-refs.mjs thất bại');
 console.log('Trước khi commit, xem diff của docs/doi-chieu-tham-chieu.md: số mục không đổi mà cột «Trỏ tới mục» đổi là tham chiếu bị lệch.');
 
 // 最近更新：检索页的「新增」「改过」标记，工作区里没提交的改动算今天
 console.log('');
-if (runTool('updates.mjs') !== 0) throw new Error('updates.mjs 失败');
+if (runTool('updates.mjs') !== 0) throw new Error('updates.mjs thất bại');
 
 // ③ 说人话检查只提示不中断：数字已经同步完了，卡在这里反而让人以为统计没更新。CI 里它会红
 console.log('');
-if (runTool('check-plain.mjs') !== 0) console.log('上面列出的说人话不合格，提交前改掉（规则见 tools/check-plain.mjs 文件头）。');
+if (runTool('check-plain.mjs') !== 0) console.log('Các dòng «Nói dễ hiểu» liệt kê ở trên chưa đạt; sửa trước khi commit (quy tắc ở đầu file tools/check-plain.mjs).');
 
 if (process.argv.includes('--no-screenshot')) process.exit(0);
 
@@ -165,7 +165,7 @@ const CHROME_PATHS = [
   '/usr/bin/chromium-browser',
 ];
 const chrome = CHROME_PATHS.find(p => p && existsSync(p));
-if (!chrome) throw new Error('找不到 Chrome，设环境变量 CHROME 指到它，或者加 --no-screenshot 跳过截图');
+if (!chrome) throw new Error('Không tìm thấy Chrome; đặt biến môi trường CHROME trỏ tới file chạy, hoặc thêm --no-screenshot để bỏ qua bước chụp ảnh');
 
 // 每次用全新的 user-data-dir：否则 Chrome 会拿缓存里的旧 og.html 渲染，截出来还是旧数字。
 // --screenshot 必须给绝对路径：给相对路径 Chrome 什么都不写，还照样返回 0
@@ -182,6 +182,6 @@ rmSync(profile, { recursive: true, force: true });
 
 // 自检：文件是这次写的、大小在正常区间。过了这两关就不必再打开图看，省一次读图的开销
 const png = statSync(target);
-if (png.mtimeMs < startedAt - 1000) throw new Error('og.png 没有被这次运行写入，截图失败了');
-if (png.size < 120 * 1024 || png.size > 400 * 1024) throw new Error(`og.png 大小异常（${png.size} 字节），正常在 120KB 到 400KB，打开看一眼是不是渲染坏了`);
-console.log(`\nog.png 已重出：${png.size} 字节，自检通过。改过 tools/og.html 的版式才需要打开图确认。`);
+if (png.mtimeMs < startedAt - 1000) throw new Error('og.png không được ghi trong lần chạy này, chụp ảnh thất bại');
+if (png.size < 120 * 1024 || png.size > 400 * 1024) throw new Error(`og.png có kích thước bất thường (${png.size} byte), bình thường từ 120KB đến 400KB; mở ra xem có bị vẽ hỏng không`);
+console.log(`\nĐã chụp lại og.png: ${png.size} byte, tự kiểm tra đạt. Chỉ cần mở ảnh xem khi có sửa bố cục tools/og.html.`);
