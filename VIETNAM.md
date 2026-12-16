@@ -11,6 +11,10 @@ File này ghi các quyết định khi chuyển cuốn sách sang bối cảnh V
 | 3 | Mục chỉ có ở Trung Quốc: thay bằng thứ tương đương ở Việt Nam, không có thì xoá | Lý do xoá ghi trong file kiểm chứng |
 | 4 | Pilot chương 1 và chương 9 trước, duyệt xong mới làm 33 chương còn lại | Pilot đã duyệt 2026-12-15 |
 | 5 | Làm tiếp 33 chương còn lại và dịch giao diện (index.html, selfcheck.html, README) sang tiếng Việt | 2026-12-15 |
+| 6 | Nguồn Trung Quốc chỉ giữ khi chắc Việt Nam không có văn bản tương đương | 2026-12-16. Đã tra: Ch30 mục 4, 9 không có; mục 6 chỉ có phiếu hỏi của Bộ GD&ĐT, giữ Haarman 2020; mục 12 thêm tài liệu kèm QĐ 56/QĐ-BGDĐT (khám lại tối thiểu 6 tháng với trẻ đeo kính). Ch27 mục 8 chưa đọc được QĐ 4128/QĐ-BYT nên chưa chắc, tạm giữ |
+| 7 | Mục hạ từ A xuống B vì luật Việt Nam không nêu đích danh tình huống: giữ B | 2026-12-16. Ch10 mục 19, 22; Ch11 mục 18 |
+| 8 | Giấy xác nhận tình trạng hôn nhân: đăng ký kết hôn trong nước không cần nộp từ 09/01/2025, nhưng vẫn xin được (NĐ 07/2025, khoản 2 Điều 23 NĐ 123) | 2026-12-16. Sửa Ch8 mục 24 và Ch10 mục 13 |
+| 9 | Gộp mục trùng: Ch32 mục 6 → Ch21 mục 2; Ch5 mục 12 → Ch7 mục 9; Ch8 mục 24 → Ch10 mục 10, 11 | 2026-12-16. Dùng `node drafts/delete-entry.mjs`; map số gốc ở `drafts/maps/NN.json` có thêm khoá `merged` |
 
 ## Quyết định nhỏ (tự quyết, dễ đổi lại)
 

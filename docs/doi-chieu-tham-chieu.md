@@ -18,7 +18,7 @@ mục đích, ví dụ «xem mục 16 (giấy vay và bảo lãnh)». Trong mệ
 bạn», «không được») không tính. `--check` coi tham chiếu không có neo là lỗi. Tham chiếu
 theo khoảng («mục 11 đến 14») được miễn neo.
 
-Tổng cộng 1763 tham chiếu.
+Tổng cộng 1760 tham chiếu.
 
 ## 01-dung-chet-som
 
@@ -125,7 +125,7 @@ Tổng cộng 1763 tham chiếu.
 | mục 35 | Chương 9, mục 22 | Không bán thận hay bộ phận cơ thể của mình, và không giúp ai tìm người bán | …xem… |
 | mục 35 | Chương 16, mục 1 | Uống thuốc đủ theo chỉ định của bác sĩ, đừng thấy đỡ là tự ngừng | …Người đã phải chạy thận xem… |
 | mục 37 | Chương 9, mục 13 | Chơi bài, đánh cờ với người quen thì không ăn tiền; không làm cái, không thu tiền xâu, không cá cược qua mạng | …Lằn ranh pháp luật về cờ bạc xem… |
-| mục 37 | Chương 8, mục 43 | Người nhà cờ bạc mắc nợ thì đừng vội trả thay: nợ do vợ hoặc chồng vi phạm pháp luật mà có là nợ riêng của người đó | …Người nhà nợ cờ bạc thì có phải trả thay không, xem… |
+| mục 37 | Chương 8, mục 42 | Người nhà cờ bạc mắc nợ thì đừng vội trả thay: nợ do vợ hoặc chồng vi phạm pháp luật mà có là nợ riêng của người đó | …Người nhà nợ cờ bạc thì có phải trả thay không, xem… |
 | mục 37 | mục 25 | Khi trầm cảm hoặc có ý nghĩ tự tử, gọi ngay cho người hỗ trợ; trong nhà không trữ sẵn thuốc ngủ và thuốc trừ sâu | …Khi ý nghĩ tự tử xuất hiện, xem… |
 | mục 37 | mục 32 | Khi ý nghĩ tự tử vừa xuất hiện, nói ngay với một người bên cạnh và đừng ở một mình trong mấy chục phút đó | …và… |
 | mục 38 | Chương 13, mục 38 | Nghi đã phơi nhiễm HIV thì trong 72 giờ đi lấy thuốc dự phòng sau phơi nhiễm (PEP), càng sớm càng tốt | …Đã có hành vi nguy cơ thì xem… |
@@ -260,7 +260,7 @@ Tổng cộng 1763 tham chiếu.
 | mục 42 | mục 29 | Nấu ăn, sưởi ấm đừng đốt than, củi, bếp than tổ ong; đổi sang điện hoặc gas | …Nấu ăn, sưởi ấm không đốt than củi xem… |
 | mục 43 | Chương 1, mục 39 | Phụ nữ từ 65 tuổi đi đo mật độ xương một lần bằng máy DXA; phụ nữ đã mãn kinh có yếu tố nguy cơ loãng xương thì không cần đợi đến 65 tuổi | …n nhắc khi không dùng được thuốc chống loãng xương khác, xem… |
 | mục 43 | Chương 1, mục 40 | Đã được chẩn đoán loãng xương, hoặc từng gãy xương chỉ sau một cú ngã nhẹ: nhờ bác sĩ kê thuốc chống loãng xương và dùng đều, đừng thay bằng uống canxi | …và… |
-| mục 44 | Chương 8, mục 29 | Nuôi chó phải dắt dây hoặc đeo rọ mõm khi ra nơi công cộng, tiêm phòng dại đủ; chó cắn người thì chủ phải bồi thường | …y, rọ mõm, tiêm phòng dại, chó cắn người phải bồi thường xem… |
+| mục 44 | Chương 8, mục 28 | Nuôi chó phải dắt dây hoặc đeo rọ mõm khi ra nơi công cộng, tiêm phòng dại đủ; chó cắn người thì chủ phải bồi thường | …y, rọ mõm, tiêm phòng dại, chó cắn người phải bồi thường xem… |
 | mục 44 | Chương 17, mục 9 | Người già dắt chó thì cầm dây trong lòng bàn tay, đừng quấn dây vào tay; thu dây ngắn lại; dạy chó đi theo không lao lên trước | …Người già dắt chó cầm dây thế nào để khỏi ngã xem… |
 | mục 44 | mục 11 | Mỗi ngày đi bộ đủ 7.000–8.000 bước, hoặc mỗi tuần đi bộ nhanh tổng cộng 150–300 phút | …iệc dắt chó hằng ngày vào lượng đi bộ, đủ chưa thì đối chiếu… |
 | mục 45 | Chương 1, mục 8 | Từ 45 tuổi, hoặc thừa cân (BMI từ 23) kèm một yếu tố nguy cơ, đi xét nghiệm đường huyết; bình thường thì 1 đến 3 năm làm lại | …Ai nên đi xét nghiệm xem… |
@@ -320,9 +320,9 @@ Tổng cộng 1763 tham chiếu.
 | mục 14 | Chương 1, mục 25 | Khi trầm cảm hoặc có ý nghĩ tự tử, gọi ngay cho người hỗ trợ; trong nhà không trữ sẵn thuốc ngủ và thuốc trừ sâu | …Nếu nghĩ quẩn đã đi đến ý định tự làm hại mình, xem… |
 | mục 18 | Chương 1, mục 25 | Khi trầm cảm hoặc có ý nghĩ tự tử, gọi ngay cho người hỗ trợ; trong nhà không trữ sẵn thuốc ngủ và thuốc trừ sâu | …các số hỗ trợ khác xem… |
 | mục 18 | Chương 22, mục 5 | Tâm trạng tệ đến mức trầm cảm thì đi bộ hoặc chạy; tập càng gắng sức, hiệu quả chống trầm cảm càng lớn | …Chi tiết về vận động xem… |
-| mục 19 | Chương 8, mục 38 | Báo công an thì xin biên bản tiếp nhận; không khởi tố thì đòi thông báo nêu lý do, rồi khiếu nại trong 15 ngày | …Quy trình đầy đủ sau khi báo công an xem… |
+| mục 19 | Chương 8, mục 37 | Báo công an thì xin biên bản tiếp nhận; không khởi tố thì đòi thông báo nêu lý do, rồi khiếu nại trong 15 ngày | …Quy trình đầy đủ sau khi báo công an xem… |
 | mục 19 | Chương 24, mục 8 | Muốn cảm ơn bác sĩ đã chữa cho mình thì viết thư cảm ơn, góp ý qua hòm thư, khảo sát hài lòng; đừng đưa phong bì | …Muốn cảm ơn bác sĩ đã cứu mình, xem… |
-| mục 19 | Chương 8, mục 39 | Không đưa tiền, quà cho người đang xử lý vụ việc của mình: từ 2 triệu đồng là tội đưa hối lộ; bị ép đưa mà tự khai báo trước khi bị phát giác thì được coi là không có tội | …xem… |
+| mục 19 | Chương 8, mục 38 | Không đưa tiền, quà cho người đang xử lý vụ việc của mình: từ 2 triệu đồng là tội đưa hối lộ; bị ép đưa mà tự khai báo trước khi bị phát giác thì được coi là không có tội | …xem… |
 | mục 20 | Chương 4, mục 15 | Đặt giới hạn cứng cho video ngắn và việc lướt mạng không mục đích | …Giới hạn tổng thời gian màn hình xem… |
 | mục 20 | Chương 4, mục 16 | Không bật tivi và đọc tin cuộn liên tục; thông tin cần biết thì xem tập trung vào giờ cố định | …và… |
 | mục 20 | Chương 6, mục 23 | Đừng trông vào việc mua sắm để cải thiện tâm trạng hay địa vị | …Mua sắm để tìm lại cảm giác vị thế xem… |
@@ -334,7 +334,7 @@ Tổng cộng 1763 tham chiếu.
 | mục 22 | mục 15 | Coi ý nghĩ «chắc chắn mọi chuyện sẽ tệ hơn» là triệu chứng, đừng coi là sự thật | …Giống sự bi quan ở… |
 | mục 23 | Chương 22, mục 7 | Muốn bình tĩnh lại ngay thì thở kiểu thở dài theo chu kỳ trong 5 phút: hít vào hai nhịp, thở ra thật dài | …và… |
 | mục 23 | Chương 22, mục 5 | Tâm trạng tệ đến mức trầm cảm thì đi bộ hoặc chạy; tập càng gắng sức, hiệu quả chống trầm cảm càng lớn | …Về lâu dài nó có tác dụng với tâm trạng sa sút, xem… |
-| mục 23 | Chương 8, mục 42 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …lúc đó việc cần xử lý không phải cảm xúc của bạn, xem… |
+| mục 23 | Chương 8, mục 41 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …lúc đó việc cần xử lý không phải cảm xúc của bạn, xem… |
 | mục 23 | mục 17 | Khi nổi giận thì rời chỗ đó trước; coi việc người kia làm như trời đổ mưa, đừng coi là kẻ thù | …Cách dùng ngay tại chỗ xem… |
 | mục 24 | Chương 1, mục 25 | Khi trầm cảm hoặc có ý nghĩ tự tử, gọi ngay cho người hỗ trợ; trong nhà không trữ sẵn thuốc ngủ và thuốc trừ sâu | …àng viết càng khó chịu thì dừng lại và gọi người hỗ trợ, xem… |
 | mục 25 | Chương 34, mục 3 | Người từ 60 tuổi, từng xuất huyết dạ dày, đang uống thuốc chống đông hoặc corticoid thì hỏi bác sĩ trước khi uống thuốc giảm đau nhóm ibuprofen | …xem… |
@@ -376,114 +376,113 @@ Tổng cộng 1763 tham chiếu.
 | đầu chương | mục 3 | Mỗi năm xem lại gói cước điện thoại và internet, gói thừa thì hạ xuống; nhà mạng không cho chuyển mạng giữ số thì khiếu nại | …), xem lại gói cước điện thoại và internet (… |
 | đầu chương | mục 10 | Không mua gói bảo hành mở rộng cho đồ điện tử, điện máy | …), không mua gói bảo hành mở rộng (… |
 | đầu chương | mục 11 | Khi được kê đơn hoặc đi mua thuốc, hỏi có thuốc khác hãng cùng hoạt chất, cùng hàm lượng, giá rẻ hơn không | …), hỏi thuốc khác hãng cùng hoạt chất (… |
-| đầu chương | mục 13 | Uống nước máy đun sôi, không đặt bình nước 20 lít quanh năm, không mua nước đóng chai | …), uống nước máy đun sôi (… |
-| đầu chương | mục 20 | Tập gym thì mua theo buổi hoặc gói ngắn, trừ khi bạn đã đi đều hơn một năm | …), tập gym mua theo buổi (… |
-| đầu chương | mục 22 | Chờ 24 giờ trước khi mua món đắt không cần gấp; mua online thì đọc chính sách đổi trả của sàn trước khi đặt | …), chờ 24 giờ trước khi mua món đắt (… |
-| đầu chương | mục 23 | Đừng tích trữ hàng vì «giá gạch» và các đợt sale lớn | …), đừng tích trữ hàng vì giá gạch (… |
+| đầu chương | mục 12 | Uống nước máy đun sôi, không đặt bình nước 20 lít quanh năm, không mua nước đóng chai | …), uống nước máy đun sôi (… |
+| đầu chương | mục 19 | Tập gym thì mua theo buổi hoặc gói ngắn, trừ khi bạn đã đi đều hơn một năm | …), tập gym mua theo buổi (… |
+| đầu chương | mục 21 | Chờ 24 giờ trước khi mua món đắt không cần gấp; mua online thì đọc chính sách đổi trả của sàn trước khi đặt | …), chờ 24 giờ trước khi mua món đắt (… |
+| đầu chương | mục 22 | Đừng tích trữ hàng vì «giá gạch» và các đợt sale lớn | …), đừng tích trữ hàng vì giá gạch (… |
 | đầu chương | mục 4 | Không mua vé số | …không mua vé số (… |
 | đầu chương | mục 7 | Không tặng quà cho người livestream, không nạp tiền game, không chốt đơn theo cảm hứng | …), không tặng quà cho người livestream (… |
 | đầu chương | mục 8 | Con dưới 15 tuổi tự nạp tiền game, tặng quà livestream mà bố mẹ không đồng ý thì có thể yêu cầu toà tuyên vô hiệu để đòi lại tiền; con từ 15 tuổi thì luật cho tự giao dịch | …), con dưới 15 tuổi tự nạp tiền game (… |
 | đầu chương | mục 9 | Dạy con nhớ một câu: trên mạng, ai bảo con dùng điện thoại của bố mẹ để chuyển tiền, đọc mã OTP, hay dặn con giấu bố mẹ, đều là kẻ lừa đảo | …), dạy con nhớ một câu khi bị hỏi mã trên mạng (… |
-| đầu chương | mục 32 | Mua vòng tay đá, ngọc, đồng hồ hàng hiệu, đồ sưu tầm thì tính là tiền đã tiêu, đừng tính là tiền để dành | …), vòng tay đá, đồng hồ hàng hiệu tính là tiền đã tiêu (… |
-| đầu chương | mục 33 | Đọc đúng tên đá trên giấy kiểm định và lưu lại lời quảng cáo khi mua đá quý, ngọc, trang sức đắt tiền, nhất là qua livestream | …), đọc đúng tên đá trên giấy kiểm định (… |
-| đầu chương | mục 21 | Đòi hợp đồng bằng văn bản và đọc điều khoản chấm dứt trước khi trả trước cho gói dịch vụ từ 3 tháng trở lên (phòng tập, lớp học, spa) | …đòi hợp đồng bằng văn bản khi trả trước (… |
-| đầu chương | mục 28 | Mua online thì tin quy định của sàn và của luật, đừng tin lời người livestream và các «đánh giá tốt» | …), mua online thì tin quy định của sàn (… |
-| đầu chương | mục 29 | Mua qua livestream gặp sự cố: yêu cầu sàn cung cấp thông tin người bán, sàn phải đưa | …), mua qua livestream gặp sự cố (… |
-| đầu chương | mục 30 | Mua phải thực phẩm không an toàn: giữ lại thực phẩm, bao bì, hoá đơn trước khi khiếu nại, rồi đòi bồi thường thiệt hại thực tế | …), mua phải thực phẩm không an toàn (… |
-| đầu chương | mục 31 | Mua đồ điện, đồ gia dụng lớn thì kiểm tra dấu hợp quy, xuất xứ và nhãn năng lượng trước khi mua | …), đồ điện, đồ gia dụng lớn kiểm tra dấu hợp quy (… |
-| đầu chương | mục 46 | Đi tour theo đoàn mà bị đưa vào cửa hàng không có trong chương trình thì có quyền không mua, giữ hoá đơn và báo công ty lữ hành; công ty tự đổi chương trình khi chưa được khách đồng ý là vi phạm | …), đi tour bị đưa vào cửa hàng (… |
+| đầu chương | mục 31 | Mua vòng tay đá, ngọc, đồng hồ hàng hiệu, đồ sưu tầm thì tính là tiền đã tiêu, đừng tính là tiền để dành | …), vòng tay đá, đồng hồ hàng hiệu tính là tiền đã tiêu (… |
+| đầu chương | mục 32 | Đọc đúng tên đá trên giấy kiểm định và lưu lại lời quảng cáo khi mua đá quý, ngọc, trang sức đắt tiền, nhất là qua livestream | …), đọc đúng tên đá trên giấy kiểm định (… |
+| đầu chương | mục 20 | Đòi hợp đồng bằng văn bản và đọc điều khoản chấm dứt trước khi trả trước cho gói dịch vụ từ 3 tháng trở lên (phòng tập, lớp học, spa) | …đòi hợp đồng bằng văn bản khi trả trước (… |
+| đầu chương | mục 27 | Mua online thì tin quy định của sàn và của luật, đừng tin lời người livestream và các «đánh giá tốt» | …), mua online thì tin quy định của sàn (… |
+| đầu chương | mục 28 | Mua qua livestream gặp sự cố: yêu cầu sàn cung cấp thông tin người bán, sàn phải đưa | …), mua qua livestream gặp sự cố (… |
+| đầu chương | mục 29 | Mua phải thực phẩm không an toàn: giữ lại thực phẩm, bao bì, hoá đơn trước khi khiếu nại, rồi đòi bồi thường thiệt hại thực tế | …), mua phải thực phẩm không an toàn (… |
+| đầu chương | mục 30 | Mua đồ điện, đồ gia dụng lớn thì kiểm tra dấu hợp quy, xuất xứ và nhãn năng lượng trước khi mua | …), đồ điện, đồ gia dụng lớn kiểm tra dấu hợp quy (… |
+| đầu chương | mục 45 | Đi tour theo đoàn mà bị đưa vào cửa hàng không có trong chương trình thì có quyền không mua, giữ hoá đơn và báo công ty lữ hành; công ty tự đổi chương trình khi chưa được khách đồng ý là vi phạm | …), đi tour bị đưa vào cửa hàng (… |
 | đầu chương | mục 2 | Mỗi năm tự quyết toán thuế thu nhập cá nhân nếu bạn có khoản được giảm trừ mà nơi làm việc chưa tính | …tự quyết toán thuế thu nhập cá nhân (… |
-| đầu chương | mục 12 | Mua bảo hiểm y tế tự nguyện cho cả nhà theo hộ gia đình, đóng cùng năm để từ người thứ hai trở đi được giảm | …), bảo hiểm y tế theo hộ gia đình (… |
-| đầu chương | mục 19 | Tính trước số thuế giảm được khi mua bảo hiểm hưu trí tự nguyện hoặc nhân thọ để trừ thuế thu nhập cá nhân; người không phải nộp thuế thì đừng mua chỉ vì lý do này | …), bảo hiểm hưu trí tự nguyện (… |
-| đầu chương | mục 42 | Không có nơi làm việc đóng bảo hiểm xã hội thì tự đóng bảo hiểm xã hội tự nguyện, ưu tiên đóng đủ 15 năm; đóng mức thấp nhất thì hưởng lương hưu khoảng 6 đến 8 năm là gỡ lại số tiền đã đóng | …), tự đóng bảo hiểm xã hội tự nguyện (… |
+| đầu chương | mục 18 | Tính trước số thuế giảm được khi mua bảo hiểm hưu trí tự nguyện hoặc nhân thọ để trừ thuế thu nhập cá nhân; người không phải nộp thuế thì đừng mua chỉ vì lý do này | …), bảo hiểm hưu trí tự nguyện (… |
+| đầu chương | mục 41 | Không có nơi làm việc đóng bảo hiểm xã hội thì tự đóng bảo hiểm xã hội tự nguyện, ưu tiên đóng đủ 15 năm; đóng mức thấp nhất thì hưởng lương hưu khoảng 6 đến 8 năm là gỡ lại số tiền đã đóng | …), tự đóng bảo hiểm xã hội tự nguyện (… |
 | đầu chương | mục 5 | Nghe «lãi cao», «cam kết giữ vốn», «chắc chắn lời» từ nơi không phải ngân hàng thì bỏ đi | …nghe «lãi cao, cam kết giữ vốn» thì bỏ đi (… |
 | đầu chương | mục 6 | Không trả tối thiểu thẻ tín dụng, không trả góp hay vay tiêu dùng để mua sắm; buộc phải vay thì đổi lãi ra lãi suất theo năm rồi mới so | …), không trả tối thiểu thẻ tín dụng (… |
-| đầu chương | mục 14 | Không mua bán cổ phiếu liên tục; thị trường lên xuống mạnh càng ít động tay | …), không mua bán cổ phiếu liên tục (… |
-| đầu chương | mục 15 | Không vay tiền để đầu tư, không dùng đòn bẩy, không mua thứ mình không hiểu | …), không vay tiền để đầu tư (… |
-| đầu chương | mục 16 | Dùng quỹ chỉ số thị trường rộng thay cho quỹ chủ động làm phần tiền giữ lâu dài | …), quỹ chỉ số thị trường rộng (… |
-| đầu chương | mục 17 | Trong cùng một loại quỹ mở, chọn quỹ có tổng phí thấp hơn | …), chọn quỹ có tổng phí thấp hơn (… |
-| đầu chương | mục 18 | Đừng dồn hết tiền vào một cổ phiếu, một nền tảng hay một mảnh đất | …), đừng dồn hết tiền vào một chỗ (… |
-| đầu chương | mục 26 | Để dành quỹ dự phòng bằng 3 đến 6 tháng chi tiêu, gửi ở nơi rút ra được ngay | …), quỹ dự phòng 3 đến 6 tháng chi tiêu (… |
-| đầu chương | mục 27 | Trước khi trả trước nợ vay mua nhà, làm một phép so sánh thay vì làm theo cảm giác | …), trước khi trả trước nợ vay mua nhà (… |
-| đầu chương | mục 34 | Cổ phiếu đang lỗ cũng bán theo quy tắc đã đặt từ trước, đừng mua thêm ở giá thấp để «bình quân giá» rồi chờ gỡ | …), cổ phiếu đang lỗ bán theo quy tắc (… |
-| đầu chương | mục 41 | Đừng nạp tiền vào sàn tiền mã hoá chưa được Bộ Tài chính cấp phép, đừng theo nhóm «kèo» hay người lạ rủ mua USDT; muốn có tài sản mã hoá thì chỉ dùng tổ chức được cấp phép và coi như tiền có thể mất hết | …), đừng nạp tiền vào sàn tiền mã hoá chưa được cấp phép (… |
-| đầu chương | mục 47 | Nhân viên ngân hàng mời mua sản phẩm «lãi cao hơn tiết kiệm» thì hỏi rõ ai phát hành, có phải tiền gửi không, và đọc kỹ giấy tờ trước khi ký; trái phiếu, bảo hiểm, chứng chỉ quỹ không phải tiền gửi | …), nhân viên ngân hàng mời mua sản phẩm lãi cao (… |
-| đầu chương | mục 24 | Ưu tiên bảo hiểm chỉ để bảo vệ; coi phần «hoàn phí», «lãi đầu tư» trong bảo hiểm nhân thọ là phần không được bảo đảm | …ưu tiên bảo hiểm chỉ để bảo vệ (… |
-| đầu chương | mục 25 | Mua thêm bảo hiểm trách nhiệm dân sự tự nguyện cho xe: bảo hiểm bắt buộc có mức trần, phần vượt nhà bạn tự trả | …), bảo hiểm trách nhiệm dân sự tự nguyện cho xe (… |
-| đầu chương | mục 35 | Chỉ mua bảo hiểm cho những tổn thất mình không gánh nổi; tổn thất nhỏ thì để quỹ dự phòng lo | …), chỉ mua bảo hiểm cho tổn thất không gánh nổi (… |
-| đầu chương | mục 36 | Nhà có người sống nhờ thu nhập của bạn thì mua bảo hiểm tử kỳ cho người kiếm tiền trước, đừng mua cho con trước | …), bảo hiểm tử kỳ cho người kiếm tiền (… |
-| đầu chương | mục 37 | Đã ký hợp đồng bảo hiểm trên 1 năm rồi đổi ý thì huỷ trong 21 ngày cân nhắc, được hoàn phí đã đóng sau khi trừ chi phí hợp lý | …), huỷ hợp đồng trong 21 ngày (… |
-| đầu chương | mục 38 | Vay ngân hàng không bắt buộc phải mua bảo hiểm; trước khi ký ở quầy, xem kỹ giấy tờ là sổ tiết kiệm hay hợp đồng bảo hiểm | …), vay ngân hàng không bắt buộc mua bảo hiểm (… |
-| đầu chương | mục 39 | Bị tư vấn sai khi mua bảo hiểm thì tự khiếu nại với công ty bảo hiểm; đừng trả tiền cho «dịch vụ lấy lại tiền bảo hiểm», đừng nghe đại lý xúi huỷ hợp đồng cũ để mua cái mới | …), bị tư vấn sai thì tự khiếu nại (… |
-| đầu chương | mục 40 | Ghi tên người thụ hưởng cụ thể trên hợp đồng bảo hiểm và cho người nhà biết có hợp đồng; khi có chuyện, nộp hồ sơ đòi tiền trong 1 năm | …), ghi tên người thụ hưởng cụ thể (… |
-| đầu chương | mục 43 | Nhận xe mới thì kiểm tra xe tại chỗ, giữ hoá đơn, sổ bảo hành và mọi phiếu sửa chữa; cùng một lỗi đã bảo hành từ 3 lần mà vẫn hỏng thì đòi đổi xe hoặc trả lại tiền | …nhận xe mới thì kiểm tra tại chỗ (… |
-| đầu chương | mục 44 | Mua xe cũ ở salon thì đưa xe đi kiểm tra độc lập trước khi trả tiền, ghi vào hợp đồng «không phải xe tai nạn, xe ngập nước»; bị giấu tình trạng thì đòi trả xe, lấy lại tiền | …), mua xe cũ ở salon (… |
-| đầu chương | mục 45 | Mua xe ở đại lý thì đòi bảng giá và mọi khoản phí ghi rõ trên hợp đồng; không phải mua phụ kiện, bảo hiểm, gói vay mà mình không muốn để được mua xe | …), mua xe ở đại lý đòi bảng giá và mọi khoản phí (… |
+| đầu chương | mục 13 | Không mua bán cổ phiếu liên tục; thị trường lên xuống mạnh càng ít động tay | …), không mua bán cổ phiếu liên tục (… |
+| đầu chương | mục 14 | Không vay tiền để đầu tư, không dùng đòn bẩy, không mua thứ mình không hiểu | …), không vay tiền để đầu tư (… |
+| đầu chương | mục 15 | Dùng quỹ chỉ số thị trường rộng thay cho quỹ chủ động làm phần tiền giữ lâu dài | …), quỹ chỉ số thị trường rộng (… |
+| đầu chương | mục 16 | Trong cùng một loại quỹ mở, chọn quỹ có tổng phí thấp hơn | …), chọn quỹ có tổng phí thấp hơn (… |
+| đầu chương | mục 17 | Đừng dồn hết tiền vào một cổ phiếu, một nền tảng hay một mảnh đất | …), đừng dồn hết tiền vào một chỗ (… |
+| đầu chương | mục 25 | Để dành quỹ dự phòng bằng 3 đến 6 tháng chi tiêu, gửi ở nơi rút ra được ngay | …), quỹ dự phòng 3 đến 6 tháng chi tiêu (… |
+| đầu chương | mục 26 | Trước khi trả trước nợ vay mua nhà, làm một phép so sánh thay vì làm theo cảm giác | …), trước khi trả trước nợ vay mua nhà (… |
+| đầu chương | mục 33 | Cổ phiếu đang lỗ cũng bán theo quy tắc đã đặt từ trước, đừng mua thêm ở giá thấp để «bình quân giá» rồi chờ gỡ | …), cổ phiếu đang lỗ bán theo quy tắc (… |
+| đầu chương | mục 40 | Đừng nạp tiền vào sàn tiền mã hoá chưa được Bộ Tài chính cấp phép, đừng theo nhóm «kèo» hay người lạ rủ mua USDT; muốn có tài sản mã hoá thì chỉ dùng tổ chức được cấp phép và coi như tiền có thể mất hết | …), đừng nạp tiền vào sàn tiền mã hoá chưa được cấp phép (… |
+| đầu chương | mục 46 | Nhân viên ngân hàng mời mua sản phẩm «lãi cao hơn tiết kiệm» thì hỏi rõ ai phát hành, có phải tiền gửi không, và đọc kỹ giấy tờ trước khi ký; trái phiếu, bảo hiểm, chứng chỉ quỹ không phải tiền gửi | …), nhân viên ngân hàng mời mua sản phẩm lãi cao (… |
+| đầu chương | mục 23 | Ưu tiên bảo hiểm chỉ để bảo vệ; coi phần «hoàn phí», «lãi đầu tư» trong bảo hiểm nhân thọ là phần không được bảo đảm | …ưu tiên bảo hiểm chỉ để bảo vệ (… |
+| đầu chương | mục 24 | Mua thêm bảo hiểm trách nhiệm dân sự tự nguyện cho xe: bảo hiểm bắt buộc có mức trần, phần vượt nhà bạn tự trả | …), bảo hiểm trách nhiệm dân sự tự nguyện cho xe (… |
+| đầu chương | mục 34 | Chỉ mua bảo hiểm cho những tổn thất mình không gánh nổi; tổn thất nhỏ thì để quỹ dự phòng lo | …), chỉ mua bảo hiểm cho tổn thất không gánh nổi (… |
+| đầu chương | mục 35 | Nhà có người sống nhờ thu nhập của bạn thì mua bảo hiểm tử kỳ cho người kiếm tiền trước, đừng mua cho con trước | …), bảo hiểm tử kỳ cho người kiếm tiền (… |
+| đầu chương | mục 36 | Đã ký hợp đồng bảo hiểm trên 1 năm rồi đổi ý thì huỷ trong 21 ngày cân nhắc, được hoàn phí đã đóng sau khi trừ chi phí hợp lý | …), huỷ hợp đồng trong 21 ngày (… |
+| đầu chương | mục 37 | Vay ngân hàng không bắt buộc phải mua bảo hiểm; trước khi ký ở quầy, xem kỹ giấy tờ là sổ tiết kiệm hay hợp đồng bảo hiểm | …), vay ngân hàng không bắt buộc mua bảo hiểm (… |
+| đầu chương | mục 38 | Bị tư vấn sai khi mua bảo hiểm thì tự khiếu nại với công ty bảo hiểm; đừng trả tiền cho «dịch vụ lấy lại tiền bảo hiểm», đừng nghe đại lý xúi huỷ hợp đồng cũ để mua cái mới | …), bị tư vấn sai thì tự khiếu nại (… |
+| đầu chương | mục 39 | Ghi tên người thụ hưởng cụ thể trên hợp đồng bảo hiểm và cho người nhà biết có hợp đồng; khi có chuyện, nộp hồ sơ đòi tiền trong 1 năm | …), ghi tên người thụ hưởng cụ thể (… |
+| đầu chương | mục 42 | Nhận xe mới thì kiểm tra xe tại chỗ, giữ hoá đơn, sổ bảo hành và mọi phiếu sửa chữa; cùng một lỗi đã bảo hành từ 3 lần mà vẫn hỏng thì đòi đổi xe hoặc trả lại tiền | …nhận xe mới thì kiểm tra tại chỗ (… |
+| đầu chương | mục 43 | Mua xe cũ ở salon thì đưa xe đi kiểm tra độc lập trước khi trả tiền, ghi vào hợp đồng «không phải xe tai nạn, xe ngập nước»; bị giấu tình trạng thì đòi trả xe, lấy lại tiền | …), mua xe cũ ở salon (… |
+| đầu chương | mục 44 | Mua xe ở đại lý thì đòi bảng giá và mọi khoản phí ghi rõ trên hợp đồng; không phải mua phụ kiện, bảo hiểm, gói vay mà mình không muốn để được mua xe | …), mua xe ở đại lý đòi bảng giá và mọi khoản phí (… |
 | mục 1 | Chương 26, mục 12 | Bán gói hội viên tự gia hạn thì báo người dùng ít nhất 7 ngày làm việc trước mỗi lần hết hạn và để người dùng huỷ bất kỳ lúc nào | … làm trang web bán gói hội viên phải nhắc khách thế nào, xem… |
 | mục 5 | Chương 12, mục 25 | Gọi vốn làm ăn thì chỉ nói chuyện trực tiếp với người quen; không đăng lên mạng xã hội, lên nhóm để rủ người lạ góp tiền và hứa trả gốc cộng lãi | … kinh doanh mà muốn vay tiền, rủ người góp vốn, lằn ranh xem… |
 | mục 6 | Chương 7, mục 14 | Đi xin việc thì không nộp tiền cọc, không giao bản gốc giấy tờ, không ký khoản vay học phí do nơi tuyển dụng sắp đặt, không vào đa cấp, không vay nặng lãi | …Vay ngoài thì tránh vay nặng lãi, xem… |
 | mục 6 | Chương 7, mục 22 | Thẻ tín dụng, khoản vay qua app đã không trả nổi thì tự gọi tổng đài chính thức xin cơ cấu lại thời hạn trả nợ; đừng vay mới trả cũ, đừng trả tiền cho dịch vụ «xoá nợ xấu», «làm đẹp CIC» | …Đã không trả nổi thì xem… |
-| mục 6 | mục 45 | Mua xe ở đại lý thì đòi bảng giá và mọi khoản phí ghi rõ trên hợp đồng; không phải mua phụ kiện, bảo hiểm, gói vay mà mình không muốn để được mua xe | …Tiền cửa hàng thu thêm khi làm hồ sơ vay mua xe, xem… |
+| mục 6 | mục 44 | Mua xe ở đại lý thì đòi bảng giá và mọi khoản phí ghi rõ trên hợp đồng; không phải mua phụ kiện, bảo hiểm, gói vay mà mình không muốn để được mua xe | …Tiền cửa hàng thu thêm khi làm hồ sơ vay mua xe, xem… |
 | mục 7 | mục 8 | Con dưới 15 tuổi tự nạp tiền game, tặng quà livestream mà bố mẹ không đồng ý thì có thể yêu cầu toà tuyên vô hiệu để đòi lại tiền; con từ 15 tuổi thì luật cho tự giao dịch | …uật chỉ cho cha mẹ đòi lại một số khoản con nhỏ tự tiêu, xem… |
 | mục 7 | Chương 10, mục 22 | Vợ hoặc chồng lén lấy tiền chung đem cho người ngoài hay tặng quà cho người livestream số tiền lớn: chưa ly hôn vẫn có thể yêu cầu toà chia tài sản chung, ly hôn thì toà tính lỗi khi chia | …ng lấy tiền chung tặng quà người livestream số tiền lớn, xem… |
 | mục 8 | mục 7 | Không tặng quà cho người livestream, không nạp tiền game, không chốt đơn theo cảm hứng | …Người lớn tự nạp tiền, tặng quà thì xem… |
 | mục 9 | Chương 8, mục 2 | Phát hiện mình bị lừa chuyển tiền, gọi ngay ngân hàng đề nghị khoá tài khoản, xử lý giao dịch, rồi đến công an trình báo; đừng thuê dịch vụ «lấy lại tiền bị lừa» | …Tiền bị kẻ gian lừa thì phải báo công an ngay, xem… |
 | mục 9 | Chương 8, mục 3 | Nhớ quy tắc «6 không» chống lừa đảo: không đưa thông tin, không bấm đường link lạ, không chuyển tiền trước; cơ quan nhà nước không điều tra qua điện thoại | …Các quy tắc chống lừa đảo cho người lớn xem… |
 | mục 9 | Chương 8, mục 4 | Thấy mặt trong video, nghe giọng trong điện thoại chưa phải là đã xác minh; hễ dính đến chuyển tiền thì cúp máy, gọi lại bằng số cũ đã lưu trong danh bạ | …và… |
-| mục 9 | Chương 8, mục 44 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …Bị nhờ đọc mã xác thực hộ người khác, xem… |
+| mục 9 | Chương 8, mục 43 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …Bị nhờ đọc mã xác thực hộ người khác, xem… |
 | mục 9 | mục 8 | Con dưới 15 tuổi tự nạp tiền game, tặng quà livestream mà bố mẹ không đồng ý thì có thể yêu cầu toà tuyên vô hiệu để đòi lại tiền; con từ 15 tuổi thì luật cho tự giao dịch | …Cần tách với… |
 | mục 11 | Chương 16, mục 3 | Tái khám đúng khoảng cách bác sĩ hẹn, ghi kết quả mỗi lần vào cùng một cuốn sổ, mang kết quả cũ khi đi khám nơi khác | …c khác hãng thì ghi lại các chỉ số sau mỗi lần đo để so, xem… |
-| mục 15 | mục 6 | Không trả tối thiểu thẻ tín dụng, không trả góp hay vay tiêu dùng để mua sắm; buộc phải vay thì đổi lãi ra lãi suất theo năm rồi mới so | …ẻ tín dụng để đầu tư cũng là dùng đòn bẩy, lãi của chúng xem… |
-| mục 17 | mục 16 | Dùng quỹ chỉ số thị trường rộng thay cho quỹ chủ động làm phần tiền giữ lâu dài | …Quỹ chỉ số xem… |
-| mục 18 | mục 16 | Dùng quỹ chỉ số thị trường rộng thay cho quỹ chủ động làm phần tiền giữ lâu dài | …hỉ số thị trường rộng là một cách chia tiền đỡ tốn công, xem… |
-| mục 19 | mục 24 | Ưu tiên bảo hiểm chỉ để bảo vệ; coi phần «hoàn phí», «lãi đầu tư» trong bảo hiểm nhân thọ là phần không được bảo đảm | …Bảo hiểm có phần đầu tư thì phí và rủi ro xem… |
-| mục 19 | mục 26 | Để dành quỹ dự phòng bằng 3 đến 6 tháng chi tiêu, gửi ở nơi rút ra được ngay | …Đừng dùng quỹ dự phòng để đóng, xem… |
-| mục 20 | mục 21 | Đòi hợp đồng bằng văn bản và đọc điều khoản chấm dứt trước khi trả trước cho gói dịch vụ từ 3 tháng trở lên (phòng tập, lớp học, spa) | …Đã trả trước gói dài thì đọc… |
-| mục 21 | mục 20 | Tập gym thì mua theo buổi hoặc gói ngắn, trừ khi bạn đã đi đều hơn một năm | …Vì vậy cách chắc nhất vẫn là nạp ít, theo… |
-| mục 24 | mục 39 | Bị tư vấn sai khi mua bảo hiểm thì tự khiếu nại với công ty bảo hiểm; đừng trả tiền cho «dịch vụ lấy lại tiền bảo hiểm», đừng nghe đại lý xúi huỷ hợp đồng cũ để mua cái mới | …Muốn huỷ hợp đồng thì đọc… |
-| mục 26 | mục 6 | Không trả tối thiểu thẻ tín dụng, không trả góp hay vay tiêu dùng để mua sắm; buộc phải vay thì đổi lãi ra lãi suất theo năm rồi mới so | …Lãi vay tiêu dùng và thẻ tín dụng tính theo năm xem… |
-| mục 26 | mục 19 | Tính trước số thuế giảm được khi mua bảo hiểm hưu trí tự nguyện hoặc nhân thọ để trừ thuế thu nhập cá nhân; người không phải nộp thuế thì đừng mua chỉ vì lý do này | …để đóng bảo hiểm hưu trí hay bảo hiểm có phần tiết kiệm, xem… |
-| mục 27 | mục 26 | Để dành quỹ dự phòng bằng 3 đến 6 tháng chi tiêu, gửi ở nơi rút ra được ngay | …Dù chọn bên nào, giữ đủ quỹ dự phòng trước, xem… |
-| mục 28 | Chương 8, mục 21 | Mua online bị lừa, mua đồ cũ bị lừa: báo sàn trước, báo công an sau; mua của người kinh doanh dưới 100 triệu đồng thì kiện theo thủ tục rút gọn | …Bị lừa chuyển khoản khi mua bán online xem… |
-| mục 28 | mục 21 | Đòi hợp đồng bằng văn bản và đọc điều khoản chấm dứt trước khi trả trước cho gói dịch vụ từ 3 tháng trở lên (phòng tập, lớp học, spa) | …thủ tục, thời hạn và phí luật sư xem… |
-| mục 28 | mục 22 | Chờ 24 giờ trước khi mua món đắt không cần gấp; mua online thì đọc chính sách đổi trả của sàn trước khi đặt | …Trả hàng xem… |
-| mục 29 | mục 21 | Đòi hợp đồng bằng văn bản và đọc điều khoản chấm dứt trước khi trả trước cho gói dịch vụ từ 3 tháng trở lên (phòng tập, lớp học, spa) | …thủ tục xem… |
-| mục 29 | mục 28 | Mua online thì tin quy định của sàn và của luật, đừng tin lời người livestream và các «đánh giá tốt» | …Không được hoàn tiền trên sàn thì đọc… |
-| mục 30 | Chương 12, mục 8 | Làm thực phẩm để bán thì trước tiên xem cần giấy phép gì: cơ sở sản xuất, quán ăn phải có giấy chứng nhận đủ điều kiện an toàn thực phẩm, còn bán nhỏ lẻ, thức ăn đường phố, hàng bao gói sẵn thì không phải xin nhưng vẫn phải giữ đủ điều kiện | …Tự làm thực phẩm để bán xem… |
-| mục 30 | Chương 12, mục 10 | Bán thực phẩm thường hay thực phẩm bảo vệ sức khoẻ thì không quảng cáo là chữa bệnh, không mượn hình bác sĩ, bệnh viện hay thư cảm ơn của người bệnh | …và… |
-| mục 30 | mục 21 | Đòi hợp đồng bằng văn bản và đọc điều khoản chấm dứt trước khi trả trước cho gói dịch vụ từ 3 tháng trở lên (phòng tập, lớp học, spa) | …thủ tục và phí luật sư xem… |
-| mục 31 | mục 28 | Mua online thì tin quy định của sàn và của luật, đừng tin lời người livestream và các «đánh giá tốt» | …Mua trên sàn xem… |
-| mục 32 | mục 33 | Đọc đúng tên đá trên giấy kiểm định và lưu lại lời quảng cáo khi mua đá quý, ngọc, trang sức đắt tiền, nhất là qua livestream | …Kiểm tra đá thật giả xem… |
-| mục 33 | mục 29 | Mua qua livestream gặp sự cố: yêu cầu sàn cung cấp thông tin người bán, sàn phải đưa | …Livestream gặp sự cố xem… |
-| mục 34 | mục 14 | Không mua bán cổ phiếu liên tục; thị trường lên xuống mạnh càng ít động tay | …… |
-| mục 34 | mục 18 | Đừng dồn hết tiền vào một cổ phiếu, một nền tảng hay một mảnh đất | …Thực tế nó làm số tiền bạn dồn vào một mã tăng lên, xem… |
-| mục 35 | Chương 7, mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng | …Bảo hiểm y tế xem… |
-| mục 35 | Chương 7, mục 19 | Trước khi đổ bệnh nặng, giữ bảo hiểm y tế rồi mới tính mua thêm bảo hiểm sức khỏe thương mại; đọc kỹ điều khoản tái tục và khai thật bệnh đang có | …và… |
-| mục 35 | Chương 21, mục 4 | Đi nước ngoài thì mua bảo hiểm du lịch có chi phí y tế và vận chuyển cấp cứu, đừng chỉ mua bảo hiểm trễ chuyến bay | …Ra nước ngoài xem… |
-| mục 35 | mục 25 | Mua thêm bảo hiểm trách nhiệm dân sự tự nguyện cho xe: bảo hiểm bắt buộc có mức trần, phần vượt nhà bạn tự trả | …Có xe thì xem… |
-| mục 35 | mục 36 | Nhà có người sống nhờ thu nhập của bạn thì mua bảo hiểm tử kỳ cho người kiếm tiền trước, đừng mua cho con trước | …Nhà có người sống nhờ thu nhập của bạn thì xem… |
-| mục 35 | mục 26 | Để dành quỹ dự phòng bằng 3 đến 6 tháng chi tiêu, gửi ở nơi rút ra được ngay | …Tổn thất nhỏ dựa vào đâu, xem… |
-| mục 38 | mục 37 | Đã ký hợp đồng bảo hiểm trên 1 năm rồi đổi ý thì huỷ trong 21 ngày cân nhắc, được hoàn phí đã đóng sau khi trừ chi phí hợp lý | …Đã lỡ ký thì huỷ trong 21 ngày, xem… |
-| mục 38 | mục 39 | Bị tư vấn sai khi mua bảo hiểm thì tự khiếu nại với công ty bảo hiểm; đừng trả tiền cho «dịch vụ lấy lại tiền bảo hiểm», đừng nghe đại lý xúi huỷ hợp đồng cũ để mua cái mới | …Bị tư vấn sai thì khiếu nại ra sao, xem… |
-| mục 38 | mục 47 | Nhân viên ngân hàng mời mua sản phẩm «lãi cao hơn tiết kiệm» thì hỏi rõ ai phát hành, có phải tiền gửi không, và đọc kỹ giấy tờ trước khi ký; trái phiếu, bảo hiểm, chứng chỉ quỹ không phải tiền gửi | …Nhân viên mời mua sản phẩm đầu tư khác, xem… |
-| mục 39 | Chương 7, mục 22 | Thẻ tín dụng, khoản vay qua app đã không trả nổi thì tự gọi tổng đài chính thức xin cơ cấu lại thời hạn trả nợ; đừng vay mới trả cũ, đừng trả tiền cho dịch vụ «xoá nợ xấu», «làm đẹp CIC» | …h vụ «xoá nợ», «giảm lãi» cho thẻ tín dụng là cùng kiểu, xem… |
-| mục 39 | mục 37 | Đã ký hợp đồng bảo hiểm trên 1 năm rồi đổi ý thì huỷ trong 21 ngày cân nhắc, được hoàn phí đã đóng sau khi trừ chi phí hợp lý | …ó đóng phí thì hỏi công ty về thời gian gia hạn 60 ngày, xem… |
-| mục 40 | Chương 25, mục 6 | Tiền của người mất nằm ở nhiều nơi thì lần lượt đi nhận tiền: trợ cấp mai táng 25,3 triệu đồng và tiền tuất của bảo hiểm xã hội, hỗ trợ mai táng nếu người mất hưởng trợ cấp xã hội; nộp hồ sơ trong 90 ngày | …Khi người thân mất, đi nhận các khoản tiền ở từng nơi, xem… |
-| mục 40 | Chương 29, mục 13 | Đừng coi cái chết là cách trả nợ: tự tử trong 2 năm đầu thì bảo hiểm nhân thọ không trả, không được tính là tai nạn lao động, nợ vẫn trừ vào di sản trước | …Lấy cái chết để trả nợ là đường không đi được, xem… |
-| mục 41 | Chương 9, mục 5 | Việc «làm thêm» bảo bạn dùng tài khoản ngân hàng của mình để nhận tiền, rút tiền, chuyển tiền hộ, hoặc bán, cho thuê tài khoản, thì không làm, dù được trả bao nhiêu | …hộ người khác là chuyện khác và có thể bị xử lý hình sự, xem… |
-| mục 41 | mục 5 | Nghe «lãi cao», «cam kết giữ vốn», «chắc chắn lời» từ nơi không phải ngân hàng thì bỏ đi | …Lời mời «lãi cao», «bảo đảm có lời» nhận ra thế nào, xem… |
-| mục 42 | Chương 7, mục 17 | Bị gián đoạn đóng bảo hiểm xã hội thì đừng vội rút một lần: thời gian đã đóng được bảo lưu và cộng dồn | …ỉ việc ở công ty có bảo hiểm bắt buộc, nối tiếp thế nào, xem… |
-| mục 42 | Chương 19, mục 18 | Đổi chỗ làm, chuyển sang tỉnh khác thì báo nơi làm mới số sổ bảo hiểm xã hội cũ để đóng tiếp, không cần làm thủ tục chuyển bảo hiểm xã hội; xem lại quá trình đóng trên VssID | …Đổi chỗ làm, đổi tỉnh, xem… |
-| mục 42 | Chương 31, mục 10 | Làm tự do thì tự đóng bảo hiểm xã hội tự nguyện và bảo hiểm y tế; nhưng làm thuê có lương, có người quản lý từ 1 tháng trở lên thì nơi làm việc phải đóng bảo hiểm xã hội bắt buộc, dù hợp đồng gọi tên gì | …Không đóng nổi mức thấp nhất, xem… |
-| mục 43 | mục 44 | Mua xe cũ ở salon thì đưa xe đi kiểm tra độc lập trước khi trả tiền, ghi vào hợp đồng «không phải xe tai nạn, xe ngập nước»; bị giấu tình trạng thì đòi trả xe, lấy lại tiền | …Mua xe cũ ở salon, xem… |
-| mục 44 | mục 43 | Nhận xe mới thì kiểm tra xe tại chỗ, giữ hoá đơn, sổ bảo hành và mọi phiếu sửa chữa; cùng một lỗi đã bảo hành từ 3 lần mà vẫn hỏng thì đòi đổi xe hoặc trả lại tiền | …Xe còn trong thời hạn bảo hành của hãng, xem… |
-| mục 44 | mục 6 | Không trả tối thiểu thẻ tín dụng, không trả góp hay vay tiêu dùng để mua sắm; buộc phải vay thì đổi lãi ra lãi suất theo năm rồi mới so | …Vay mua xe so sánh thế nào, xem… |
-| mục 45 | Chương 8, mục 21 | Mua online bị lừa, mua đồ cũ bị lừa: báo sàn trước, báo công an sau; mua của người kinh doanh dưới 100 triệu đồng thì kiện theo thủ tục rút gọn | …Khoản nhỏ mà muốn kiện, thủ tục kiện số tiền nhỏ xem… |
-| mục 45 | mục 6 | Không trả tối thiểu thẻ tín dụng, không trả góp hay vay tiêu dùng để mua sắm; buộc phải vay thì đổi lãi ra lãi suất theo năm rồi mới so | …Phí vay mua xe phải tính gộp vào lãi suất năm để so, xem… |
-| mục 46 | Chương 17, mục 5 | Không để cha mẹ nộp tiền trước cho bất kỳ ai hứa «sinh lời», «tặng quà», «ưu đãi chỉ hôm nay»; đi hội thảo tặng quà thì không mang tiền, không ký gì | …bị rủ đi tour «0 đồng» kèm bán hàng, chiêu lừa người già xem… |
-| mục 47 | Chương 17, mục 3 | Để tiền của cha mẹ ở một tài khoản riêng; khoản chi lớn thì phải có hai người cùng biết | …người già, khoản chi lớn nên có hai người cùng xác nhận, xem… |
-| mục 47 | mục 5 | Nghe «lãi cao», «cam kết giữ vốn», «chắc chắn lời» từ nơi không phải ngân hàng thì bỏ đi | …Lãi cao bất thường, xem… |
-| mục 47 | mục 38 | Vay ngân hàng không bắt buộc phải mua bảo hiểm; trước khi ký ở quầy, xem kỹ giấy tờ là sổ tiết kiệm hay hợp đồng bảo hiểm | …Tờ giấy ký ở quầy là sổ tiết kiệm hay hợp đồng bảo hiểm, xem… |
+| mục 14 | mục 6 | Không trả tối thiểu thẻ tín dụng, không trả góp hay vay tiêu dùng để mua sắm; buộc phải vay thì đổi lãi ra lãi suất theo năm rồi mới so | …ẻ tín dụng để đầu tư cũng là dùng đòn bẩy, lãi của chúng xem… |
+| mục 16 | mục 15 | Dùng quỹ chỉ số thị trường rộng thay cho quỹ chủ động làm phần tiền giữ lâu dài | …Quỹ chỉ số xem… |
+| mục 17 | mục 15 | Dùng quỹ chỉ số thị trường rộng thay cho quỹ chủ động làm phần tiền giữ lâu dài | …hỉ số thị trường rộng là một cách chia tiền đỡ tốn công, xem… |
+| mục 18 | mục 23 | Ưu tiên bảo hiểm chỉ để bảo vệ; coi phần «hoàn phí», «lãi đầu tư» trong bảo hiểm nhân thọ là phần không được bảo đảm | …Bảo hiểm có phần đầu tư thì phí và rủi ro xem… |
+| mục 18 | mục 25 | Để dành quỹ dự phòng bằng 3 đến 6 tháng chi tiêu, gửi ở nơi rút ra được ngay | …Đừng dùng quỹ dự phòng để đóng, xem… |
+| mục 19 | mục 20 | Đòi hợp đồng bằng văn bản và đọc điều khoản chấm dứt trước khi trả trước cho gói dịch vụ từ 3 tháng trở lên (phòng tập, lớp học, spa) | …Đã trả trước gói dài thì đọc… |
+| mục 20 | mục 19 | Tập gym thì mua theo buổi hoặc gói ngắn, trừ khi bạn đã đi đều hơn một năm | …Vì vậy cách chắc nhất vẫn là nạp ít, theo… |
+| mục 23 | mục 38 | Bị tư vấn sai khi mua bảo hiểm thì tự khiếu nại với công ty bảo hiểm; đừng trả tiền cho «dịch vụ lấy lại tiền bảo hiểm», đừng nghe đại lý xúi huỷ hợp đồng cũ để mua cái mới | …Muốn huỷ hợp đồng thì đọc… |
+| mục 25 | mục 6 | Không trả tối thiểu thẻ tín dụng, không trả góp hay vay tiêu dùng để mua sắm; buộc phải vay thì đổi lãi ra lãi suất theo năm rồi mới so | …Lãi vay tiêu dùng và thẻ tín dụng tính theo năm xem… |
+| mục 25 | mục 18 | Tính trước số thuế giảm được khi mua bảo hiểm hưu trí tự nguyện hoặc nhân thọ để trừ thuế thu nhập cá nhân; người không phải nộp thuế thì đừng mua chỉ vì lý do này | …để đóng bảo hiểm hưu trí hay bảo hiểm có phần tiết kiệm, xem… |
+| mục 26 | mục 25 | Để dành quỹ dự phòng bằng 3 đến 6 tháng chi tiêu, gửi ở nơi rút ra được ngay | …Dù chọn bên nào, giữ đủ quỹ dự phòng trước, xem… |
+| mục 27 | Chương 8, mục 21 | Mua online bị lừa, mua đồ cũ bị lừa: báo sàn trước, báo công an sau; mua của người kinh doanh dưới 100 triệu đồng thì kiện theo thủ tục rút gọn | …Bị lừa chuyển khoản khi mua bán online xem… |
+| mục 27 | mục 20 | Đòi hợp đồng bằng văn bản và đọc điều khoản chấm dứt trước khi trả trước cho gói dịch vụ từ 3 tháng trở lên (phòng tập, lớp học, spa) | …thủ tục, thời hạn và phí luật sư xem… |
+| mục 27 | mục 21 | Chờ 24 giờ trước khi mua món đắt không cần gấp; mua online thì đọc chính sách đổi trả của sàn trước khi đặt | …Trả hàng xem… |
+| mục 28 | mục 20 | Đòi hợp đồng bằng văn bản và đọc điều khoản chấm dứt trước khi trả trước cho gói dịch vụ từ 3 tháng trở lên (phòng tập, lớp học, spa) | …thủ tục xem… |
+| mục 28 | mục 27 | Mua online thì tin quy định của sàn và của luật, đừng tin lời người livestream và các «đánh giá tốt» | …Không được hoàn tiền trên sàn thì đọc… |
+| mục 29 | Chương 12, mục 8 | Làm thực phẩm để bán thì trước tiên xem cần giấy phép gì: cơ sở sản xuất, quán ăn phải có giấy chứng nhận đủ điều kiện an toàn thực phẩm, còn bán nhỏ lẻ, thức ăn đường phố, hàng bao gói sẵn thì không phải xin nhưng vẫn phải giữ đủ điều kiện | …Tự làm thực phẩm để bán xem… |
+| mục 29 | Chương 12, mục 10 | Bán thực phẩm thường hay thực phẩm bảo vệ sức khoẻ thì không quảng cáo là chữa bệnh, không mượn hình bác sĩ, bệnh viện hay thư cảm ơn của người bệnh | …và… |
+| mục 29 | mục 20 | Đòi hợp đồng bằng văn bản và đọc điều khoản chấm dứt trước khi trả trước cho gói dịch vụ từ 3 tháng trở lên (phòng tập, lớp học, spa) | …thủ tục và phí luật sư xem… |
+| mục 30 | mục 27 | Mua online thì tin quy định của sàn và của luật, đừng tin lời người livestream và các «đánh giá tốt» | …Mua trên sàn xem… |
+| mục 31 | mục 32 | Đọc đúng tên đá trên giấy kiểm định và lưu lại lời quảng cáo khi mua đá quý, ngọc, trang sức đắt tiền, nhất là qua livestream | …Kiểm tra đá thật giả xem… |
+| mục 32 | mục 28 | Mua qua livestream gặp sự cố: yêu cầu sàn cung cấp thông tin người bán, sàn phải đưa | …Livestream gặp sự cố xem… |
+| mục 33 | mục 13 | Không mua bán cổ phiếu liên tục; thị trường lên xuống mạnh càng ít động tay | …… |
+| mục 33 | mục 17 | Đừng dồn hết tiền vào một cổ phiếu, một nền tảng hay một mảnh đất | …Thực tế nó làm số tiền bạn dồn vào một mã tăng lên, xem… |
+| mục 34 | Chương 7, mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng; cả nhà mua cùng năm thì từ người thứ hai trở đi được giảm | …Bảo hiểm y tế xem… |
+| mục 34 | Chương 7, mục 19 | Trước khi đổ bệnh nặng, giữ bảo hiểm y tế rồi mới tính mua thêm bảo hiểm sức khỏe thương mại; đọc kỹ điều khoản tái tục và khai thật bệnh đang có | …và… |
+| mục 34 | Chương 21, mục 4 | Đi nước ngoài thì mua bảo hiểm du lịch có chi phí y tế và vận chuyển cấp cứu, đừng chỉ mua bảo hiểm trễ chuyến bay | …Ra nước ngoài xem… |
+| mục 34 | mục 24 | Mua thêm bảo hiểm trách nhiệm dân sự tự nguyện cho xe: bảo hiểm bắt buộc có mức trần, phần vượt nhà bạn tự trả | …Có xe thì xem… |
+| mục 34 | mục 35 | Nhà có người sống nhờ thu nhập của bạn thì mua bảo hiểm tử kỳ cho người kiếm tiền trước, đừng mua cho con trước | …Nhà có người sống nhờ thu nhập của bạn thì xem… |
+| mục 34 | mục 25 | Để dành quỹ dự phòng bằng 3 đến 6 tháng chi tiêu, gửi ở nơi rút ra được ngay | …Tổn thất nhỏ dựa vào đâu, xem… |
+| mục 37 | mục 36 | Đã ký hợp đồng bảo hiểm trên 1 năm rồi đổi ý thì huỷ trong 21 ngày cân nhắc, được hoàn phí đã đóng sau khi trừ chi phí hợp lý | …Đã lỡ ký thì huỷ trong 21 ngày, xem… |
+| mục 37 | mục 38 | Bị tư vấn sai khi mua bảo hiểm thì tự khiếu nại với công ty bảo hiểm; đừng trả tiền cho «dịch vụ lấy lại tiền bảo hiểm», đừng nghe đại lý xúi huỷ hợp đồng cũ để mua cái mới | …Bị tư vấn sai thì khiếu nại ra sao, xem… |
+| mục 37 | mục 46 | Nhân viên ngân hàng mời mua sản phẩm «lãi cao hơn tiết kiệm» thì hỏi rõ ai phát hành, có phải tiền gửi không, và đọc kỹ giấy tờ trước khi ký; trái phiếu, bảo hiểm, chứng chỉ quỹ không phải tiền gửi | …Nhân viên mời mua sản phẩm đầu tư khác, xem… |
+| mục 38 | Chương 7, mục 22 | Thẻ tín dụng, khoản vay qua app đã không trả nổi thì tự gọi tổng đài chính thức xin cơ cấu lại thời hạn trả nợ; đừng vay mới trả cũ, đừng trả tiền cho dịch vụ «xoá nợ xấu», «làm đẹp CIC» | …h vụ «xoá nợ», «giảm lãi» cho thẻ tín dụng là cùng kiểu, xem… |
+| mục 38 | mục 36 | Đã ký hợp đồng bảo hiểm trên 1 năm rồi đổi ý thì huỷ trong 21 ngày cân nhắc, được hoàn phí đã đóng sau khi trừ chi phí hợp lý | …ó đóng phí thì hỏi công ty về thời gian gia hạn 60 ngày, xem… |
+| mục 39 | Chương 25, mục 6 | Tiền của người mất nằm ở nhiều nơi thì lần lượt đi nhận tiền: trợ cấp mai táng 25,3 triệu đồng và tiền tuất của bảo hiểm xã hội, hỗ trợ mai táng nếu người mất hưởng trợ cấp xã hội; nộp hồ sơ trong 90 ngày | …Khi người thân mất, đi nhận các khoản tiền ở từng nơi, xem… |
+| mục 39 | Chương 29, mục 13 | Đừng coi cái chết là cách trả nợ: tự tử trong 2 năm đầu thì bảo hiểm nhân thọ không trả, không được tính là tai nạn lao động, nợ vẫn trừ vào di sản trước | …Lấy cái chết để trả nợ là đường không đi được, xem… |
+| mục 40 | Chương 9, mục 5 | Việc «làm thêm» bảo bạn dùng tài khoản ngân hàng của mình để nhận tiền, rút tiền, chuyển tiền hộ, hoặc bán, cho thuê tài khoản, thì không làm, dù được trả bao nhiêu | …hộ người khác là chuyện khác và có thể bị xử lý hình sự, xem… |
+| mục 40 | mục 5 | Nghe «lãi cao», «cam kết giữ vốn», «chắc chắn lời» từ nơi không phải ngân hàng thì bỏ đi | …Lời mời «lãi cao», «bảo đảm có lời» nhận ra thế nào, xem… |
+| mục 41 | Chương 7, mục 17 | Bị gián đoạn đóng bảo hiểm xã hội thì đừng vội rút một lần: thời gian đã đóng được bảo lưu và cộng dồn | …ỉ việc ở công ty có bảo hiểm bắt buộc, nối tiếp thế nào, xem… |
+| mục 41 | Chương 19, mục 18 | Đổi chỗ làm, chuyển sang tỉnh khác thì báo nơi làm mới số sổ bảo hiểm xã hội cũ để đóng tiếp, không cần làm thủ tục chuyển bảo hiểm xã hội; xem lại quá trình đóng trên VssID | …Đổi chỗ làm, đổi tỉnh, xem… |
+| mục 41 | Chương 31, mục 10 | Làm tự do thì tự đóng bảo hiểm xã hội tự nguyện và bảo hiểm y tế; nhưng làm thuê có lương, có người quản lý từ 1 tháng trở lên thì nơi làm việc phải đóng bảo hiểm xã hội bắt buộc, dù hợp đồng gọi tên gì | …Không đóng nổi mức thấp nhất, xem… |
+| mục 42 | mục 43 | Mua xe cũ ở salon thì đưa xe đi kiểm tra độc lập trước khi trả tiền, ghi vào hợp đồng «không phải xe tai nạn, xe ngập nước»; bị giấu tình trạng thì đòi trả xe, lấy lại tiền | …Mua xe cũ ở salon, xem… |
+| mục 43 | mục 42 | Nhận xe mới thì kiểm tra xe tại chỗ, giữ hoá đơn, sổ bảo hành và mọi phiếu sửa chữa; cùng một lỗi đã bảo hành từ 3 lần mà vẫn hỏng thì đòi đổi xe hoặc trả lại tiền | …Xe còn trong thời hạn bảo hành của hãng, xem… |
+| mục 43 | mục 6 | Không trả tối thiểu thẻ tín dụng, không trả góp hay vay tiêu dùng để mua sắm; buộc phải vay thì đổi lãi ra lãi suất theo năm rồi mới so | …Vay mua xe so sánh thế nào, xem… |
+| mục 44 | Chương 8, mục 21 | Mua online bị lừa, mua đồ cũ bị lừa: báo sàn trước, báo công an sau; mua của người kinh doanh dưới 100 triệu đồng thì kiện theo thủ tục rút gọn | …Khoản nhỏ mà muốn kiện, thủ tục kiện số tiền nhỏ xem… |
+| mục 44 | mục 6 | Không trả tối thiểu thẻ tín dụng, không trả góp hay vay tiêu dùng để mua sắm; buộc phải vay thì đổi lãi ra lãi suất theo năm rồi mới so | …Phí vay mua xe phải tính gộp vào lãi suất năm để so, xem… |
+| mục 45 | Chương 17, mục 5 | Không để cha mẹ nộp tiền trước cho bất kỳ ai hứa «sinh lời», «tặng quà», «ưu đãi chỉ hôm nay»; đi hội thảo tặng quà thì không mang tiền, không ký gì | …bị rủ đi tour «0 đồng» kèm bán hàng, chiêu lừa người già xem… |
+| mục 46 | Chương 17, mục 3 | Để tiền của cha mẹ ở một tài khoản riêng; khoản chi lớn thì phải có hai người cùng biết | …người già, khoản chi lớn nên có hai người cùng xác nhận, xem… |
+| mục 46 | mục 5 | Nghe «lãi cao», «cam kết giữ vốn», «chắc chắn lời» từ nơi không phải ngân hàng thì bỏ đi | …Lãi cao bất thường, xem… |
+| mục 46 | mục 37 | Vay ngân hàng không bắt buộc phải mua bảo hiểm; trước khi ký ở quầy, xem kỹ giấy tờ là sổ tiết kiệm hay hợp đồng bảo hiểm | …Tờ giấy ký ở quầy là sổ tiết kiệm hay hợp đồng bảo hiểm, xem… |
 
 ## 06-danh-sach-nguoc
 
@@ -579,7 +578,7 @@ Tổng cộng 1763 tham chiếu.
 | mục 19 | Chương 16, mục 9 | Đã chẩn đoán gút, có hạt tophi, phim chụp thấy xương bị bào mòn hoặc mỗi năm lên cơn từ 2 lần trở lên thì uống thuốc hạ axit uric lâu dài, giữ axit uric máu dưới 360 µmol/L | …Chi tiết xem… |
 | mục 19 | Chương 16, mục 9 | Đã chẩn đoán gút, có hạt tophi, phim chụp thấy xương bị bào mòn hoặc mỗi năm lên cơn từ 2 lần trở lên thì uống thuốc hạ axit uric lâu dài, giữ axit uric máu dưới 360 µmol/L | …Nếu thật sự phải bắt đầu, xét nghiệm gen này trước, xem… |
 | mục 21 | Chương 16, mục 8 | Đã từng bị sỏi thận thì uống nước để mỗi ngày đạt 2,5–3 lít, ăn muối dưới 6 gam | …Uống nhiều nước xem… |
-| mục 22 | Chương 5, mục 32 | Mua vòng tay đá, ngọc, đồng hồ hàng hiệu, đồ sưu tầm thì tính là tiền đã tiêu, đừng tính là tiền để dành | …i đồ trang sức, đá quý là khoản đầu tư vì sao không lời, xem… |
+| mục 22 | Chương 5, mục 31 | Mua vòng tay đá, ngọc, đồng hồ hàng hiệu, đồ sưu tầm thì tính là tiền đã tiêu, đừng tính là tiền để dành | …i đồ trang sức, đá quý là khoản đầu tư vì sao không lời, xem… |
 | mục 22 | mục 15 | Đừng bỏ tiền xem bói, xem tarot, xem cung hoàng đạo để quyết định việc lớn | …Bỏ tiền xem bói xem… |
 | mục 23 | mục 24 | Đừng chi thêm tiền đổi nhà, đổi xe, đổi nhóm bạn chỉ để "nhích lên một bậc trong nhóm người xung quanh" | …Khoản chi thêm để "hơn người khác một bậc" xem… |
 | mục 24 | Chương 4, mục 18 | Khi chọn chỗ ở, đặt thời gian đi làm lên hàng đầu, rút ngắn thời gian đi một chiều | …Chọn chỗ ở nên ưu tiên gì xem… |
@@ -607,9 +606,9 @@ Tổng cộng 1763 tham chiếu.
 | mục 31 | Chương 13, mục 3 | Đột nhiên méo miệng, một bên tay yếu, nói không rõ: gọi 115 ngay, đừng chờ, đừng tự lái xe đi | …chân yếu, ngực bị đè nặng thì đừng hỏi AI, gọi ngay 115, xem… |
 | mục 31 | Chương 13, mục 7 | Ngực đau như bị đè, tức, thắt quá 15 phút không đỡ, hoặc đau kèm vã mồ hôi lạnh, buồn nôn, khó thở: gọi 115, đừng cố chịu, đừng tự lái xe | …và… |
 | mục 31 | Chương 7, mục 3 | Không có tiền thuê luật sư mà thuộc hộ nghèo hoặc diện chính sách, xin trợ giúp pháp lý miễn phí của Nhà nước | …Không có tiền thuê luật sư thì xem… |
-| mục 32 | Chương 5, mục 26 | Để dành quỹ dự phòng bằng 3 đến 6 tháng chi tiêu, gửi ở nơi rút ra được ngay | …bệnh nặng thì thứ dùng được là quỹ dự phòng và bảo hiểm, xem… |
-| mục 32 | Chương 5, mục 35 | Chỉ mua bảo hiểm cho những tổn thất mình không gánh nổi; tổn thất nhỏ thì để quỹ dự phòng lo | …và… |
-| mục 32 | Chương 5, mục 36 | Nhà có người sống nhờ thu nhập của bạn thì mua bảo hiểm tử kỳ cho người kiếm tiền trước, đừng mua cho con trước | …Nhà có người sống nhờ thu nhập của bạn thì xem… |
+| mục 32 | Chương 5, mục 25 | Để dành quỹ dự phòng bằng 3 đến 6 tháng chi tiêu, gửi ở nơi rút ra được ngay | …bệnh nặng thì thứ dùng được là quỹ dự phòng và bảo hiểm, xem… |
+| mục 32 | Chương 5, mục 34 | Chỉ mua bảo hiểm cho những tổn thất mình không gánh nổi; tổn thất nhỏ thì để quỹ dự phòng lo | …và… |
+| mục 32 | Chương 5, mục 35 | Nhà có người sống nhờ thu nhập của bạn thì mua bảo hiểm tử kỳ cho người kiếm tiền trước, đừng mua cho con trước | …Nhà có người sống nhờ thu nhập của bạn thì xem… |
 | mục 32 | mục 23 | Đừng trông vào việc mua sắm để cải thiện tâm trạng hay địa vị | …Lợi ích ghi «trung bình», theo cách tính của… |
 | mục 32 | mục 23 | Đừng trông vào việc mua sắm để cải thiện tâm trạng hay địa vị | …Buồn là mua thì xem… |
 | mục 33 | Chương 34, mục 3 | Người từ 60 tuổi, từng xuất huyết dạ dày, đang uống thuốc chống đông hoặc corticoid thì hỏi bác sĩ trước khi uống thuốc giảm đau nhóm ibuprofen | …Khi đau thì uống thuốc giảm đau gì, xem… |
@@ -625,8 +624,8 @@ Tổng cộng 1763 tham chiếu.
 | mục 36 | Chương 35, mục 10 | Có tin bão thì sơ tán sớm khỏi nhà yếu, vùng ven biển, cửa sông, bãi sông; trong bão ở yên trong nhà chắc chắn, tránh xa cửa kính, gió lặng giữa chừng cũng đừng ra ngoài; bão tan rồi vẫn phải đề phòng lũ quét, sạt lở | …g, lương thực, thuốc men «đủ dùng ít nhất trong 7 ngày», xem… |
 | mục 36 | Chương 13, mục 24 | Khi cháy nhà, cúi thấp hoặc bò dưới khói, che mũi miệng bằng khăn ướt, sờ cửa trước khi mở, cửa nóng thì không mở; đi thang bộ, không đi thang máy, ra được rồi thì không quay lại | …Cháy nhà thì thoát thế nào, xem… |
 | mục 36 | Chương 13, mục 30 | Khi động đất, xem mình đang ở loại nhà nào: nhà kiên cố xây theo thiết kế chịu động đất thì nấp tại chỗ; nhà cũ yếu, cửa chỉ cách vài bước thì ra chỗ trống | …Động đất trốn thế nào, xem… |
-| mục 36 | Chương 5, mục 26 | Để dành quỹ dự phòng bằng 3 đến 6 tháng chi tiêu, gửi ở nơi rút ra được ngay | …Tiền tiết kiệm được thì cho vào quỹ dự phòng, xem… |
-| mục 36 | Chương 5, mục 23 | Đừng tích trữ hàng vì «giá gạch» và các đợt sale lớn | …Trữ đồ quá nhiều tốn thế nào, xem… |
+| mục 36 | Chương 5, mục 25 | Để dành quỹ dự phòng bằng 3 đến 6 tháng chi tiêu, gửi ở nơi rút ra được ngay | …Tiền tiết kiệm được thì cho vào quỹ dự phòng, xem… |
+| mục 36 | Chương 5, mục 22 | Đừng tích trữ hàng vì «giá gạch» và các đợt sale lớn | …Trữ đồ quá nhiều tốn thế nào, xem… |
 | mục 37 | Chương 35, mục 8 | Nhận được cảnh báo nổ hạt nhân hoặc sự cố nhà máy điện hạt nhân thì vào ngay tầng hầm hoặc phần giữa của toà nhà chắc chắn gần nhất, đóng cửa ở trong đó từ một ngày trở lên, nghe tin chính thức; đừng lái xe bỏ chạy, đừng ra ngoài đón con | …ận được cảnh báo sự cố hạt nhân thì trốn ở đâu, bao lâu, xem… |
 | mục 37 | Chương 1, mục 36 | Không nhặt, không tháo, không bán những khối kim loại lạ không rõ nguồn gốc; thấy biển cảnh báo phóng xạ hình ba cánh quạt thì tránh xa | …Nhặt được khối kim loại lạ thì xem… |
 
@@ -642,7 +641,7 @@ Tổng cộng 1763 tham chiếu.
 | đầu chương | mục 2 | Bị nợ lương thì trong 6 tháng yêu cầu hoà giải viên lao động qua UBND xã hoặc Sở Nội vụ; hoà giải không xong thì kiện ra toà, người lao động đòi lương được miễn án phí | …hoà giải viên lao động (… |
 | đầu chương | mục 3 | Không có tiền thuê luật sư mà thuộc hộ nghèo hoặc diện chính sách, xin trợ giúp pháp lý miễn phí của Nhà nước | …), trợ giúp pháp lý miễn phí (… |
 | đầu chương | mục 21 | Bị nợ lương thì xác định ai là người thuê mình: chủ cơ sở không đăng ký kinh doanh, chủ chính khi cai thầu không trả, hay gia đình thuê giúp việc, rồi đòi đúng người | …), xác định ai là người thuê mình (… |
-| đầu chương | mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng | …bảo hiểm y tế hộ gia đình (… |
+| đầu chương | mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng; cả nhà mua cùng năm thì từ người thứ hai trở đi được giảm | …bảo hiểm y tế hộ gia đình (… |
 | đầu chương | mục 10 | Ốm nặng thì dùng thẻ bảo hiểm y tế, đang đi làm thì xin nghỉ ốm hưởng bảo hiểm xã hội; đừng vay qua app để trả viện phí | …), ốm nặng thì dùng thẻ bảo hiểm y tế (… |
 | đầu chương | mục 17 | Bị gián đoạn đóng bảo hiểm xã hội thì đừng vội rút một lần: thời gian đã đóng được bảo lưu và cộng dồn | …), đừng vội rút một lần (… |
 | đầu chương | mục 19 | Trước khi đổ bệnh nặng, giữ bảo hiểm y tế rồi mới tính mua thêm bảo hiểm sức khỏe thương mại; đọc kỹ điều khoản tái tục và khai thật bệnh đang có | …), bảo hiểm sức khỏe thương mại (… |
@@ -665,7 +664,7 @@ Tổng cộng 1763 tham chiếu.
 | mục 4 | mục 20 | Thật sự không có chỗ ngủ thì quán mở 24 giờ chỉ dùng tạm một đêm; báo công an hoặc UBND xã, phường nơi đang ở để được hỗ trợ | …huộc các diện trên mà chỉ là hết tiền, không có chỗ ngủ, xem… |
 | mục 5 | Chương 9, mục 5 | Việc «làm thêm» bảo bạn dùng tài khoản ngân hàng của mình để nhận tiền, rút tiền, chuyển tiền hộ, hoặc bán, cho thuê tài khoản, thì không làm, dù được trả bao nhiêu | …ảo bạn dùng tài khoản ngân hàng để nhận, chuyển tiền hộ, xem… |
 | mục 5 | mục 14 | Đi xin việc thì không nộp tiền cọc, không giao bản gốc giấy tờ, không ký khoản vay học phí do nơi tuyển dụng sắp đặt, không vào đa cấp, không vay nặng lãi | …Môi giới đòi đặt cọc, giữ giấy tờ, xem… |
-| mục 7 | mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng | …Bảo hiểm y tế, xem… |
+| mục 7 | mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng; cả nhà mua cùng năm thì từ người thứ hai trở đi được giảm | …Bảo hiểm y tế, xem… |
 | mục 7 | mục 10 | Ốm nặng thì dùng thẻ bảo hiểm y tế, đang đi làm thì xin nghỉ ốm hưởng bảo hiểm xã hội; đừng vay qua app để trả viện phí | …Ốm nặng, xem… |
 | mục 7 | mục 3 | Không có tiền thuê luật sư mà thuộc hộ nghèo hoặc diện chính sách, xin trợ giúp pháp lý miễn phí của Nhà nước | …Luật sư miễn phí, xem… |
 | mục 7 | mục 12 | Muốn tự làm ăn để có việc làm thì hỏi vay vốn giải quyết việc làm của Ngân hàng Chính sách xã hội qua các hội, đoàn thể ở xã; đừng vay qua app | …Vay vốn, xem… |
@@ -682,13 +681,13 @@ Tổng cộng 1763 tham chiếu.
 | mục 14 | Chương 5, mục 6 | Không trả tối thiểu thẻ tín dụng, không trả góp hay vay tiêu dùng để mua sắm; buộc phải vay thì đổi lãi ra lãi suất theo năm rồi mới so | …Trước khi vay, đổi mọi khoản phí ra lãi suất năm, xem… |
 | mục 14 | Chương 9, mục 15 | Đòi nợ thì không giữ người, không nhốt người, không kéo đến nhà con nợ ở lì không đi; không thuê dịch vụ đòi nợ | …Bị đòi nợ bằng cách giữ người, đe doạ thì xem… |
 | mục 14 | Chương 9, mục 5 | Việc «làm thêm» bảo bạn dùng tài khoản ngân hàng của mình để nhận tiền, rút tiền, chuyển tiền hộ, hoặc bán, cho thuê tài khoản, thì không làm, dù được trả bao nhiêu | …bạn dùng tài khoản ngân hàng để nhận, chuyển tiền hộ thì xem… |
-| mục 17 | Chương 5, mục 42 | Không có nơi làm việc đóng bảo hiểm xã hội thì tự đóng bảo hiểm xã hội tự nguyện, ưu tiên đóng đủ 15 năm; đóng mức thấp nhất thì hưởng lương hưu khoảng 6 đến 8 năm là gỡ lại số tiền đã đóng | … có thể tự đóng bảo hiểm xã hội tự nguyện cho đủ 15 năm, xem… |
+| mục 17 | Chương 5, mục 41 | Không có nơi làm việc đóng bảo hiểm xã hội thì tự đóng bảo hiểm xã hội tự nguyện, ưu tiên đóng đủ 15 năm; đóng mức thấp nhất thì hưởng lương hưu khoảng 6 đến 8 năm là gỡ lại số tiền đã đóng | … có thể tự đóng bảo hiểm xã hội tự nguyện cho đủ 15 năm, xem… |
 | mục 17 | Chương 19, mục 18 | Đổi chỗ làm, chuyển sang tỉnh khác thì báo nơi làm mới số sổ bảo hiểm xã hội cũ để đóng tiếp, không cần làm thủ tục chuyển bảo hiểm xã hội; xem lại quá trình đóng trên VssID | …Đổi nơi làm sang tỉnh khác thì xem… |
-| mục 17 | mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng | …Bảo hiểm y tế tính riêng, đừng để đứt, xem… |
+| mục 17 | mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng; cả nhà mua cùng năm thì từ người thứ hai trở đi được giảm | …Bảo hiểm y tế tính riêng, đừng để đứt, xem… |
 | mục 18 | Chương 8, mục 19 | Bị thi hành án thì khai thật tài sản và thu nhập; không tẩu tán, không sang tên tài sản cho người thân để né nợ | …Bị kiện và bị thi hành án thì xem… |
 | mục 18 | Chương 8, mục 8 | Mỗi năm tra cứu miễn phí một lần báo cáo tín dụng của mình ở Trung tâm Thông tin tín dụng Quốc gia (CIC), xem có khoản vay, thẻ nào không phải mình mở | …Tự tra thông tin tín dụng của mình thì xem… |
-| mục 19 | Chương 5, mục 35 | Chỉ mua bảo hiểm cho những tổn thất mình không gánh nổi; tổn thất nhỏ thì để quỹ dự phòng lo | …Những tổn thất nào đáng mua bảo hiểm thì xem… |
-| mục 19 | mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng | …Bảo hiểm y tế thì xem… |
+| mục 19 | Chương 5, mục 34 | Chỉ mua bảo hiểm cho những tổn thất mình không gánh nổi; tổn thất nhỏ thì để quỹ dự phòng lo | …Những tổn thất nào đáng mua bảo hiểm thì xem… |
+| mục 19 | mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng; cả nhà mua cùng năm thì từ người thứ hai trở đi được giảm | …Bảo hiểm y tế thì xem… |
 | mục 20 | mục 4 | Bị bạo lực, bị xâm hại, bị mua bán, bị ép làm việc, hay lang thang xin ăn, thì báo công an hoặc UBND xã để được đưa vào cơ sở trợ giúp xã hội tạm lánh | …Cơ sở trợ giúp xã hội lo gì thì xem… |
 | mục 20 | mục 6 | Gặp thiên tai, cháy nhà, tai nạn nặng hay người nhà chết đột ngột, báo UBND xã để được xét trợ giúp khẩn cấp | …, hỗ trợ đột xuất xem… |
 | mục 21 | mục 2 | Bị nợ lương thì trong 6 tháng yêu cầu hoà giải viên lao động qua UBND xã hoặc Sở Nội vụ; hoà giải không xong thì kiện ra toà, người lao động đòi lương được miễn án phí | …Cách khiếu nại khi bị nợ lương xem… |
@@ -714,55 +713,54 @@ Tổng cộng 1763 tham chiếu.
 | đầu chương | mục 14 | Người thân nói «không ai được yên», «mang con theo cùng chết», đừng coi là lời nói lúc giận: gọi 113 hoặc 115, đưa đi khám tâm thần | …), người thân nói «không ai được yên» (… |
 | đầu chương | mục 5 | Bị tố cáo, bị mời lên làm việc hay bị tạm giữ, mời luật sư trước; không tự đi «dàn xếp», không xoá tin nhắn và dữ liệu | …bị tố cáo, bị mời lên làm việc (… |
 | đầu chương | mục 6 | Đã gây chuyện thì chủ động đến công an trình bày: tự thú, đầu thú, thành khẩn khai báo được tính giảm nhẹ; trốn chờ «hết thời hiệu» không chắc thoát | …), tự thú, đầu thú (… |
-| đầu chương | mục 32 | Bị người khác bịa chuyện rồi tố cáo, bạn có thể yêu cầu xử lý: chưa đến mức hình sự thì phạt 3 đến 4 triệu đồng, đủ yếu tố thì là tội vu khống | …), bị người khác bịa chuyện rồi tố cáo (… |
-| đầu chương | mục 33 | Không đủ chứng cứ thì phải kết luận vô tội, lời khai bị ép không được dùng; bị kết án rồi vẫn còn kháng cáo và giám đốc thẩm | …), không đủ chứng cứ thì phải kết luận vô tội (… |
-| đầu chương | mục 34 | Bị tạm giam rồi được đình chỉ vì không có tội hoặc được tuyên vô tội: yêu cầu Nhà nước bồi thường, mỗi ngày bị giam tính 5 ngày lương cơ sở | …), bị tạm giam rồi được đình chỉ (… |
-| đầu chương | mục 38 | Báo công an thì xin biên bản tiếp nhận; không khởi tố thì đòi thông báo nêu lý do, rồi khiếu nại trong 15 ngày | …), báo công an thì xin biên bản tiếp nhận (… |
-| đầu chương | mục 39 | Không đưa tiền, quà cho người đang xử lý vụ việc của mình: từ 2 triệu đồng là tội đưa hối lộ; bị ép đưa mà tự khai báo trước khi bị phát giác thì được coi là không có tội | …), không đưa tiền, quà cho người đang xử lý vụ việc (… |
+| đầu chương | mục 31 | Bị người khác bịa chuyện rồi tố cáo, bạn có thể yêu cầu xử lý: chưa đến mức hình sự thì phạt 3 đến 4 triệu đồng, đủ yếu tố thì là tội vu khống | …), bị người khác bịa chuyện rồi tố cáo (… |
+| đầu chương | mục 32 | Không đủ chứng cứ thì phải kết luận vô tội, lời khai bị ép không được dùng; bị kết án rồi vẫn còn kháng cáo và giám đốc thẩm | …), không đủ chứng cứ thì phải kết luận vô tội (… |
+| đầu chương | mục 33 | Bị tạm giam rồi được đình chỉ vì không có tội hoặc được tuyên vô tội: yêu cầu Nhà nước bồi thường, mỗi ngày bị giam tính 5 ngày lương cơ sở | …), bị tạm giam rồi được đình chỉ (… |
+| đầu chương | mục 37 | Báo công an thì xin biên bản tiếp nhận; không khởi tố thì đòi thông báo nêu lý do, rồi khiếu nại trong 15 ngày | …), báo công an thì xin biên bản tiếp nhận (… |
+| đầu chương | mục 38 | Không đưa tiền, quà cho người đang xử lý vụ việc của mình: từ 2 triệu đồng là tội đưa hối lộ; bị ép đưa mà tự khai báo trước khi bị phát giác thì được coi là không có tội | …), không đưa tiền, quà cho người đang xử lý vụ việc (… |
 | đầu chương | mục 8 | Mỗi năm tra cứu miễn phí một lần báo cáo tín dụng của mình ở Trung tâm Thông tin tín dụng Quốc gia (CIC), xem có khoản vay, thẻ nào không phải mình mở | …báo cáo tín dụng (… |
 | đầu chương | mục 16 | Đọc hết nội dung rồi mới ký; không ký vào giấy trắng hay văn bản còn chỗ trống, và giữ lại một bản đã ký | …), đọc hết nội dung rồi mới ký (… |
 | đầu chương | mục 17 | Cho vay thì viết giấy vay nợ ghi rõ ai vay, bao nhiêu, lãi bao nhiêu, bao giờ trả, và chuyển khoản; ký bảo lãnh cho người khác thì phải biết đến hạn họ không trả là bạn trả thay | …), giấy vay nợ (… |
 | đầu chương | mục 18 | Bị nợ tiền thì khởi kiện trong 3 năm; thời hiệu khởi kiện chỉ tính lại khi người nợ nhận nợ hoặc trả một phần; tranh chấp lao động có mốc 6 tháng, 1 năm | …), khởi kiện trong 3 năm (… |
 | đầu chương | mục 19 | Bị thi hành án thì khai thật tài sản và thu nhập; không tẩu tán, không sang tên tài sản cho người thân để né nợ | …), bị thi hành án (… |
 | đầu chương | mục 20 | Chưa thi hành xong bản án phải trả tiền thì có thể bị tạm hoãn xuất cảnh; trả xong hoặc làm việc với cơ quan thi hành án trước khi đặt vé ra nước ngoài | …), tạm hoãn xuất cảnh (… |
-| đầu chương | mục 27 | Không đứng tên làm giám đốc, người đại diện theo pháp luật hộ cho công ty của người khác («đứng tên pháp nhân hộ»), và không đưa thẻ căn cước cho người khác đăng ký doanh nghiệp | …), đứng tên làm giám đốc (… |
-| đầu chương | mục 44 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …), «quét mặt giúp» (… |
+| đầu chương | mục 26 | Không đứng tên làm giám đốc, người đại diện theo pháp luật hộ cho công ty của người khác («đứng tên pháp nhân hộ»), và không đưa thẻ căn cước cho người khác đăng ký doanh nghiệp | …), đứng tên làm giám đốc (… |
+| đầu chương | mục 43 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …), «quét mặt giúp» (… |
 | đầu chương | mục 21 | Mua online bị lừa, mua đồ cũ bị lừa: báo sàn trước, báo công an sau; mua của người kinh doanh dưới 100 triệu đồng thì kiện theo thủ tục rút gọn | …mua online bị lừa (… |
-| đầu chương | mục 26 | Gọi thợ sửa điện, nước, điện lạnh đến nhà hay mang xe đi sửa: hỏi giá và linh kiện cần thay trước khi thợ làm, đứng xem khi thợ làm | …), gọi thợ sửa điện, nước (… |
-| đầu chương | mục 28 | Qua cửa khẩu, sân bay, không xách hộ hành lý cho người lạ hay người mới quen; không nhận hộ bưu kiện không rõ người gửi, không rõ bên trong là gì | …), không xách hộ hành lý (… |
-| đầu chương | mục 29 | Nuôi chó phải dắt dây hoặc đeo rọ mõm khi ra nơi công cộng, tiêm phòng dại đủ; chó cắn người thì chủ phải bồi thường | …), nuôi chó phải dắt dây (… |
+| đầu chương | mục 25 | Gọi thợ sửa điện, nước, điện lạnh đến nhà hay mang xe đi sửa: hỏi giá và linh kiện cần thay trước khi thợ làm, đứng xem khi thợ làm | …), gọi thợ sửa điện, nước (… |
+| đầu chương | mục 27 | Qua cửa khẩu, sân bay, không xách hộ hành lý cho người lạ hay người mới quen; không nhận hộ bưu kiện không rõ người gửi, không rõ bên trong là gì | …), không xách hộ hành lý (… |
+| đầu chương | mục 28 | Nuôi chó phải dắt dây hoặc đeo rọ mõm khi ra nơi công cộng, tiêm phòng dại đủ; chó cắn người thì chủ phải bồi thường | …), nuôi chó phải dắt dây (… |
 | đầu chương | mục 22 | Đang yêu nhau hay đã cưới, chuyển tiền, mua đồ giá trị lớn cho người kia thì nói rõ là cho vay hay tặng; đã tặng thì gần như không đòi lại được | …chuyển tiền, mua đồ giá trị lớn cho người kia (… |
 | đầu chương | mục 23 | Nhà gái không thách cưới quá mức để làm điều kiện cưới; nhà trai đưa tiền, vàng trước khi cưới thì ghi rõ là quà cưới có điều kiện, có người làm chứng | …), không thách cưới quá mức (… |
-| đầu chương | mục 24 | Tài sản có trước khi cưới thì giữ giấy tờ chứng minh; bố mẹ cho tiền mua nhà thì ghi rõ cho riêng con; thoả thuận tài sản vợ chồng phải công chứng trước khi đăng ký kết hôn | …), tài sản có trước khi cưới (… |
-| đầu chương | mục 25 | Trước khi cưới, xem giấy xác nhận tình trạng hôn nhân của người kia; người hứa cưới mà liên tục vay tiền, đòi chuyển tiền thì dừng lại | …), giấy xác nhận tình trạng hôn nhân (… |
-| đầu chương | mục 30 | Đối phương đang say, đang ngủ, không tỉnh táo, hoặc có thể chưa đủ 16 tuổi thì không quan hệ tình dục, kể cả khi trước đó người đó đã đồng ý đi chơi, đi uống | …), đối phương đang say, đang ngủ (… |
-| đầu chương | mục 31 | Sau khi quan hệ hoặc chat khỏa thân, người kia dọa báo công an, tung ảnh, báo cơ quan bạn để đòi tiền: không chuyển đồng nào, không xoá tin nhắn nào, báo công an ngay | …), dọa báo công an, tung ảnh (… |
-| đầu chương | mục 37 | Mua bảo hiểm cho người nhà rồi hại họ để lấy tiền thì không nhận được tiền bảo hiểm, không được hưởng thừa kế, còn bị xử tội giết người | …), mua bảo hiểm cho người nhà rồi hại họ (… |
-| đầu chương | mục 42 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …), bị bạo lực gia đình (… |
-| đầu chương | mục 43 | Người nhà cờ bạc mắc nợ thì đừng vội trả thay: nợ do vợ hoặc chồng vi phạm pháp luật mà có là nợ riêng của người đó | …), người nhà cờ bạc mắc nợ (… |
+| đầu chương | mục 24 | Trước khi cưới, xem giấy xác nhận tình trạng hôn nhân của người kia; người hứa cưới mà liên tục vay tiền, đòi chuyển tiền thì dừng lại | …), giấy xác nhận tình trạng hôn nhân (… |
+| đầu chương | mục 29 | Đối phương đang say, đang ngủ, không tỉnh táo, hoặc có thể chưa đủ 16 tuổi thì không quan hệ tình dục, kể cả khi trước đó người đó đã đồng ý đi chơi, đi uống | …), đối phương đang say, đang ngủ (… |
+| đầu chương | mục 30 | Sau khi quan hệ hoặc chat khỏa thân, người kia dọa báo công an, tung ảnh, báo cơ quan bạn để đòi tiền: không chuyển đồng nào, không xoá tin nhắn nào, báo công an ngay | …), dọa báo công an, tung ảnh (… |
+| đầu chương | mục 36 | Mua bảo hiểm cho người nhà rồi hại họ để lấy tiền thì không nhận được tiền bảo hiểm, không được hưởng thừa kế, còn bị xử tội giết người | …), mua bảo hiểm cho người nhà rồi hại họ (… |
+| đầu chương | mục 41 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …), bị bạo lực gia đình (… |
+| đầu chương | mục 42 | Người nhà cờ bạc mắc nợ thì đừng vội trả thay: nợ do vợ hoặc chồng vi phạm pháp luật mà có là nợ riêng của người đó | …), người nhà cờ bạc mắc nợ (… |
 | đầu chương | mục 15 | Trên mạng không chửi người, không bịa chuyện, không chia sẻ điều chưa kiểm chứng; bị tấn công trên mạng thì giữ chứng cứ trước rồi mới báo | …trên mạng không chửi người (… |
-| đầu chương | mục 35 | Bạn là người bị hại và muốn đòi bồi thường: đi qua tòa, hòa giải hoặc luật sư, đừng gặp riêng bên kia và đừng gắn «trả tiền» với «tôi không đưa lên báo, lên mạng» | …), người bị hại và muốn đòi bồi thường (… |
-| đầu chương | mục 36 | Bị tấn công, bôi nhọ trên mạng: lưu chứng cứ trước, rồi báo nền tảng, báo công an hoặc kiện dân sự | …), bị tấn công, bôi nhọ trên mạng (… |
-| đầu chương | mục 40 | Cuộc gọi, buổi nói chuyện có thể dẫn tới tranh chấp thì ghi âm lại; giữ file gốc, ghi rõ ghi lúc nào, ở đâu, với ai, và không tung lên mạng | …), ghi âm lại (… |
-| đầu chương | mục 41 | Xảy ra chuyện tại chỗ thì quay toàn cảnh trước, rồi vị trí tương quan, cuối cùng mới đến chỗ hư hỏng và vết thương; giữ nguyên ảnh, video gốc | …), quay toàn cảnh trước (… |
-| đầu chương | mục 45 | Lắp khóa cửa chính, khóa cửa sổ và một đèn cảm biến ngoài cửa, ra ngoài thì khóa thật: chống trộm vào nhà dựa vào mấy thứ này, chỉ lắp chuông báo động thì không thấy tác dụng | …), khóa cửa chính, khóa cửa sổ (… |
+| đầu chương | mục 34 | Bạn là người bị hại và muốn đòi bồi thường: đi qua tòa, hòa giải hoặc luật sư, đừng gặp riêng bên kia và đừng gắn «trả tiền» với «tôi không đưa lên báo, lên mạng» | …), người bị hại và muốn đòi bồi thường (… |
+| đầu chương | mục 35 | Bị tấn công, bôi nhọ trên mạng: lưu chứng cứ trước, rồi báo nền tảng, báo công an hoặc kiện dân sự | …), bị tấn công, bôi nhọ trên mạng (… |
+| đầu chương | mục 39 | Cuộc gọi, buổi nói chuyện có thể dẫn tới tranh chấp thì ghi âm lại; giữ file gốc, ghi rõ ghi lúc nào, ở đâu, với ai, và không tung lên mạng | …), ghi âm lại (… |
+| đầu chương | mục 40 | Xảy ra chuyện tại chỗ thì quay toàn cảnh trước, rồi vị trí tương quan, cuối cùng mới đến chỗ hư hỏng và vết thương; giữ nguyên ảnh, video gốc | …), quay toàn cảnh trước (… |
+| đầu chương | mục 44 | Lắp khóa cửa chính, khóa cửa sổ và một đèn cảm biến ngoài cửa, ra ngoài thì khóa thật: chống trộm vào nhà dựa vào mấy thứ này, chỉ lắp chuông báo động thì không thấy tác dụng | …), khóa cửa chính, khóa cửa sổ (… |
 | mục 1 | mục 7 | Đã uống rượu bia thì không lái xe, kể cả xe máy và «chỉ chạy vài trăm mét»; không giao xe cho người đã uống hoặc không có bằng lái | …Uống rượu bia rồi lái xe xem… |
 | mục 2 | mục 3 | Nhớ quy tắc «6 không» chống lừa đảo: không đưa thông tin, không bấm đường link lạ, không chuyển tiền trước; cơ quan nhà nước không điều tra qua điện thoại | …Cách nhận ra các kiểu lừa phổ biến xem… |
 | mục 3 | mục 2 | Phát hiện mình bị lừa chuyển tiền, gọi ngay ngân hàng đề nghị khoá tài khoản, xử lý giao dịch, rồi đến công an trình báo; đừng thuê dịch vụ «lấy lại tiền bị lừa» | …Đã chuyển tiền rồi thì làm theo… |
-| mục 3 | mục 44 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …Người quen nhờ «quét khuôn mặt giúp» để vay tiền xem… |
+| mục 3 | mục 43 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …Người quen nhờ «quét khuôn mặt giúp» để vay tiền xem… |
 | mục 4 | mục 2 | Phát hiện mình bị lừa chuyển tiền, gọi ngay ngân hàng đề nghị khoá tài khoản, xử lý giao dịch, rồi đến công an trình báo; đừng thuê dịch vụ «lấy lại tiền bị lừa» | …Đã chuyển tiền rồi xem… |
-| mục 5 | mục 32 | Bị người khác bịa chuyện rồi tố cáo, bạn có thể yêu cầu xử lý: chưa đến mức hình sự thì phạt 3 đến 4 triệu đồng, đủ yếu tố thì là tội vu khống | …Muốn truy cứu người bịa chuyện tố cáo bạn xem… |
-| mục 5 | mục 34 | Bị tạm giam rồi được đình chỉ vì không có tội hoặc được tuyên vô tội: yêu cầu Nhà nước bồi thường, mỗi ngày bị giam tính 5 ngày lương cơ sở | …Bị giam rồi được đình chỉ hoặc tuyên vô tội xem… |
+| mục 5 | mục 31 | Bị người khác bịa chuyện rồi tố cáo, bạn có thể yêu cầu xử lý: chưa đến mức hình sự thì phạt 3 đến 4 triệu đồng, đủ yếu tố thì là tội vu khống | …Muốn truy cứu người bịa chuyện tố cáo bạn xem… |
+| mục 5 | mục 33 | Bị tạm giam rồi được đình chỉ vì không có tội hoặc được tuyên vô tội: yêu cầu Nhà nước bồi thường, mỗi ngày bị giam tính 5 ngày lương cơ sở | …Bị giam rồi được đình chỉ hoặc tuyên vô tội xem… |
 | mục 6 | mục 1 | Khi gây tai nạn giao thông, dừng xe, cứu người, báo công an; đừng bỏ chạy | …ây tai nạn giao thông thì ở lại hiện trường là nghĩa vụ, xem… |
 | mục 6 | mục 5 | Bị tố cáo, bị mời lên làm việc hay bị tạm giữ, mời luật sư trước; không tự đi «dàn xếp», không xoá tin nhắn và dữ liệu | …Mời luật sư và khai thật không mâu thuẫn, xem… |
 | mục 7 | Chương 1, mục 9 | Lái xe không vượt tốc độ, không uống rượu bia, không cầm điện thoại, buồn ngủ thì dừng xe nghỉ | …Phần rủi ro về sức khoẻ và tính mạng xem… |
-| mục 8 | mục 44 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …n mặt», «làm chứng» khi họ vay thì càng nên tra một lần, xem… |
+| mục 8 | mục 43 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …n mặt», «làm chứng» khi họ vay thì càng nên tra một lần, xem… |
 | mục 9 | Chương 9, mục 19 | Trước khi ra tay đánh người, tính trước cái giá: phạt tiền, bồi thường, và có thể đi tù | …c phạt khi đánh người gây thương tích và tiền bồi thường xem… |
 | mục 9 | Chương 9, mục 26 | Không mua dùi cui, bình xịt hơi cay, súng điện hay dao găm để mang theo người hoặc để trên xe cho việc tự vệ | …Mang dao, dùi cui theo người để tự vệ xem… |
 | mục 10 | Chương 13, mục 37 | Gặp một đám người đánh nhau thì lùi ra và đi chỗ khác; đừng xông vào can, đừng đứng xem, đừng nhặt gậy gộc dưới đất; muốn báo thì lùi ra chỗ an toàn rồi gọi 113 | …t đám đánh nhau của người lạ thì rủi ro phải tính riêng, xem… |
 | mục 10 | mục 9 | Khi xảy ra xung đột, lùi ra và báo công an trước, không ra tay; người ra tay trước dễ làm cho việc đánh trả của bên kia thành phòng vệ chính đáng | …Cách mặc định vẫn là lùi ra và báo công an, xem… |
 | mục 10 | mục 5 | Bị tố cáo, bị mời lên làm việc hay bị tạm giữ, mời luật sư trước; không tự đi «dàn xếp», không xoá tin nhắn và dữ liệu | …mời luật sư trước khi lấy lời khai chính thức, xem… |
-| mục 10 | mục 34 | Bị tạm giam rồi được đình chỉ vì không có tội hoặc được tuyên vô tội: yêu cầu Nhà nước bồi thường, mỗi ngày bị giam tính 5 ngày lương cơ sở | …Bị giam rồi được đình chỉ hoặc tuyên vô tội xem… |
+| mục 10 | mục 33 | Bị tạm giam rồi được đình chỉ vì không có tội hoặc được tuyên vô tội: yêu cầu Nhà nước bồi thường, mỗi ngày bị giam tính 5 ngày lương cơ sở | …Bị giam rồi được đình chỉ hoặc tuyên vô tội xem… |
 | mục 11 | Chương 9, mục 19 | Trước khi ra tay đánh người, tính trước cái giá: phạt tiền, bồi thường, và có thể đi tù | …mức phạt chi tiết xem… |
 | mục 11 | Chương 7, mục 2 | Bị nợ lương thì trong 6 tháng yêu cầu hoà giải viên lao động qua UBND xã hoặc Sở Nội vụ; hoà giải không xong thì kiện ra toà, người lao động đòi lương được miễn án phí | …lương thì khiếu nại, hoà giải, trọng tài lao động ra sao xem… |
 | mục 11 | Chương 7, mục 21 | Bị nợ lương thì xác định ai là người thuê mình: chủ cơ sở không đăng ký kinh doanh, chủ chính khi cai thầu không trả, hay gia đình thuê giúp việc, rồi đòi đúng người | …Làm việc nhà, làm thuê cho hộ gia đình bị quỵt tiền thì xem… |
@@ -772,14 +770,14 @@ Tổng cộng 1763 tham chiếu.
 | mục 13 | Chương 1, mục 32 | Khi ý nghĩ tự tử vừa xuất hiện, nói ngay với một người bên cạnh và đừng ở một mình trong mấy chục phút đó | …và… |
 | mục 13 | Chương 3, mục 18 | Khi tâm trạng sa sút, làm trước mấy việc rẻ mà hiệu quả: vận động, ra chỗ có ánh sáng, ngủ đúng giờ, tìm người để nói, có ý nghĩ tự tử thì gọi người hỗ trợ | …Khi tâm trạng đi xuống thì làm gì trước xem… |
 | mục 14 | Chương 1, mục 42 | Hỏi thẳng người thân đang có tâm trạng bất thường "Có khi nào bạn nghĩ đến chuyện tự tử không?"; hỏi như vậy không làm họ muốn tự tử hơn | …Không chắc họ có muốn tự tử không thì có thể hỏi thẳng, xem… |
-| mục 14 | mục 42 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …Bị chồng, vợ hay người nhà đánh, đe doạ thì xem… |
+| mục 14 | mục 41 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …Bị chồng, vợ hay người nhà đánh, đe doạ thì xem… |
 | mục 15 | Chương 9, mục 1 | Trong nhóm chat, không chuyển tiếp tin thiên tai, dịch bệnh, vụ án chưa rõ thật giả; không ghép ảnh, không dùng AI tạo ảnh hiện trường | …Đăng tin sai sự thật gây hoang mang thì xem… |
 | mục 15 | mục 11 | Bị nợ lương, bị đuổi việc, bị lừa tiền mà ôm hận, thì khiếu nại, hoà giải, kiện ra toà; đừng tìm người để «tính sổ» | … tự kiện, chịu phí luật sư và chờ theo thời hạn tố tụng, xem… |
-| mục 15 | mục 36 | Bị tấn công, bôi nhọ trên mạng: lưu chứng cứ trước, rồi báo nền tảng, báo công an hoặc kiện dân sự | …Bị bắt nạt trên mạng rồi xử lý thế nào xem… |
+| mục 15 | mục 35 | Bị tấn công, bôi nhọ trên mạng: lưu chứng cứ trước, rồi báo nền tảng, báo công an hoặc kiện dân sự | …Bị bắt nạt trên mạng rồi xử lý thế nào xem… |
 | mục 16 | Chương 19, mục 24 | Ký hợp đồng lao động xong thì giữ một bản của mình; chưa được đưa thì nhắn yêu cầu ngay hôm đó, nói rõ những ô nào còn trống lúc ký | …Ký hợp đồng lao động thì xem… |
-| mục 16 | mục 44 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …ời quen nhờ «ký giúp», «quét mặt giúp» một khoản vay thì xem… |
+| mục 16 | mục 43 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …ời quen nhờ «ký giúp», «quét mặt giúp» một khoản vay thì xem… |
 | mục 17 | Chương 9, mục 15 | Đòi nợ thì không giữ người, không nhốt người, không kéo đến nhà con nợ ở lì không đi; không thuê dịch vụ đòi nợ | …Đòi nợ thì không giữ người, xem… |
-| mục 17 | mục 44 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …Bị nhờ đứng tên vay hộ thì xem… |
+| mục 17 | mục 43 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …Bị nhờ đứng tên vay hộ thì xem… |
 | mục 17 | mục 18 | Bị nợ tiền thì khởi kiện trong 3 năm; thời hiệu khởi kiện chỉ tính lại khi người nợ nhận nợ hoặc trả một phần; tranh chấp lao động có mốc 6 tháng, 1 năm | …Thời hạn được kiện xem… |
 | mục 18 | Chương 19, mục 1 | Làm thêm giờ phải được bạn đồng ý và trả ít nhất 150% vào ngày thường, 200% vào ngày nghỉ hằng tuần, 300% vào ngày lễ, tết; công ty không trả thì yêu cầu hoà giải hoặc báo Sở Nội vụ | …Đòi tiền lương, trợ cấp thôi việc xem… |
 | mục 18 | Chương 19, mục 19 | Làm việc từ 1 tháng trở lên mà chưa có hợp đồng lao động bằng văn bản thì đề nghị ký ngay; hợp đồng có thời hạn đã hết mà bạn vẫn làm, quá 30 ngày không ký mới thì thành hợp đồng không xác định thời hạn | …và… |
@@ -787,59 +785,58 @@ Tổng cộng 1763 tham chiếu.
 | mục 19 | Chương 7, mục 18 | Từng đi tù hay từng có nợ xấu thì luật vẫn có đường làm lại; làm xong thủ tục xoá án tích và trả xong nợ trước | …Làm lại sau khi trả xong nợ xem… |
 | mục 19 | mục 20 | Chưa thi hành xong bản án phải trả tiền thì có thể bị tạm hoãn xuất cảnh; trả xong hoặc làm việc với cơ quan thi hành án trước khi đặt vé ra nước ngoài | …Bị chặn xuất cảnh xem… |
 | mục 20 | mục 19 | Bị thi hành án thì khai thật tài sản và thu nhập; không tẩu tán, không sang tên tài sản cho người thân để né nợ | …Khai tài sản xem… |
-| mục 21 | Chương 5, mục 28 | Mua online thì tin quy định của sàn và của luật, đừng tin lời người livestream và các «đánh giá tốt» | …Trách nhiệm của sàn và người bán xem… |
+| mục 21 | Chương 5, mục 27 | Mua online thì tin quy định của sàn và của luật, đừng tin lời người livestream và các «đánh giá tốt» | …Trách nhiệm của sàn và người bán xem… |
 | mục 21 | mục 2 | Phát hiện mình bị lừa chuyển tiền, gọi ngay ngân hàng đề nghị khoá tài khoản, xử lý giao dịch, rồi đến công an trình báo; đừng thuê dịch vụ «lấy lại tiền bị lừa» | …Bị lừa chuyển khoản thì báo ngân hàng ngay, xem… |
 | mục 22 | Chương 10, mục 22 | Vợ hoặc chồng lén lấy tiền chung đem cho người ngoài hay tặng quà cho người livestream số tiền lớn: chưa ly hôn vẫn có thể yêu cầu toà chia tài sản chung, ly hôn thì toà tính lỗi khi chia | …Vợ hoặc chồng đem tài sản chung cho người ngoài xem… |
 | mục 22 | mục 17 | Cho vay thì viết giấy vay nợ ghi rõ ai vay, bao nhiêu, lãi bao nhiêu, bao giờ trả, và chuyển khoản; ký bảo lãnh cho người khác thì phải biết đến hạn họ không trả là bạn trả thay | …Giấy vay nợ xem… |
 | mục 23 | Chương 10, mục 21 | Đã làm đám cưới cũng phải đăng ký kết hôn: chưa đăng ký thì luật không coi là vợ chồng, một người mất thì người kia không được thừa kế với tư cách vợ hoặc chồng | …Đăng ký kết hôn xem… |
-| mục 24 | Chương 10, mục 11 | Khi cha mẹ cho tiền hoặc cho đất để con mua nhà, làm rõ bằng giấy tờ ngay lúc giao là cho riêng, cho chung hay cho vay | …Bố mẹ muốn cho vay chứ không cho thì làm giấy vay, xem… |
-| mục 25 | Chương 10, mục 13 | Đăng ký kết hôn chỉ cần một tờ khai và giấy tờ tùy thân, hai người cùng có mặt ở Uỷ ban nhân dân xã, không mất lệ phí, thường nhận giấy ngay trong ngày | …Đăng ký kết hôn xem… |
-| mục 26 | mục 21 | Mua online bị lừa, mua đồ cũ bị lừa: báo sàn trước, báo công an sau; mua của người kinh doanh dưới 100 triệu đồng thì kiện theo thủ tục rút gọn | …Thủ tục kiện xem… |
-| mục 27 | Chương 9, mục 16 | Không cho thuê, cầm cố hay đưa thẻ căn cước, tài khoản VNeID cho người khác dùng, và không dùng thẻ của người khác để làm thủ tục | …Thẻ căn cước xem… |
-| mục 27 | mục 44 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …Bị nhờ vay hộ xem… |
-| mục 28 | Chương 9, mục 30 | Không giữ ma túy hộ người khác, và không cho bạn bè dùng ma túy ở nhà, phòng trọ hay phòng hát của mình | …Giữ ma tuý hộ người khác xem… |
-| mục 28 | Chương 21, mục 12 | Mang thuốc ra nước ngoài thì kiểm quy định của nước đến trước: thuốc cảm, thuốc ho có pseudoephedrin hay codein, thuốc ngủ, thuốc an thần, thuốc giảm đau mạnh thì mang nguyên hộp, kèm đơn hoặc giấy bác sĩ, chỉ mang đủ dùng cho mình | …Mang thuốc ra nước ngoài xem… |
-| mục 29 | Chương 13, mục 13 | Bị chó, mèo cắn hay cào rách da, rửa ngay bằng xà phòng và nước chảy ít nhất 15 phút, trong ngày đi tiêm vắc xin dại, kể cả khi là chó nhà | …Bị chó, mèo cắn thì xử lý vết thương xem… |
-| mục 29 | Chương 2, mục 44 | Vốn đã muốn nuôi chó thì tính việc dắt chó đi dạo hằng ngày vào lượng đi bộ; đừng nuôi chó chỉ để sống lâu | …Tính chuyện nuôi chó xem… |
-| mục 30 | Chương 9, mục 18 | Từ 18 tuổi trở lên, không quan hệ tình dục với người dưới 16 tuổi, kể cả khi người đó đồng ý; với người dưới 13 tuổi thì luôn là tội hiếp dâm | …Người dưới 16 tuổi xem… |
-| mục 30 | Chương 13, mục 42 | Bị xâm hại tình dục: đến chỗ an toàn rồi gọi 113; trước khi được khám đừng tắm, đừng giặt quần áo, đừng dọn phòng; trong 72 giờ đến bệnh viện | …Bị xâm hại tình dục xem… |
-| mục 30 | mục 31 | Sau khi quan hệ hoặc chat khỏa thân, người kia dọa báo công an, tung ảnh, báo cơ quan bạn để đòi tiền: không chuyển đồng nào, không xoá tin nhắn nào, báo công an ngay | …Bị đe doạ tống tiền sau quan hệ xem… |
-| mục 31 | Chương 9, mục 23 | Không mua dâm: tiền phạt chỉ 1 đến 2 triệu đồng, nhưng nếu người bán dưới 18 tuổi thì bạn bị tù từ 1 năm | …ần bạn vi phạm, như mua dâm, phần đó vẫn có thể bị phạt, xem… |
-| mục 31 | Chương 9, mục 18 | Từ 18 tuổi trở lên, không quan hệ tình dục với người dưới 16 tuổi, kể cả khi người đó đồng ý; với người dưới 13 tuổi thì luôn là tội hiếp dâm | …Người kia dưới 16 tuổi thì xem… |
-| mục 31 | Chương 1, mục 32 | Khi ý nghĩ tự tử vừa xuất hiện, nói ngay với một người bên cạnh và đừng ở một mình trong mấy chục phút đó | …oạn, thấy muốn chết thì nói ngay với một người bên cạnh, xem… |
-| mục 31 | mục 2 | Phát hiện mình bị lừa chuyển tiền, gọi ngay ngân hàng đề nghị khoá tài khoản, xử lý giao dịch, rồi đến công an trình báo; đừng thuê dịch vụ «lấy lại tiền bị lừa» | …Đã lỡ chuyển tiền thì báo ngân hàng và công an ngay, xem… |
-| mục 31 | mục 35 | Bạn là người bị hại và muốn đòi bồi thường: đi qua tòa, hòa giải hoặc luật sư, đừng gặp riêng bên kia và đừng gắn «trả tiền» với «tôi không đưa lên báo, lên mạng» | …Mình là người bị hại thật và muốn đòi bồi thường, xem… |
-| mục 32 | mục 38 | Báo công an thì xin biên bản tiếp nhận; không khởi tố thì đòi thông báo nêu lý do, rồi khiếu nại trong 15 ngày | …êu cầu khởi tố nộp cho công an, cách giữ giấy tờ khi nộp xem… |
-| mục 32 | mục 33 | Không đủ chứng cứ thì phải kết luận vô tội, lời khai bị ép không được dùng; bị kết án rồi vẫn còn kháng cáo và giám đốc thẩm | …Đang bị điều tra vì lời tố đó thì xem… |
-| mục 33 | mục 5 | Bị tố cáo, bị mời lên làm việc hay bị tạm giữ, mời luật sư trước; không tự đi «dàn xếp», không xoá tin nhắn và dữ liệu | … thật, đọc kỹ biên bản trước khi ký, và mời luật sư sớm, xem… |
-| mục 33 | mục 34 | Bị tạm giam rồi được đình chỉ vì không có tội hoặc được tuyên vô tội: yêu cầu Nhà nước bồi thường, mỗi ngày bị giam tính 5 ngày lương cơ sở | …Bị giam rồi được xác định không có tội thì xem… |
-| mục 34 | mục 32 | Bị người khác bịa chuyện rồi tố cáo, bạn có thể yêu cầu xử lý: chưa đến mức hình sự thì phạt 3 đến 4 triệu đồng, đủ yếu tố thì là tội vu khống | … khác thì không được bồi thường theo điều loại trừ trên, xem… |
-| mục 35 | mục 31 | Sau khi quan hệ hoặc chat khỏa thân, người kia dọa báo công an, tung ảnh, báo cơ quan bạn để đòi tiền: không chuyển đồng nào, không xoá tin nhắn nào, báo công an ngay | …Bị người khác dọa ngược lại kiểu này, xem… |
-| mục 36 | Chương 1, mục 32 | Khi ý nghĩ tự tử vừa xuất hiện, nói ngay với một người bên cạnh và đừng ở một mình trong mấy chục phút đó | …Thấy tuyệt vọng thì xem… |
-| mục 36 | mục 15 | Trên mạng không chửi người, không bịa chuyện, không chia sẻ điều chưa kiểm chứng; bị tấn công trên mạng thì giữ chứng cứ trước rồi mới báo | …Đừng chửi lại, vì chính bạn cũng có thể bị xử, xem… |
-| mục 37 | Chương 9, mục 21 | Không dàn dựng tai nạn hay khai khống thiệt hại để lấy tiền bảo hiểm; người làm chứng, sửa xe, giám định giúp bạn cũng bị xử | …Dàn dựng tai nạn để lấy tiền bảo hiểm, xem… |
-| mục 37 | mục 13 | Nảy ra ý nghĩ «kéo theo một người», «chết chung», hãy coi đó là cấp cứu: rời khỏi chỗ đó, đưa chìa khoá xe và dao cho người khác giữ, gọi người hỗ trợ | …n cần được nói ra với bác sĩ tâm thần hay người tin cậy, xem… |
-| mục 37 | mục 14 | Người thân nói «không ai được yên», «mang con theo cùng chết», đừng coi là lời nói lúc giận: gọi 113 hoặc 115, đưa đi khám tâm thần | …và… |
-| mục 38 | mục 9 | Khi xảy ra xung đột, lùi ra và báo công an trước, không ra tay; người ra tay trước dễ làm cho việc đánh trả của bên kia thành phòng vệ chính đáng | …Báo xong vẫn không động tay, xem… |
-| mục 38 | mục 39 | Không đưa tiền, quà cho người đang xử lý vụ việc của mình: từ 2 triệu đồng là tội đưa hối lộ; bị ép đưa mà tự khai báo trước khi bị phát giác thì được coi là không có tội | …Đừng đưa tiền để «nhờ đẩy nhanh hồ sơ», xem… |
-| mục 39 | mục 38 | Báo công an thì xin biên bản tiếp nhận; không khởi tố thì đòi thông báo nêu lý do, rồi khiếu nại trong 15 ngày | …thì ghi lại lời nói, thời gian, người nói, và khiếu nại theo… |
-| mục 40 | mục 42 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …Ghi âm trong lúc bị bạo lực gia đình, xem… |
-| mục 41 | mục 40 | Cuộc gọi, buổi nói chuyện có thể dẫn tới tranh chấp thì ghi âm lại; giữ file gốc, ghi rõ ghi lúc nào, ở đâu, với ai, và không tung lên mạng | …Đừng đăng ảnh người bị thương lên mạng, xem… |
-| mục 41 | mục 1 | Khi gây tai nạn giao thông, dừng xe, cứu người, báo công an; đừng bỏ chạy | …Tai nạn giao thông, xem… |
-| mục 42 | Chương 13, mục 37 | Gặp một đám người đánh nhau thì lùi ra và đi chỗ khác; đừng xông vào can, đừng đứng xem, đừng nhặt gậy gộc dưới đất; muốn báo thì lùi ra chỗ an toàn rồi gọi 113 | … có người đang bị đánh thì gọi 113, đừng tự lao vào can, xem… |
-| mục 42 | Chương 10, mục 23 | Ly hôn khi có con chưa thành niên, ghi rõ bằng văn bản chuyện nuôi con và thăm con: ai trực tiếp nuôi, mỗi tháng cấp dưỡng bao nhiêu, gặp con lúc nào; ghi càng cụ thể, sau ly hôn càng ít phải ra toà | …Ghi chuyện nuôi con khi ly hôn, xem… |
-| mục 42 | mục 40 | Cuộc gọi, buổi nói chuyện có thể dẫn tới tranh chấp thì ghi âm lại; giữ file gốc, ghi rõ ghi lúc nào, ở đâu, với ai, và không tung lên mạng | … an, giấy khám thương, ảnh vết thương, tin nhắn, ghi âm, xem… |
-| mục 43 | Chương 9, mục 15 | Đòi nợ thì không giữ người, không nhốt người, không kéo đến nhà con nợ ở lì không đi; không thuê dịch vụ đòi nợ | …Chủ nợ kéo đến nhà, dọa nạt thì báo công an, xem… |
-| mục 43 | Chương 1, mục 37 | Khi cờ bạc đến mức vay tiền để gỡ, tâm trạng buồn chán kéo dài: nói ngay với người thân, gọi hỗ trợ, rồi giao thẻ ngân hàng và mật khẩu thanh toán cho người nhà giữ | …để gỡ thì giúp họ giao thẻ ngân hàng cho người khác giữ, xem… |
-| mục 43 | Chương 9, mục 13 | Chơi bài, đánh cờ với người quen thì không ăn tiền; không làm cái, không thu tiền xâu, không cá cược qua mạng | …Bản thân cờ bạc có thể bị xử, xem… |
-| mục 43 | mục 17 | Cho vay thì viết giấy vay nợ ghi rõ ai vay, bao nhiêu, lãi bao nhiêu, bao giờ trả, và chuyển khoản; ký bảo lãnh cho người khác thì phải biết đến hạn họ không trả là bạn trả thay | …y chung hoặc ký bảo lãnh thì vẫn phải trả theo hợp đồng, xem… |
-| mục 44 | Chương 9, mục 6 | Ai rủ bạn «làm đẹp hồ sơ» để vay ngân hàng, như làm giả sao kê lương, hợp đồng lao động, rồi chia phần trăm theo số tiền vay, thì từ chối | …và… |
-| mục 44 | mục 17 | Cho vay thì viết giấy vay nợ ghi rõ ai vay, bao nhiêu, lãi bao nhiêu, bao giờ trả, và chuyển khoản; ký bảo lãnh cho người khác thì phải biết đến hạn họ không trả là bạn trả thay | …Muốn bảo lãnh thì ký đúng hợp đồng bảo lãnh, xem… |
-| mục 44 | mục 8 | Mỗi năm tra cứu miễn phí một lần báo cáo tín dụng của mình ở Trung tâm Thông tin tín dụng Quốc gia (CIC), xem có khoản vay, thẻ nào không phải mình mở | …Kiểm tra mình đang đứng tên bao nhiêu khoản vay, xem… |
-| mục 44 | mục 16 | Đọc hết nội dung rồi mới ký; không ký vào giấy trắng hay văn bản còn chỗ trống, và giữ lại một bản đã ký | …Ký giấy thì đọc hết, xem… |
-| mục 44 | mục 27 | Không đứng tên làm giám đốc, người đại diện theo pháp luật hộ cho công ty của người khác («đứng tên pháp nhân hộ»), và không đưa thẻ căn cước cho người khác đăng ký doanh nghiệp | …Cùng kiểu mượn tên, xem… |
-| mục 45 | mục 9 | Khi xảy ra xung đột, lùi ra và báo công an trước, không ra tay; người ra tay trước dễ làm cho việc đánh trả của bên kia thành phòng vệ chính đáng | …Gặp kẻ lạ trong nhà thì lùi ra và gọi 113, xem… |
-| mục 45 | mục 10 | Bị tấn công không tránh được thì có thể chống trả, nhưng chỉ đánh trả người đang ra tay, và họ dừng thì bạn dừng | …Không lùi được nữa, xem… |
+| mục 24 | Chương 10, mục 13 | Đăng ký kết hôn chỉ cần một tờ khai và giấy tờ tùy thân, hai người cùng có mặt ở Uỷ ban nhân dân xã, không mất lệ phí, thường nhận giấy ngay trong ngày | …Đăng ký kết hôn xem… |
+| mục 25 | mục 21 | Mua online bị lừa, mua đồ cũ bị lừa: báo sàn trước, báo công an sau; mua của người kinh doanh dưới 100 triệu đồng thì kiện theo thủ tục rút gọn | …Thủ tục kiện xem… |
+| mục 26 | Chương 9, mục 16 | Không cho thuê, cầm cố hay đưa thẻ căn cước, tài khoản VNeID cho người khác dùng, và không dùng thẻ của người khác để làm thủ tục | …Thẻ căn cước xem… |
+| mục 26 | mục 43 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …Bị nhờ vay hộ xem… |
+| mục 27 | Chương 9, mục 30 | Không giữ ma túy hộ người khác, và không cho bạn bè dùng ma túy ở nhà, phòng trọ hay phòng hát của mình | …Giữ ma tuý hộ người khác xem… |
+| mục 27 | Chương 21, mục 12 | Mang thuốc ra nước ngoài thì kiểm quy định của nước đến trước: thuốc cảm, thuốc ho có pseudoephedrin hay codein, thuốc ngủ, thuốc an thần, thuốc giảm đau mạnh thì mang nguyên hộp, kèm đơn hoặc giấy bác sĩ, chỉ mang đủ dùng cho mình | …Mang thuốc ra nước ngoài xem… |
+| mục 28 | Chương 13, mục 13 | Bị chó, mèo cắn hay cào rách da, rửa ngay bằng xà phòng và nước chảy ít nhất 15 phút, trong ngày đi tiêm vắc xin dại, kể cả khi là chó nhà | …Bị chó, mèo cắn thì xử lý vết thương xem… |
+| mục 28 | Chương 2, mục 44 | Vốn đã muốn nuôi chó thì tính việc dắt chó đi dạo hằng ngày vào lượng đi bộ; đừng nuôi chó chỉ để sống lâu | …Tính chuyện nuôi chó xem… |
+| mục 29 | Chương 9, mục 18 | Từ 18 tuổi trở lên, không quan hệ tình dục với người dưới 16 tuổi, kể cả khi người đó đồng ý; với người dưới 13 tuổi thì luôn là tội hiếp dâm | …Người dưới 16 tuổi xem… |
+| mục 29 | Chương 13, mục 42 | Bị xâm hại tình dục: đến chỗ an toàn rồi gọi 113; trước khi được khám đừng tắm, đừng giặt quần áo, đừng dọn phòng; trong 72 giờ đến bệnh viện | …Bị xâm hại tình dục xem… |
+| mục 29 | mục 30 | Sau khi quan hệ hoặc chat khỏa thân, người kia dọa báo công an, tung ảnh, báo cơ quan bạn để đòi tiền: không chuyển đồng nào, không xoá tin nhắn nào, báo công an ngay | …Bị đe doạ tống tiền sau quan hệ xem… |
+| mục 30 | Chương 9, mục 23 | Không mua dâm: tiền phạt chỉ 1 đến 2 triệu đồng, nhưng nếu người bán dưới 18 tuổi thì bạn bị tù từ 1 năm | …ần bạn vi phạm, như mua dâm, phần đó vẫn có thể bị phạt, xem… |
+| mục 30 | Chương 9, mục 18 | Từ 18 tuổi trở lên, không quan hệ tình dục với người dưới 16 tuổi, kể cả khi người đó đồng ý; với người dưới 13 tuổi thì luôn là tội hiếp dâm | …Người kia dưới 16 tuổi thì xem… |
+| mục 30 | Chương 1, mục 32 | Khi ý nghĩ tự tử vừa xuất hiện, nói ngay với một người bên cạnh và đừng ở một mình trong mấy chục phút đó | …oạn, thấy muốn chết thì nói ngay với một người bên cạnh, xem… |
+| mục 30 | mục 2 | Phát hiện mình bị lừa chuyển tiền, gọi ngay ngân hàng đề nghị khoá tài khoản, xử lý giao dịch, rồi đến công an trình báo; đừng thuê dịch vụ «lấy lại tiền bị lừa» | …Đã lỡ chuyển tiền thì báo ngân hàng và công an ngay, xem… |
+| mục 30 | mục 34 | Bạn là người bị hại và muốn đòi bồi thường: đi qua tòa, hòa giải hoặc luật sư, đừng gặp riêng bên kia và đừng gắn «trả tiền» với «tôi không đưa lên báo, lên mạng» | …Mình là người bị hại thật và muốn đòi bồi thường, xem… |
+| mục 31 | mục 37 | Báo công an thì xin biên bản tiếp nhận; không khởi tố thì đòi thông báo nêu lý do, rồi khiếu nại trong 15 ngày | …êu cầu khởi tố nộp cho công an, cách giữ giấy tờ khi nộp xem… |
+| mục 31 | mục 32 | Không đủ chứng cứ thì phải kết luận vô tội, lời khai bị ép không được dùng; bị kết án rồi vẫn còn kháng cáo và giám đốc thẩm | …Đang bị điều tra vì lời tố đó thì xem… |
+| mục 32 | mục 5 | Bị tố cáo, bị mời lên làm việc hay bị tạm giữ, mời luật sư trước; không tự đi «dàn xếp», không xoá tin nhắn và dữ liệu | … thật, đọc kỹ biên bản trước khi ký, và mời luật sư sớm, xem… |
+| mục 32 | mục 33 | Bị tạm giam rồi được đình chỉ vì không có tội hoặc được tuyên vô tội: yêu cầu Nhà nước bồi thường, mỗi ngày bị giam tính 5 ngày lương cơ sở | …Bị giam rồi được xác định không có tội thì xem… |
+| mục 33 | mục 31 | Bị người khác bịa chuyện rồi tố cáo, bạn có thể yêu cầu xử lý: chưa đến mức hình sự thì phạt 3 đến 4 triệu đồng, đủ yếu tố thì là tội vu khống | … khác thì không được bồi thường theo điều loại trừ trên, xem… |
+| mục 34 | mục 30 | Sau khi quan hệ hoặc chat khỏa thân, người kia dọa báo công an, tung ảnh, báo cơ quan bạn để đòi tiền: không chuyển đồng nào, không xoá tin nhắn nào, báo công an ngay | …Bị người khác dọa ngược lại kiểu này, xem… |
+| mục 35 | Chương 1, mục 32 | Khi ý nghĩ tự tử vừa xuất hiện, nói ngay với một người bên cạnh và đừng ở một mình trong mấy chục phút đó | …Thấy tuyệt vọng thì xem… |
+| mục 35 | mục 15 | Trên mạng không chửi người, không bịa chuyện, không chia sẻ điều chưa kiểm chứng; bị tấn công trên mạng thì giữ chứng cứ trước rồi mới báo | …Đừng chửi lại, vì chính bạn cũng có thể bị xử, xem… |
+| mục 36 | Chương 9, mục 21 | Không dàn dựng tai nạn hay khai khống thiệt hại để lấy tiền bảo hiểm; người làm chứng, sửa xe, giám định giúp bạn cũng bị xử | …Dàn dựng tai nạn để lấy tiền bảo hiểm, xem… |
+| mục 36 | mục 13 | Nảy ra ý nghĩ «kéo theo một người», «chết chung», hãy coi đó là cấp cứu: rời khỏi chỗ đó, đưa chìa khoá xe và dao cho người khác giữ, gọi người hỗ trợ | …n cần được nói ra với bác sĩ tâm thần hay người tin cậy, xem… |
+| mục 36 | mục 14 | Người thân nói «không ai được yên», «mang con theo cùng chết», đừng coi là lời nói lúc giận: gọi 113 hoặc 115, đưa đi khám tâm thần | …và… |
+| mục 37 | mục 9 | Khi xảy ra xung đột, lùi ra và báo công an trước, không ra tay; người ra tay trước dễ làm cho việc đánh trả của bên kia thành phòng vệ chính đáng | …Báo xong vẫn không động tay, xem… |
+| mục 37 | mục 38 | Không đưa tiền, quà cho người đang xử lý vụ việc của mình: từ 2 triệu đồng là tội đưa hối lộ; bị ép đưa mà tự khai báo trước khi bị phát giác thì được coi là không có tội | …Đừng đưa tiền để «nhờ đẩy nhanh hồ sơ», xem… |
+| mục 38 | mục 37 | Báo công an thì xin biên bản tiếp nhận; không khởi tố thì đòi thông báo nêu lý do, rồi khiếu nại trong 15 ngày | …thì ghi lại lời nói, thời gian, người nói, và khiếu nại theo… |
+| mục 39 | mục 41 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …Ghi âm trong lúc bị bạo lực gia đình, xem… |
+| mục 40 | mục 39 | Cuộc gọi, buổi nói chuyện có thể dẫn tới tranh chấp thì ghi âm lại; giữ file gốc, ghi rõ ghi lúc nào, ở đâu, với ai, và không tung lên mạng | …Đừng đăng ảnh người bị thương lên mạng, xem… |
+| mục 40 | mục 1 | Khi gây tai nạn giao thông, dừng xe, cứu người, báo công an; đừng bỏ chạy | …Tai nạn giao thông, xem… |
+| mục 41 | Chương 13, mục 37 | Gặp một đám người đánh nhau thì lùi ra và đi chỗ khác; đừng xông vào can, đừng đứng xem, đừng nhặt gậy gộc dưới đất; muốn báo thì lùi ra chỗ an toàn rồi gọi 113 | … có người đang bị đánh thì gọi 113, đừng tự lao vào can, xem… |
+| mục 41 | Chương 10, mục 23 | Ly hôn khi có con chưa thành niên, ghi rõ bằng văn bản chuyện nuôi con và thăm con: ai trực tiếp nuôi, mỗi tháng cấp dưỡng bao nhiêu, gặp con lúc nào; ghi càng cụ thể, sau ly hôn càng ít phải ra toà | …Ghi chuyện nuôi con khi ly hôn, xem… |
+| mục 41 | mục 39 | Cuộc gọi, buổi nói chuyện có thể dẫn tới tranh chấp thì ghi âm lại; giữ file gốc, ghi rõ ghi lúc nào, ở đâu, với ai, và không tung lên mạng | … an, giấy khám thương, ảnh vết thương, tin nhắn, ghi âm, xem… |
+| mục 42 | Chương 9, mục 15 | Đòi nợ thì không giữ người, không nhốt người, không kéo đến nhà con nợ ở lì không đi; không thuê dịch vụ đòi nợ | …Chủ nợ kéo đến nhà, dọa nạt thì báo công an, xem… |
+| mục 42 | Chương 1, mục 37 | Khi cờ bạc đến mức vay tiền để gỡ, tâm trạng buồn chán kéo dài: nói ngay với người thân, gọi hỗ trợ, rồi giao thẻ ngân hàng và mật khẩu thanh toán cho người nhà giữ | …để gỡ thì giúp họ giao thẻ ngân hàng cho người khác giữ, xem… |
+| mục 42 | Chương 9, mục 13 | Chơi bài, đánh cờ với người quen thì không ăn tiền; không làm cái, không thu tiền xâu, không cá cược qua mạng | …Bản thân cờ bạc có thể bị xử, xem… |
+| mục 42 | mục 17 | Cho vay thì viết giấy vay nợ ghi rõ ai vay, bao nhiêu, lãi bao nhiêu, bao giờ trả, và chuyển khoản; ký bảo lãnh cho người khác thì phải biết đến hạn họ không trả là bạn trả thay | …y chung hoặc ký bảo lãnh thì vẫn phải trả theo hợp đồng, xem… |
+| mục 43 | Chương 9, mục 6 | Ai rủ bạn «làm đẹp hồ sơ» để vay ngân hàng, như làm giả sao kê lương, hợp đồng lao động, rồi chia phần trăm theo số tiền vay, thì từ chối | …và… |
+| mục 43 | mục 17 | Cho vay thì viết giấy vay nợ ghi rõ ai vay, bao nhiêu, lãi bao nhiêu, bao giờ trả, và chuyển khoản; ký bảo lãnh cho người khác thì phải biết đến hạn họ không trả là bạn trả thay | …Muốn bảo lãnh thì ký đúng hợp đồng bảo lãnh, xem… |
+| mục 43 | mục 8 | Mỗi năm tra cứu miễn phí một lần báo cáo tín dụng của mình ở Trung tâm Thông tin tín dụng Quốc gia (CIC), xem có khoản vay, thẻ nào không phải mình mở | …Kiểm tra mình đang đứng tên bao nhiêu khoản vay, xem… |
+| mục 43 | mục 16 | Đọc hết nội dung rồi mới ký; không ký vào giấy trắng hay văn bản còn chỗ trống, và giữ lại một bản đã ký | …Ký giấy thì đọc hết, xem… |
+| mục 43 | mục 26 | Không đứng tên làm giám đốc, người đại diện theo pháp luật hộ cho công ty của người khác («đứng tên pháp nhân hộ»), và không đưa thẻ căn cước cho người khác đăng ký doanh nghiệp | …Cùng kiểu mượn tên, xem… |
+| mục 44 | mục 9 | Khi xảy ra xung đột, lùi ra và báo công an trước, không ra tay; người ra tay trước dễ làm cho việc đánh trả của bên kia thành phòng vệ chính đáng | …Gặp kẻ lạ trong nhà thì lùi ra và gọi 113, xem… |
+| mục 44 | mục 10 | Bị tấn công không tránh được thì có thể chống trả, nhưng chỉ đánh trả người đang ra tay, và họ dừng thì bạn dừng | …Không lùi được nữa, xem… |
 
 ## 09-lan-ranh-phap-luat
 
@@ -878,18 +875,18 @@ Tổng cộng 1763 tham chiếu.
 | đầu chương | mục 25 | Viết truyện đồng nhân (fanfic) hay làm tác phẩm dựa trên truyện, phim của người khác để xuất bản, bán, thì xin phép tác giả gốc trước, hoặc thay hết tên và quan hệ nhân vật bằng của mình | …), viết truyện đồng nhân để xuất bản thì xin phép (… |
 | đầu chương | mục 29 | Khi thi tốt nghiệp, thi đại học hay thi chứng chỉ, không thi hộ, không nhờ người thi hộ, và không mua đề hay đáp án | …không thi hộ, không mua đề (… |
 | mục 1 | mục 3 | Thấy bài, video có nội dung bị pháp luật cấm trên mạng thì đọc xong là đóng; không tải về lưu, không chuyển vào nhóm, không bình luận hùa theo | …Tin nhằm chống Nhà nước bị xử theo tội khác, xem… |
-| mục 6 | Chương 8, mục 44 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …Bị nhờ đứng tên vay hộ, xem… |
+| mục 6 | Chương 8, mục 43 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …Bị nhờ đứng tên vay hộ, xem… |
 | mục 15 | Chương 8, mục 17 | Cho vay thì viết giấy vay nợ ghi rõ ai vay, bao nhiêu, lãi bao nhiêu, bao giờ trả, và chuyển khoản; ký bảo lãnh cho người khác thì phải biết đến hạn họ không trả là bạn trả thay | …Giấy vay nợ nên viết thế nào, xem… |
-| mục 16 | Chương 8, mục 27 | Không đứng tên làm giám đốc, người đại diện theo pháp luật hộ cho công ty của người khác («đứng tên pháp nhân hộ»), và không đưa thẻ căn cước cho người khác đăng ký doanh nghiệp | …và… |
+| mục 16 | Chương 8, mục 26 | Không đứng tên làm giám đốc, người đại diện theo pháp luật hộ cho công ty của người khác («đứng tên pháp nhân hộ»), và không đưa thẻ căn cước cho người khác đăng ký doanh nghiệp | …và… |
 | mục 16 | mục 5 | Việc «làm thêm» bảo bạn dùng tài khoản ngân hàng của mình để nhận tiền, rút tiền, chuyển tiền hộ, hoặc bán, cho thuê tài khoản, thì không làm, dù được trả bao nhiêu | …Phần đó xem… |
-| mục 17 | Chương 8, mục 39 | Không đưa tiền, quà cho người đang xử lý vụ việc của mình: từ 2 triệu đồng là tội đưa hối lộ; bị ép đưa mà tự khai báo trước khi bị phát giác thì được coi là không có tội | …Phần tội đưa hối lộ xem… |
-| mục 18 | Chương 8, mục 30 | Đối phương đang say, đang ngủ, không tỉnh táo, hoặc có thể chưa đủ 16 tuổi thì không quan hệ tình dục, kể cả khi trước đó người đó đã đồng ý đi chơi, đi uống | …Đối phương say, ngủ, không tỉnh táo xem… |
+| mục 17 | Chương 8, mục 38 | Không đưa tiền, quà cho người đang xử lý vụ việc của mình: từ 2 triệu đồng là tội đưa hối lộ; bị ép đưa mà tự khai báo trước khi bị phát giác thì được coi là không có tội | …Phần tội đưa hối lộ xem… |
+| mục 18 | Chương 8, mục 29 | Đối phương đang say, đang ngủ, không tỉnh táo, hoặc có thể chưa đủ 16 tuổi thì không quan hệ tình dục, kể cả khi trước đó người đó đã đồng ý đi chơi, đi uống | …Đối phương say, ngủ, không tỉnh táo xem… |
 | mục 19 | Chương 8, mục 9 | Khi xảy ra xung đột, lùi ra và báo công an trước, không ra tay; người ra tay trước dễ làm cho việc đánh trả của bên kia thành phòng vệ chính đáng | …Cách xử lý xung đột xem… |
 | mục 19 | Chương 8, mục 10 | Bị tấn công không tránh được thì có thể chống trả, nhưng chỉ đánh trả người đang ra tay, và họ dừng thì bạn dừng | …và… |
 | mục 22 | Chương 1, mục 35 | Đừng bán thận vì nghĩ "mất một quả không sao": quả còn lại phải làm việc của hai quả, và 86% người từng bán thận nói sức khoẻ kém đi | …Cái giá về sức khỏe khi chỉ còn một quả thận xem… |
-| mục 23 | Chương 8, mục 31 | Sau khi quan hệ hoặc chat khỏa thân, người kia dọa báo công an, tung ảnh, báo cơ quan bạn để đòi tiền: không chuyển đồng nào, không xoá tin nhắn nào, báo công an ngay | …công an hay báo gia đình để đòi tiền sau khi quan hệ thì xem… |
+| mục 23 | Chương 8, mục 30 | Sau khi quan hệ hoặc chat khỏa thân, người kia dọa báo công an, tung ảnh, báo cơ quan bạn để đòi tiền: không chuyển đồng nào, không xoá tin nhắn nào, báo công an ngay | …công an hay báo gia đình để đòi tiền sau khi quan hệ thì xem… |
 | mục 26 | Chương 8, mục 10 | Bị tấn công không tránh được thì có thể chống trả, nhưng chỉ đánh trả người đang ra tay, và họ dừng thì bạn dừng | …Cách chống trả trong giới hạn xem… |
-| mục 26 | Chương 8, mục 45 | Lắp khóa cửa chính, khóa cửa sổ và một đèn cảm biến ngoài cửa, ra ngoài thì khóa thật: chống trộm vào nhà dựa vào mấy thứ này, chỉ lắp chuông báo động thì không thấy tác dụng | …Giữ nhà khỏi trộm xem… |
+| mục 26 | Chương 8, mục 44 | Lắp khóa cửa chính, khóa cửa sổ và một đèn cảm biến ngoài cửa, ra ngoài thì khóa thật: chống trộm vào nhà dựa vào mấy thứ này, chỉ lắp chuông báo động thì không thấy tác dụng | …Giữ nhà khỏi trộm xem… |
 
 ## 10-yeu-va-cuoi
 
@@ -907,7 +904,7 @@ Tổng cộng 1763 tham chiếu.
 | đầu chương | mục 16 | Ghi riêng một khoản cho việc «cưới vì cha mẹ, ông bà», đừng gộp chung với khoản của chính mình | …), «cưới vì cha mẹ, ông bà» (… |
 | đầu chương | mục 17 | Coi chất lượng mối quan hệ là một khoản tính sức khoẻ: cãi nhau thì nhắm vào việc, không nhắm vào người, không chửi, không mỉa mai | …cãi nhau thì nhắm vào việc (… |
 | đầu chương | mục 20 | Mối quan hệ mắc kẹt trong cãi nhau lặp lại và chiến tranh lạnh thì hai người cùng đi trị liệu cặp đôi (trừ khi có bạo lực gia đình): ngồi chờ thì hầu như không tự khá lên | …), trị liệu cặp đôi (… |
-| đầu chương | mục 10 | Trước khi kết hôn, đọc quy tắc mặc định của luật về tài sản vợ chồng rồi hãy quyết định có lập thoả thuận tài sản công chứng hay không | …tài sản vợ chồng và thoả thuận (… |
+| đầu chương | mục 10 | Trước khi kết hôn, đọc quy tắc mặc định của luật về tài sản vợ chồng rồi hãy quyết định có lập thoả thuận tài sản công chứng hay không; giữ giấy tờ chứng minh tài sản có trước khi cưới | …tài sản vợ chồng và thoả thuận (… |
 | đầu chương | mục 11 | Khi cha mẹ cho tiền hoặc cho đất để con mua nhà, làm rõ bằng giấy tờ ngay lúc giao là cho riêng, cho chung hay cho vay | …), cha mẹ cho tiền hoặc cho đất (… |
 | đầu chương | mục 12 | Khi vợ hoặc chồng tự vay khoản nợ lớn không vì nhu cầu gia đình, đừng ký tên hay nhắn tin nhận trả thay: khoản đó không tự động thành nợ chung | …), khoản nợ lớn không vì nhu cầu gia đình (… |
 | đầu chương | mục 13 | Đăng ký kết hôn chỉ cần một tờ khai và giấy tờ tùy thân, hai người cùng có mặt ở Uỷ ban nhân dân xã, không mất lệ phí, thường nhận giấy ngay trong ngày | …), đăng ký kết hôn chỉ cần một tờ khai (… |
@@ -919,39 +916,40 @@ Tổng cộng 1763 tham chiếu.
 | đầu chương | mục 18 | Cặp đôi cùng giới, khi cả hai còn minh mẫn, lập di chúc, văn bản chọn trước người giám hộ và văn bản chọn người đại diện khi chữa bệnh: luật không coi hai người là vợ chồng, không lập thì người kia không được thừa kế, không được quyết định thay | …cặp đôi cùng giới lập di chúc (… |
 | đầu chương | mục 19 | Đừng kết hôn để che giấu xu hướng tính dục, cũng đừng coi «hôn nhân hình thức» là cách cho xong chuyện: nó có thể bị coi là kết hôn giả tạo, còn muốn rút ra thì phải qua Toà án | …), «hôn nhân hình thức» (… |
 | mục 4 | mục 17 | Coi chất lượng mối quan hệ là một khoản tính sức khoẻ: cãi nhau thì nhắm vào việc, không nhắm vào người, không chửi, không mỉa mai | …ính về ảnh hưởng của chất lượng mối quan hệ lên sức khoẻ xem… |
-| mục 9 | mục 10 | Trước khi kết hôn, đọc quy tắc mặc định của luật về tài sản vợ chồng rồi hãy quyết định có lập thoả thuận tài sản công chứng hay không | …ật coi lao động trong gia đình như lao động có thu nhập, xem… |
+| mục 9 | mục 10 | Trước khi kết hôn, đọc quy tắc mặc định của luật về tài sản vợ chồng rồi hãy quyết định có lập thoả thuận tài sản công chứng hay không; giữ giấy tờ chứng minh tài sản có trước khi cưới | …ật coi lao động trong gia đình như lao động có thu nhập, xem… |
+| mục 10 | mục 11 | Khi cha mẹ cho tiền hoặc cho đất để con mua nhà, làm rõ bằng giấy tờ ngay lúc giao là cho riêng, cho chung hay cho vay | …là của riêng thì khi tranh chấp bị coi là tài sản chung, xem… |
 | mục 11 | mục 12 | Khi vợ hoặc chồng tự vay khoản nợ lớn không vì nhu cầu gia đình, đừng ký tên hay nhắn tin nhận trả thay: khoản đó không tự động thành nợ chung | …Khoản vay một bên tự ký xem… |
 | mục 12 | Chương 8, mục 17 | Cho vay thì viết giấy vay nợ ghi rõ ai vay, bao nhiêu, lãi bao nhiêu, bao giờ trả, và chuyển khoản; ký bảo lãnh cho người khác thì phải biết đến hạn họ không trả là bạn trả thay | …Quy tắc chung về giấy vay nợ và bảo lãnh xem… |
 | mục 12 | mục 11 | Khi cha mẹ cho tiền hoặc cho đất để con mua nhà, làm rõ bằng giấy tờ ngay lúc giao là cho riêng, cho chung hay cho vay | …Vì vậy nên làm rõ ngay từ lúc giao như… |
-| mục 13 | Chương 8, mục 25 | Trước khi cưới, xem giấy xác nhận tình trạng hôn nhân của người kia; người hứa cưới mà liên tục vay tiền, đòi chuyển tiền thì dừng lại | …bạn vẫn nên tự xem giấy tờ của người kia trước khi cưới, xem… |
+| mục 13 | Chương 8, mục 24 | Trước khi cưới, xem giấy xác nhận tình trạng hôn nhân của người kia; người hứa cưới mà liên tục vay tiền, đòi chuyển tiền thì dừng lại | …bạn vẫn nên tự xem giấy tờ của người kia trước khi cưới, xem… |
 | mục 13 | mục 21 | Đã làm đám cưới cũng phải đăng ký kết hôn: chưa đăng ký thì luật không coi là vợ chồng, một người mất thì người kia không được thừa kế với tư cách vợ hoặc chồng | …đám cưới mà chưa đăng ký thì luật không coi là vợ chồng, xem… |
 | mục 14 | mục 15 | Tính chi phí rút lui trước khi cưới: ly hôn ở Việt Nam đều phải qua Toà án, thuận tình thì Toà vẫn hoà giải, một bên không đồng ý thì phải có căn cứ luật định | …Không huỷ được thì vẫn còn đường ly hôn, xem… |
-| mục 15 | Chương 8, mục 42 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …Bị bạo lực gia đình thì xem… |
+| mục 15 | Chương 8, mục 41 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …Bị bạo lực gia đình thì xem… |
 | mục 15 | mục 23 | Ly hôn khi có con chưa thành niên, ghi rõ bằng văn bản chuyện nuôi con và thăm con: ai trực tiếp nuôi, mỗi tháng cấp dưỡng bao nhiêu, gặp con lúc nào; ghi càng cụ thể, sau ly hôn càng ít phải ra toà | …Có con chưa thành niên thì xem… |
 | mục 16 | mục 8 | Khi cân nhắc kết hôn, tính thêm lợi ích sức khoẻ nhưng nhớ trừ hao vì đó là số liệu quan sát | …Nhưng nó không tự chuyển thành lợi ích sức khoẻ của bạn, xem… |
 | mục 16 | mục 4 | Đánh giá mối quan hệ bằng cảm nhận của chính bạn khi ở cạnh nhau, không phải bằng bảng điều kiện của đối phương | …lượng mối quan hệ, vốn được đo bằng cảm nhận của chính bạn ở… |
 | mục 16 | mục 9 | Trước khi đăng ký kết hôn, tính khoản thời gian bằng «lao động không được trả công» và bàn rõ việc phân chia | …Khoản thời gian ở… |
-| mục 16 | mục 10 | Trước khi kết hôn, đọc quy tắc mặc định của luật về tài sản vợ chồng rồi hãy quyết định có lập thoả thuận tài sản công chứng hay không | …, khoản tiền ở… |
+| mục 16 | mục 10 | Trước khi kết hôn, đọc quy tắc mặc định của luật về tài sản vợ chồng rồi hãy quyết định có lập thoả thuận tài sản công chứng hay không; giữ giấy tờ chứng minh tài sản có trước khi cưới | …, khoản tiền ở… |
 | mục 16 | mục 11 | Khi cha mẹ cho tiền hoặc cho đất để con mua nhà, làm rõ bằng giấy tờ ngay lúc giao là cho riêng, cho chung hay cho vay | …, khoản tiền ở… |
 | mục 16 | mục 12 | Khi vợ hoặc chồng tự vay khoản nợ lớn không vì nhu cầu gia đình, đừng ký tên hay nhắn tin nhận trả thay: khoản đó không tự động thành nợ chung | …, khoản tiền ở… |
 | mục 16 | mục 15 | Tính chi phí rút lui trước khi cưới: ly hôn ở Việt Nam đều phải qua Toà án, thuận tình thì Toà vẫn hoà giải, một bên không đồng ý thì phải có căn cứ luật định | …đến 12 và chi phí rút lui ở… |
-| mục 17 | Chương 8, mục 42 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …g tay, hay chửi bới, đe doạ kéo dài là bạo lực gia đình, xem… |
+| mục 17 | Chương 8, mục 41 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …g tay, hay chửi bới, đe doạ kéo dài là bạo lực gia đình, xem… |
 | mục 17 | mục 20 | Mối quan hệ mắc kẹt trong cãi nhau lặp lại và chiến tranh lạnh thì hai người cùng đi trị liệu cặp đôi (trừ khi có bạo lực gia đình): ngồi chờ thì hầu như không tự khá lên | …Cãi mãi không sửa được thì xem… |
 | mục 18 | Chương 17, mục 1 | Khi cha mẹ còn minh mẫn, lập văn bản chọn trước người giám hộ cho mình, có công chứng hoặc chứng thực | …Cách chọn trước người giám hộ xem… |
 | mục 18 | Chương 17, mục 2 | Lập di chúc cho đúng hình thức; nhớ rằng bản lập sau cùng mới có hiệu lực, kể cả khi bản trước đã công chứng | …Hình thức di chúc xem… |
-| mục 19 | Chương 8, mục 25 | Trước khi cưới, xem giấy xác nhận tình trạng hôn nhân của người kia; người hứa cưới mà liên tục vay tiền, đòi chuyển tiền thì dừng lại | …Dấu hiệu bị lừa kết hôn xem… |
+| mục 19 | Chương 8, mục 24 | Trước khi cưới, xem giấy xác nhận tình trạng hôn nhân của người kia; người hứa cưới mà liên tục vay tiền, đòi chuyển tiền thì dừng lại | …Dấu hiệu bị lừa kết hôn xem… |
 | mục 19 | mục 18 | Cặp đôi cùng giới, khi cả hai còn minh mẫn, lập di chúc, văn bản chọn trước người giám hộ và văn bản chọn người đại diện khi chữa bệnh: luật không coi hai người là vợ chồng, không lập thì người kia không được thừa kế, không được quyết định thay | …ì quan hệ với người yêu không được luật hôn nhân bảo vệ, xem… |
 | mục 19 | mục 15 | Tính chi phí rút lui trước khi cưới: ly hôn ở Việt Nam đều phải qua Toà án, thuận tình thì Toà vẫn hoà giải, một bên không đồng ý thì phải có căn cứ luật định | …Thủ tục ly hôn xem… |
-| mục 20 | Chương 8, mục 42 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …Bị đánh thì xem… |
+| mục 20 | Chương 8, mục 41 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …Bị đánh thì xem… |
 | mục 20 | mục 17 | Coi chất lượng mối quan hệ là một khoản tính sức khoẻ: cãi nhau thì nhắm vào việc, không nhắm vào người, không chửi, không mỉa mai | …Cách nói khi cãi nhau xem… |
 | mục 21 | Chương 17, mục 2 | Lập di chúc cho đúng hình thức; nhớ rằng bản lập sau cùng mới có hiệu lực, kể cả khi bản trước đã công chứng | … cho người sống chung chưa đăng ký thì phải lập di chúc, xem… |
 | mục 21 | Chương 8, mục 23 | Nhà gái không thách cưới quá mức để làm điều kiện cưới; nhà trai đưa tiền, vàng trước khi cưới thì ghi rõ là quà cưới có điều kiện, có người làm chứng | …Tiền, vàng đưa trước khi cưới mà không cưới được xem… |
 | mục 21 | mục 13 | Đăng ký kết hôn chỉ cần một tờ khai và giấy tờ tùy thân, hai người cùng có mặt ở Uỷ ban nhân dân xã, không mất lệ phí, thường nhận giấy ngay trong ngày | …Thủ tục xem… |
 | mục 22 | Chương 5, mục 7 | Không tặng quà cho người livestream, không nạp tiền game, không chốt đơn theo cảm hứng | …Chính mình thì đừng tặng quà livestream, xem… |
 | mục 22 | Chương 8, mục 22 | Đang yêu nhau hay đã cưới, chuyển tiền, mua đồ giá trị lớn cho người kia thì nói rõ là cho vay hay tặng; đã tặng thì gần như không đòi lại được | …Tiền đã cho người yêu khó đòi thế nào xem… |
-| mục 22 | mục 10 | Trước khi kết hôn, đọc quy tắc mặc định của luật về tài sản vợ chồng rồi hãy quyết định có lập thoả thuận tài sản công chứng hay không | …Tài sản chung, riêng xem… |
+| mục 22 | mục 10 | Trước khi kết hôn, đọc quy tắc mặc định của luật về tài sản vợ chồng rồi hãy quyết định có lập thoả thuận tài sản công chứng hay không; giữ giấy tờ chứng minh tài sản có trước khi cưới | …Tài sản chung, riêng xem… |
 | mục 22 | mục 12 | Khi vợ hoặc chồng tự vay khoản nợ lớn không vì nhu cầu gia đình, đừng ký tên hay nhắn tin nhận trả thay: khoản đó không tự động thành nợ chung | …Nợ vợ hoặc chồng tự vay xem… |
-| mục 23 | Chương 8, mục 42 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …Bị bạo lực gia đình thì xem… |
+| mục 23 | Chương 8, mục 41 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …Bị bạo lực gia đình thì xem… |
 | mục 23 | mục 15 | Tính chi phí rút lui trước khi cưới: ly hôn ở Việt Nam đều phải qua Toà án, thuận tình thì Toà vẫn hoà giải, một bên không đồng ý thì phải có căn cứ luật định | …Thủ tục ly hôn xem… |
 
 ## 11-lan-ranh-cho-dan-cong-nghe
@@ -1040,14 +1038,14 @@ Tổng cộng 1763 tham chiếu.
 | mục 1 | mục 2 | Không ký bảo lãnh cá nhân cho khoản vay của công ty mình; vợ hoặc chồng càng không ký theo | …Ký bảo lãnh cho khoản vay của công ty xem… |
 | mục 2 | Chương 8, mục 17 | Cho vay thì viết giấy vay nợ ghi rõ ai vay, bao nhiêu, lãi bao nhiêu, bao giờ trả, và chuyển khoản; ký bảo lãnh cho người khác thì phải biết đến hạn họ không trả là bạn trả thay | … kiện đòi tiền bảo lãnh, thời hạn tố tụng và phí luật sư xem… |
 | mục 3 | mục 6 | Trước khi đăng ký doanh nghiệp, chuẩn bị sẵn tên, địa chỉ trụ sở, ngành nghề và vốn điều lệ; tự nộp hồ sơ qua mạng thì miễn lệ phí và có kết quả trong 3 ngày làm việc | …vài chục đến vài trăm nghìn đồng, nộp qua mạng thì miễn, xem… |
-| mục 3 | Chương 8, mục 27 | Không đứng tên làm giám đốc, người đại diện theo pháp luật hộ cho công ty của người khác («đứng tên pháp nhân hộ»), và không đưa thẻ căn cước cho người khác đăng ký doanh nghiệp | …Đứng tên chủ hộ hay giám đốc hộ người khác xem… |
-| mục 4 | Chương 8, mục 27 | Không đứng tên làm giám đốc, người đại diện theo pháp luật hộ cho công ty của người khác («đứng tên pháp nhân hộ»), và không đưa thẻ căn cước cho người khác đăng ký doanh nghiệp | …Đứng tên giám đốc, người đại diện hộ xem… |
+| mục 3 | Chương 8, mục 26 | Không đứng tên làm giám đốc, người đại diện theo pháp luật hộ cho công ty của người khác («đứng tên pháp nhân hộ»), và không đưa thẻ căn cước cho người khác đăng ký doanh nghiệp | …Đứng tên chủ hộ hay giám đốc hộ người khác xem… |
+| mục 4 | Chương 8, mục 26 | Không đứng tên làm giám đốc, người đại diện theo pháp luật hộ cho công ty của người khác («đứng tên pháp nhân hộ»), và không đưa thẻ căn cước cho người khác đăng ký doanh nghiệp | …Đứng tên giám đốc, người đại diện hộ xem… |
 | mục 5 | mục 23 | Trước khi trả tiền thuê người vận hành shop online, học khoá «bán hàng không vốn» hay làm dropshipping, hỏi rõ sau này còn phải nộp thêm tiền không và đơn hàng từ đâu ra | …Lời mời «bán hàng không vốn», «cam kết có lãi» xem… |
 | mục 6 | mục 3 | Trước khi mở hàng, chọn đúng loại hình chủ thể: hộ kinh doanh, doanh nghiệp tư nhân trả nợ bằng toàn bộ tài sản của chủ, công ty trách nhiệm hữu hạn trả nợ trong phạm vi vốn góp nếu góp đủ vốn và tách tiền công ty khỏi tiền nhà | …Vốn điều lệ ghi bao nhiêu thì phải góp đủ trong 90 ngày, xem… |
 | mục 6 | mục 7 | Ngành nghề cần giấy phép hay điều kiện kinh doanh riêng thì chưa có giấy phép, chưa đủ điều kiện chưa mở cửa | …Ngành nghề cần giấy phép riêng xem… |
 | mục 7 | mục 8 | Làm thực phẩm để bán thì trước tiên xem cần giấy phép gì: cơ sở sản xuất, quán ăn phải có giấy chứng nhận đủ điều kiện an toàn thực phẩm, còn bán nhỏ lẻ, thức ăn đường phố, hàng bao gói sẵn thì không phải xin nhưng vẫn phải giữ đủ điều kiện | …y phép và mức phạt riêng, ví dụ dùng ở đây là thực phẩm, xem… |
 | mục 7 | mục 26 | Thuê mặt bằng mở quán thì trước khi ký hỏi rõ chỗ đó có được kinh doanh ngành của bạn không: căn hộ chung cư không được dùng vào mục đích khác ngoài để ở, trong nhà chung cư cũng có ngành bị cấm | …Thuê mặt bằng trước khi biết chỗ đó được mở ngành gì xem… |
-| mục 8 | Chương 5, mục 30 | Mua phải thực phẩm không an toàn: giữ lại thực phẩm, bao bì, hoá đơn trước khi khiếu nại, rồi đòi bồi thường thiệt hại thực tế | …Mua phải thực phẩm không an toàn xem… |
+| mục 8 | Chương 5, mục 29 | Mua phải thực phẩm không an toàn: giữ lại thực phẩm, bao bì, hoá đơn trước khi khiếu nại, rồi đòi bồi thường thiệt hại thực tế | …Mua phải thực phẩm không an toàn xem… |
 | mục 8 | mục 11 | Không chế biến, bán thịt động vật chết vì bệnh, không cho chất cấm vào thực phẩm, không làm thực phẩm giả: các việc này là tội hình sự, không chỉ bị phạt tiền | …Bán thịt thì thịt phải qua kiểm tra thú y, xem… |
 | mục 10 | Chương 6, mục 10 | Đừng bỏ nhiều tiền mua thực phẩm chức năng, cao bổ, đồ bổ để "bồi bổ cơ thể" | …Người mua thì xem… |
 | mục 11 | mục 20 | Mỗi lô hàng nhập đều giữ hoá đơn, hợp đồng và thông tin nhà cung cấp; hàng rẻ bất thường so với giá thị trường thì không nhập; nhân viên nhập hàng giả cho công ty thì cả công ty lẫn người làm đều có thể bị xử hình sự | …Nhân viên nhập hàng giả cho cơ sở xem… |
@@ -1084,7 +1082,7 @@ Tổng cộng 1763 tham chiếu.
 | Ở đâu | Tham chiếu | Trỏ tới mục | Ngữ cảnh |
 | --- | --- | --- | --- |
 | đầu chương | Chương 8, mục 3 | Nhớ quy tắc «6 không» chống lừa đảo: không đưa thông tin, không bấm đường link lạ, không chuyển tiền trước; cơ quan nhà nước không điều tra qua điện thoại | …Quy tắc chống lừa đảo xem… |
-| đầu chương | Chương 8, mục 31 | Sau khi quan hệ hoặc chat khỏa thân, người kia dọa báo công an, tung ảnh, báo cơ quan bạn để đòi tiền: không chuyển đồng nào, không xoá tin nhắn nào, báo công an ngay | …Bị doạ tung ảnh để đòi tiền xem… |
+| đầu chương | Chương 8, mục 30 | Sau khi quan hệ hoặc chat khỏa thân, người kia dọa báo công an, tung ảnh, báo cơ quan bạn để đòi tiền: không chuyển đồng nào, không xoá tin nhắn nào, báo công an ngay | …Bị doạ tung ảnh để đòi tiền xem… |
 | đầu chương | Chương 8, mục 2 | Phát hiện mình bị lừa chuyển tiền, gọi ngay ngân hàng đề nghị khoá tài khoản, xử lý giao dịch, rồi đến công an trình báo; đừng thuê dịch vụ «lấy lại tiền bị lừa» | …i ngay ngân hàng đề nghị khoá tài khoản rồi báo công an, xem… |
 | đầu chương | mục 1 | Có người ngã gục, gọi không trả lời, không thở bình thường: ép tim ngay, ấn mạnh, nhờ người khác gọi 115 và tìm máy sốc điện AED | …có người ngã gục, không thở bình thường (… |
 | đầu chương | mục 2 | Người già bị ngã, có người ngã gục: ngồi xuống gọi họ, gọi 115, đừng vội nhấc người dậy; gặp người lạ thì ít nhất gọi 115 và chờ, vì bỏ đi khi người đó nguy đến tính mạng có thể bị xử tội | …), người già bị ngã (… |
@@ -1146,7 +1144,7 @@ Tổng cộng 1763 tham chiếu.
 | mục 6 | mục 5 | Một mắt đột nhiên tối sầm như bị kéo rèm, dù vài phút sau tự hết, cũng coi như đột quỵ và đi cấp cứu ngay trong ngày | …t nhiên không thấy mà không đau không đỏ là chuyện khác, xem… |
 | mục 10 | Chương 1, mục 13 | Người từ 60 tuổi tập thăng bằng và sức cơ chân; sửa nhà tắm, cầu thang cho đỡ trơn trượt | …Phòng ngã xem… |
 | mục 10 | Chương 17, mục 11 | Cha mẹ ngày càng hay quên đến mức ảnh hưởng sinh hoạt thì đưa đi khám chuyên khoa thần kinh hoặc lão khoa một lần, loại trừ trước các nguyên nhân sửa được như trầm cảm, thuốc đang uống, nghe kém, nhìn kém | …Trí nhớ kém dần từng năm mà không do va đầu, xem… |
-| mục 13 | Chương 8, mục 29 | Nuôi chó phải dắt dây hoặc đeo rọ mõm khi ra nơi công cộng, tiêm phòng dại đủ; chó cắn người thì chủ phải bồi thường | …Nuôi chó thì tiêm phòng dại cho chó, ra ngoài dắt dây, xem… |
+| mục 13 | Chương 8, mục 28 | Nuôi chó phải dắt dây hoặc đeo rọ mõm khi ra nơi công cộng, tiêm phòng dại đủ; chó cắn người thì chủ phải bồi thường | …Nuôi chó thì tiêm phòng dại cho chó, ra ngoài dắt dây, xem… |
 | mục 14 | Chương 20, mục 17 | Tắm cho trẻ thì cho nước lạnh vào chậu trước rồi mới pha nước nóng, thử bằng mặt trong cổ tay hoặc khuỷu tay rồi mới đặt trẻ vào; bình nóng lạnh trực tiếp chỉnh được nhiệt độ thì đặt dưới 50 ℃ | …Tắm cho trẻ sơ sinh thế nào để khỏi bỏng, xem… |
 | mục 16 | mục 2 | Người già bị ngã, có người ngã gục: ngồi xuống gọi họ, gọi 115, đừng vội nhấc người dậy; gặp người lạ thì ít nhất gọi 115 và chờ, vì bỏ đi khi người đó nguy đến tính mạng có thể bị xử tội | …giới hạn trách nhiệm khi cứu người lạ xem… |
 | mục 18 | mục 1 | Có người ngã gục, gọi không trả lời, không thở bình thường: ép tim ngay, ấn mạnh, nhờ người khác gọi 115 và tìm máy sốc điện AED | …ện giật thì ép tim và dùng máy sốc điện như bình thường, xem… |
@@ -1174,10 +1172,10 @@ Tổng cộng 1763 tham chiếu.
 | mục 27 | mục 35 | Ở ngoài trời, nước suối, nước sông đều đun sôi rồi mới uống; sôi 1 phút là đủ, ở độ cao thường gặp khi du lịch không cần đun lâu hơn | …Uống nước suối xem… |
 | mục 28 | mục 1 | Có người ngã gục, gọi không trả lời, không thở bình thường: ép tim ngay, ấn mạnh, nhờ người khác gọi 115 và tìm máy sốc điện AED | …Gọi không trả lời, không thở bình thường thì ép tim như… |
 | mục 30 | Chương 35, mục 9 | Bị vùi trong nhà đổ sập sau động đất thì che miệng mũi, giữ sức, gõ vào ống nước, vào tường hoặc thổi còi để báo hiệu, đừng gào khóc liên tục; thoát ra rồi thì đừng quay vào nhà hư hỏng lấy đồ | …Bị vùi dưới đống đổ nát xem… |
-| mục 31 | Chương 8, mục 29 | Nuôi chó phải dắt dây hoặc đeo rọ mõm khi ra nơi công cộng, tiêm phòng dại đủ; chó cắn người thì chủ phải bồi thường | …Trách nhiệm của chủ nuôi chó xem… |
+| mục 31 | Chương 8, mục 28 | Nuôi chó phải dắt dây hoặc đeo rọ mõm khi ra nơi công cộng, tiêm phòng dại đủ; chó cắn người thì chủ phải bồi thường | …Trách nhiệm của chủ nuôi chó xem… |
 | mục 31 | mục 13 | Bị chó, mèo cắn hay cào rách da, rửa ngay bằng xà phòng và nước chảy ít nhất 15 phút, trong ngày đi tiêm vắc xin dại, kể cả khi là chó nhà | …Rửa vết chó cắn và tiêm phòng dại xem… |
 | mục 36 | Chương 8, mục 10 | Bị tấn công không tránh được thì có thể chống trả, nhưng chỉ đánh trả người đang ra tay, và họ dừng thì bạn dừng | …g xác minh, trong lúc đó bạn có thể bị mời lên làm việc, xem… |
-| mục 36 | Chương 8, mục 31 | Sau khi quan hệ hoặc chat khỏa thân, người kia dọa báo công an, tung ảnh, báo cơ quan bạn để đòi tiền: không chuyển đồng nào, không xoá tin nhắn nào, báo công an ngay | …n mạng để đòi tiền thì ngược lại, không chuyển đồng nào, xem… |
+| mục 36 | Chương 8, mục 30 | Sau khi quan hệ hoặc chat khỏa thân, người kia dọa báo công an, tung ảnh, báo cơ quan bạn để đòi tiền: không chuyển đồng nào, không xoá tin nhắn nào, báo công an ngay | …n mạng để đòi tiền thì ngược lại, không chuyển đồng nào, xem… |
 | mục 36 | Chương 9, mục 26 | Không mua dùi cui, bình xịt hơi cay, súng điện hay dao găm để mang theo người hoặc để trên xe cho việc tự vệ | …mang dùi cui, bình xịt hơi cay theo người để phòng thân, xem… |
 | mục 37 | Chương 8, mục 9 | Khi xảy ra xung đột, lùi ra và báo công an trước, không ra tay; người ra tay trước dễ làm cho việc đánh trả của bên kia thành phòng vệ chính đáng | …Tự mình bị cuốn vào xung đột xem… |
 | mục 37 | mục 36 | Ở nơi vắng vẻ bị người lạ chặn đòi tiền: đưa tiền, không đánh trả, nhớ đặc điểm của họ, thoát ra rồi gọi 113 | …Bị người lạ chặn đòi tiền xem… |
@@ -1198,8 +1196,8 @@ Tổng cộng 1763 tham chiếu.
 | mục 41 | mục 11 | Một bên chân đột nhiên sưng, căng, ấn đau: đi khám sớm; thêm khó thở đột ngột hoặc đau ngực thì gọi 115 ngay | …m lâu mà một bên chân sưng lên thì cảnh giác huyết khối, xem… |
 | mục 42 | mục 38 | Nghi đã phơi nhiễm HIV thì trong 72 giờ đi lấy thuốc dự phòng sau phơi nhiễm (PEP), càng sớm càng tốt | …đợt 28 ngày, có cần uống hay không do bác sĩ quyết định, xem… |
 | mục 42 | Chương 7, mục 3 | Không có tiền thuê luật sư mà thuộc hộ nghèo hoặc diện chính sách, xin trợ giúp pháp lý miễn phí của Nhà nước | …Trẻ em được trợ giúp pháp lý miễn phí, xem… |
-| mục 42 | Chương 8, mục 40 | Cuộc gọi, buổi nói chuyện có thể dẫn tới tranh chấp thì ghi âm lại; giữ file gốc, ghi rõ ghi lúc nào, ở đâu, với ai, và không tung lên mạng | …Ghi âm xem… |
-| mục 42 | Chương 8, mục 31 | Sau khi quan hệ hoặc chat khỏa thân, người kia dọa báo công an, tung ảnh, báo cơ quan bạn để đòi tiền: không chuyển đồng nào, không xoá tin nhắn nào, báo công an ngay | …Bị doạ tung ảnh, doạ báo công an để đòi tiền xem… |
+| mục 42 | Chương 8, mục 39 | Cuộc gọi, buổi nói chuyện có thể dẫn tới tranh chấp thì ghi âm lại; giữ file gốc, ghi rõ ghi lúc nào, ở đâu, với ai, và không tung lên mạng | …Ghi âm xem… |
+| mục 42 | Chương 8, mục 30 | Sau khi quan hệ hoặc chat khỏa thân, người kia dọa báo công an, tung ảnh, báo cơ quan bạn để đòi tiền: không chuyển đồng nào, không xoá tin nhắn nào, báo công an ngay | …Bị doạ tung ảnh, doạ báo công an để đòi tiền xem… |
 | mục 42 | Chương 30, mục 19 | Dạy con biết vùng riêng tư trên cơ thể; ai chạm vào, ai bảo giữ bí mật cũng về kể với bố mẹ; con kể thì tin con trước, đừng mắng, rồi đưa con đi báo công an và khám | …Dạy trẻ và nghe trẻ kể xem… |
 | mục 42 | Chương 29, mục 14 | Bản thân gặp tai nạn giao thông, bị đánh, gặp thảm hoạ: đừng trông vào một buổi «giải toả tâm lý» làm ngay sau đó; quá một tháng mà ác mộng, hồi tưởng, lúc nào cũng thấp thỏm vẫn nặng thì đến khoa tâm thần xin liệu pháp tâm lý tập trung vào sang chấn | …Một tháng sau vẫn gặp ác mộng, hồi tưởng xem… |
 | mục 42 | Chương 27, mục 20 | Sinh xong, khi quan hệ lại thì phải tránh thai, cho con bú không thay được tránh thai; muốn có con tiếp thì cách ít nhất 18 tháng rồi mới mang thai, WHO khuyên cách ít nhất hai năm | …Tránh thai sau sinh xem… |
@@ -1225,11 +1223,11 @@ Tổng cộng 1763 tham chiếu.
 
 | Ở đâu | Tham chiếu | Trỏ tới mục | Ngữ cảnh |
 | --- | --- | --- | --- |
-| mục 1 | Chương 8, mục 44 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …Đọc mã, quét mặt hộ người khác thì phải gánh gì, xem… |
+| mục 1 | Chương 8, mục 43 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …Đọc mã, quét mặt hộ người khác thì phải gánh gì, xem… |
 | mục 3 | mục 4 | Mất điện thoại thì làm theo thứ tự: khoá SIM, khoá máy từ xa, đổi mật khẩu, khoá thẻ và ứng dụng ngân hàng, khoá VNeID, báo công an | …Mất điện thoại thì làm gì trước, xem… |
 | mục 4 | Chương 7, mục 11 | Mất thẻ căn cước thì xin cấp lại ngay, làm trên VNeID cũng được; trong lúc chờ, dùng căn cước điện tử trên VNeID để làm thủ tục | …Thẻ căn cước mất cùng điện thoại thì xin cấp lại, xem… |
 | mục 5 | Chương 8, mục 2 | Phát hiện mình bị lừa chuyển tiền, gọi ngay ngân hàng đề nghị khoá tài khoản, xử lý giao dịch, rồi đến công an trình báo; đừng thuê dịch vụ «lấy lại tiền bị lừa» | …Bạn bị lừa rồi tự tay chuyển tiền đi là chuyện khác, xem… |
-| mục 9 | Chương 8, mục 44 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …Người quen nhờ quét mặt để vay tiền là chuyện khác, xem… |
+| mục 9 | Chương 8, mục 43 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …Người quen nhờ quét mặt để vay tiền là chuyện khác, xem… |
 | mục 9 | mục 8 | Bạn có quyền xem, sửa và yêu cầu xoá dữ liệu cá nhân của mình; bên giữ dữ liệu phải trả lời trong 2 ngày làm việc và xoá trong 20 ngày | …ược hỏi mục đích, được rút lại sự đồng ý và yêu cầu xoá, xem… |
 | mục 10 | Chương 11, mục 19 | Không dựng «trạm trung chuyển AI» bán lại quyền gọi mô hình AI của hãng nước ngoài; dữ liệu khách gửi qua trạm ra máy chủ nước ngoài là trách nhiệm của bạn | …Người mở trạm trung chuyển có rủi ro pháp lý riêng, xem… |
 | mục 11 | Chương 8, mục 8 | Mỗi năm tra cứu miễn phí một lần báo cáo tín dụng của mình ở Trung tâm Thông tin tín dụng Quốc gia (CIC), xem có khoản vay, thẻ nào không phải mình mở | …, thẻ tín dụng mở bằng tên bạn thì xem báo cáo tín dụng, xem… |
@@ -1254,7 +1252,7 @@ Tổng cộng 1763 tham chiếu.
 | mục 8 | mục 19 | Mua nhà đất thì ký hợp đồng có công chứng hoặc chứng thực và đăng ký sang tên; đừng mua bằng giấy tay hay vi bằng | …Mua bằng giấy tay, không công chứng, xem… |
 | mục 10 | Chương 12, mục 15 | Ký hợp đồng mua bán thì khoản nhận trước ghi rõ chữ «đặt cọc» và ghi mức phạt cọc, phạt vi phạm ghi con số cụ thể, cho khách nợ tiền hàng thì tra đối tác như khi cho vay | …Đặt cọc trong giao dịch khác xem… |
 | mục 12 | mục 9 | Mua nhà chưa xây xong (nhà hình thành trong tương lai) thì trước khi trả tiền xem văn bản của tỉnh xác nhận nhà đủ điều kiện bán, và đòi thư bảo lãnh của ngân hàng | …Bảo lãnh ngân hàng xem… |
-| mục 14 | Chương 5, mục 27 | Trước khi trả trước nợ vay mua nhà, làm một phép so sánh thay vì làm theo cảm giác | …So sánh có nên trả trước hay không, xem… |
+| mục 14 | Chương 5, mục 26 | Trước khi trả trước nợ vay mua nhà, làm một phép so sánh thay vì làm theo cảm giác | …So sánh có nên trả trước hay không, xem… |
 | mục 15 | Chương 7, mục 15 | Thiếu chỗ ở thì nộp đơn thuê nhà ở xã hội trước | …Chưa đủ tiền mua thì có thể thuê nhà ở xã hội, xem… |
 | mục 17 | mục 18 | Mua căn hộ chung cư của chủ đầu tư thì nộp khoản 2% kinh phí bảo trì vào đúng tài khoản ghi trong hợp đồng, giữ chứng từ | …o hành thì phần chung của chung cư sửa bằng quỹ bảo trì, xem… |
 
@@ -1306,7 +1304,7 @@ Tổng cộng 1763 tham chiếu.
 | mục 4 | mục 12 | Cha mẹ lỡ mua hàng ở hội thảo, hội nghị khách hàng với tổng giá trị trên 10 triệu đồng: trong 30 ngày mang hàng còn nguyên bao bì đến đòi trả lại; có hợp đồng giấy thì trong 3 ngày làm việc được huỷ | …Lỡ ký mua hàng ở hội thảo thì xem… |
 | mục 5 | Chương 8, mục 2 | Phát hiện mình bị lừa chuyển tiền, gọi ngay ngân hàng đề nghị khoá tài khoản, xử lý giao dịch, rồi đến công an trình báo; đừng thuê dịch vụ «lấy lại tiền bị lừa» | …muốn chặn khoản chuyển khoản vừa gửi thì xem… |
 | mục 5 | Chương 8, mục 16 | Đọc hết nội dung rồi mới ký; không ký vào giấy trắng hay văn bản còn chỗ trống, và giữ lại một bản đã ký | …quy tắc chung khi ký giấy tờ xem… |
-| mục 5 | Chương 5, mục 46 | Đi tour theo đoàn mà bị đưa vào cửa hàng không có trong chương trình thì có quyền không mua, giữ hoá đơn và báo công ty lữ hành; công ty tự đổi chương trình khi chưa được khách đồng ý là vi phạm | …Tour giá rẻ có ghé cửa hàng xem… |
+| mục 5 | Chương 5, mục 45 | Đi tour theo đoàn mà bị đưa vào cửa hàng không có trong chương trình thì có quyền không mua, giữ hoá đơn và báo công ty lữ hành; công ty tự đổi chương trình khi chưa được khách đồng ý là vi phạm | …Tour giá rẻ có ghé cửa hàng xem… |
 | mục 5 | mục 3 | Để tiền của cha mẹ ở một tài khoản riêng; khoản chi lớn thì phải có hai người cùng biết | …Chỗ chặn được là bước nộp tiền, dùng cùng… |
 | mục 5 | mục 12 | Cha mẹ lỡ mua hàng ở hội thảo, hội nghị khách hàng với tổng giá trị trên 10 triệu đồng: trong 30 ngày mang hàng còn nguyên bao bì đến đòi trả lại; có hợp đồng giấy thì trong 3 ngày làm việc được huỷ | …Đã lỡ mua hàng ở hội thảo thì xem… |
 | mục 6 | Chương 7, mục 8 | Người khuyết tật nặng hoặc đặc biệt nặng làm tờ khai xin trợ cấp xã hội hằng tháng, nộp online hoặc ở bất kỳ Bộ phận Một cửa nào | …Cha mẹ khuyết tật nặng thì xem… |
@@ -1325,7 +1323,7 @@ Tổng cộng 1763 tham chiếu.
 | mục 11 | Chương 33, mục 16 | Muốn tuyên bố một người lớn mất năng lực hành vi dân sự hay có khó khăn trong nhận thức, làm chủ hành vi, phải yêu cầu toà án, có giám định pháp y tâm thần; gia đình tự nói không có giá trị | … lo được việc của mình thì phải yêu cầu Toà án tuyên bố, xem… |
 | mục 11 | mục 1 | Khi cha mẹ còn minh mẫn, lập văn bản chọn trước người giám hộ cho mình, có công chứng hoặc chứng thực | …Nhân lúc còn minh mẫn, làm xong… |
 | mục 11 | mục 2 | Lập di chúc cho đúng hình thức; nhớ rằng bản lập sau cùng mới có hiệu lực, kể cả khi bản trước đã công chứng | …và… |
-| mục 12 | Chương 5, mục 46 | Đi tour theo đoàn mà bị đưa vào cửa hàng không có trong chương trình thì có quyền không mua, giữ hoá đơn và báo công ty lữ hành; công ty tự đổi chương trình khi chưa được khách đồng ý là vi phạm | …Mua ở cửa hàng khi đi tour xem… |
+| mục 12 | Chương 5, mục 45 | Đi tour theo đoàn mà bị đưa vào cửa hàng không có trong chương trình thì có quyền không mua, giữ hoá đơn và báo công ty lữ hành; công ty tự đổi chương trình khi chưa được khách đồng ý là vi phạm | …Mua ở cửa hàng khi đi tour xem… |
 | mục 12 | mục 4 | Dạy cha mẹ một câu từ chối nói được ngay: «Để tôi về bàn với con cháu đã» | …Phòng trước khi mua xem… |
 | mục 12 | mục 5 | Không để cha mẹ nộp tiền trước cho bất kỳ ai hứa «sinh lời», «tặng quà», «ưu đãi chỉ hôm nay»; đi hội thảo tặng quà thì không mang tiền, không ký gì | …và… |
 
@@ -1393,7 +1391,7 @@ Tổng cộng 1763 tham chiếu.
 | mục 12 | mục 20 | Công ty không đóng hay đóng thiếu bảo hiểm xã hội thì báo cơ quan bảo hiểm xã hội hoặc thanh tra lao động để công ty đóng bù; thời gian không được đóng bảo hiểm thất nghiệp vẫn tính trợ cấp thôi việc khi nghỉ | …Công ty không đóng bảo hiểm xã hội nói chung, xem… |
 | mục 13 | mục 12 | Công ty không đóng bảo hiểm tai nạn lao động cho bạn thì khi bị tai nạn, công ty phải tự trả khoản tiền bằng đúng chế độ bảo hiểm, cộng thêm khoản bồi thường của chính công ty | …iểm tai nạn lao động thì công ty tự trả cả phần của quỹ, xem… |
 | mục 14 | Chương 25, mục 1 | Người thân mất ở nhà hay ở ngoài, trước hết phân biệt chết bình thường hay bất thường; chết vì tai nạn, chết đột ngột, không rõ vì sao, hay sống một mình lâu mới phát hiện thì gọi công an ngay, đừng động vào thi thể và hiện trường | …Việc phải làm khi người nhà mất, xem… |
-| mục 15 | Chương 8, mục 40 | Cuộc gọi, buổi nói chuyện có thể dẫn tới tranh chấp thì ghi âm lại; giữ file gốc, ghi rõ ghi lúc nào, ở đâu, với ai, và không tung lên mạng | …ghi lại từ hôm nay (ghi âm, xem… |
+| mục 15 | Chương 8, mục 39 | Cuộc gọi, buổi nói chuyện có thể dẫn tới tranh chấp thì ghi âm lại; giữ file gốc, ghi rõ ghi lúc nào, ở đâu, với ai, và không tung lên mạng | …ghi lại từ hôm nay (ghi âm, xem… |
 | mục 15 | Chương 7, mục 2 | Bị nợ lương thì trong 6 tháng yêu cầu hoà giải viên lao động qua UBND xã hoặc Sở Nội vụ; hoà giải không xong thì kiện ra toà, người lao động đòi lương được miễn án phí | …bị nợ lương thì xem… |
 | mục 15 | Chương 1, mục 25 | Khi trầm cảm hoặc có ý nghĩ tự tử, gọi ngay cho người hỗ trợ; trong nhà không trữ sẵn thuốc ngủ và thuốc trừ sâu | …Thấy không chịu nổi nữa thì xem… |
 | mục 16 | Chương 7, mục 1 | Mất việc thì trong 3 tháng nộp hồ sơ hưởng trợ cấp thất nghiệp, nộp online được | …p thất nghiệp cần giấy tờ xác nhận đã chấm dứt hợp đồng, xem… |
@@ -1428,7 +1426,7 @@ Tổng cộng 1763 tham chiếu.
 | mục 8 | Chương 18, mục 1 | Khi tính chuyện có con, cộng trước các khoản Nhà nước hỗ trợ: giảm trừ thuế 6,2 triệu đồng mỗi tháng cho mỗi con, bảo hiểm y tế miễn phí đến 6 tuổi, miễn học phí trường công | …Trẻ dưới 6 tuổi có thẻ bảo hiểm y tế do Nhà nước đóng, xem… |
 | mục 9 | Chương 3, mục 17 | Khi nổi giận thì rời chỗ đó trước; coi việc người kia làm như trời đổ mưa, đừng coi là kẻ thù | …Cách xử lý cơn giận của chính mình xem… |
 | mục 11 | Chương 1, mục 10 | Đi ô tô cùng trẻ dưới 10 tuổi thì cho trẻ ngồi ghế an toàn ở hàng sau, không bế trên tay | …Vì sao đi ô tô phải dùng ghế cho trẻ xem… |
-| mục 11 | Chương 5, mục 22 | Chờ 24 giờ trước khi mua món đắt không cần gấp; mua online thì đọc chính sách đổi trả của sàn trước khi đặt | …Món lớn mua hay không xem… |
+| mục 11 | Chương 5, mục 21 | Chờ 24 giờ trước khi mua món đắt không cần gấp; mua online thì đọc chính sách đổi trả của sàn trước khi đặt | …Món lớn mua hay không xem… |
 | mục 11 | mục 1 | Cho trẻ dưới 1 tuổi nằm ngửa khi ngủ, trên mặt phẳng cứng, ngủ chung phòng nhưng không chung giường với bố mẹ, trên giường không để đồ mềm | …Trẻ ngủ thế nào, trên giường để gì xem… |
 | mục 12 | Chương 13, mục 43 | Trẻ dưới 1 tuổi bị hóc, không khóc ra tiếng: úp sấp vỗ lưng 5 cái, lật ngửa ấn ngực 5 cái, làm xen kẽ, không ép bụng | …Trẻ dưới 1 tuổi bị hóc xem… |
 | mục 12 | Chương 13, mục 26 | Có người bị hóc, không nói được: với người từ 1 tuổi trở lên, đứng sau lưng vỗ lưng 5 cái rồi ép bụng 5 cái; người gục xuống thì ép tim | …trẻ từ 1 tuổi xem… |
@@ -1448,18 +1446,17 @@ Tổng cộng 1763 tham chiếu.
 | Ở đâu | Tham chiếu | Trỏ tới mục | Ngữ cảnh |
 | --- | --- | --- | --- |
 | mục 1 | Chương 35, mục 7 | Ở bờ biển mà thấy động đất rung mạnh hoặc rung lâu, thấy nước biển rút đột ngột, nghe tiếng gầm từ ngoài biển thì đừng chờ cảnh báo, chạy ngay lên chỗ cao hoặc vào sâu trong đất liền | …Đi biển mà thấy động đất thì chạy thế nào, xem… |
-| mục 2 | Chương 32, mục 6 | Trước khi đi du học, lưu số tổng đài bảo hộ công dân (+84) 981 84 84 84 và số của Đại sứ quán Việt Nam ở nước đến; gửi gia đình một bản | …Du học thì xem thêm… |
 | mục 3 | mục 4 | Đi nước ngoài thì mua bảo hiểm du lịch có chi phí y tế và vận chuyển cấp cứu, đừng chỉ mua bảo hiểm trễ chuyến bay | …Mua bảo hiểm y tế khi đi nước ngoài, xem… |
-| mục 4 | Chương 5, mục 35 | Chỉ mua bảo hiểm cho những tổn thất mình không gánh nổi; tổn thất nhỏ thì để quỹ dự phòng lo | …Mua bảo hiểm cho tổn thất không gánh nổi, xem… |
+| mục 4 | Chương 5, mục 34 | Chỉ mua bảo hiểm cho những tổn thất mình không gánh nổi; tổn thất nhỏ thì để quỹ dự phòng lo | …Mua bảo hiểm cho tổn thất không gánh nổi, xem… |
 | mục 5 | Chương 31, mục 13 | Muốn đi xuất khẩu lao động thì chỉ đi qua doanh nghiệp có giấy phép đưa người lao động đi làm việc ở nước ngoài; tiền dịch vụ không quá 1 tháng lương cho mỗi 12 tháng làm việc, không nộp tiền môi giới | …Muốn đi làm việc ở nước ngoài đúng luật, xem… |
-| mục 5 | mục 2 | Trước khi ra nước ngoài, lưu số tổng đài bảo hộ công dân +84 981 84 84 84 và số đường dây nóng của Đại sứ quán Việt Nam ở nước đến; chép ra giấy và gửi gia đình một bản | …òng, chống mua bán người 111 hoặc tổng đài bảo hộ công dân ở… |
+| mục 5 | mục 2 | Trước khi ra nước ngoài, kể cả khi đi du học, lưu số tổng đài bảo hộ công dân +84 981 84 84 84 và số đường dây nóng của Đại sứ quán Việt Nam ở nước đến; chép ra giấy và gửi gia đình một bản | …òng, chống mua bán người 111 hoặc tổng đài bảo hộ công dân ở… |
 | mục 6 | Chương 14, mục 5 | Tài khoản thẻ bị trừ tiền lạ: khoá thẻ ngay qua ứng dụng hoặc tổng đài rồi mới gửi yêu cầu tra soát; thiệt hại phát sinh sau lúc bạn yêu cầu khoá do ngân hàng chịu | …Thẻ bị trừ tiền lạ khi ở nước ngoài, xem… |
 | mục 7 | Chương 14, mục 4 | Mất điện thoại thì làm theo thứ tự: khoá SIM, khoá máy từ xa, đổi mật khẩu, khoá thẻ và ứng dụng ngân hàng, khoá VNeID, báo công an | …Mất điện thoại, xem… |
-| mục 9 | Chương 32, mục 10 | Không mua bằng nước ngoài, không làm giả giấy tờ trong hồ sơ, và không trả tiền cho dịch vụ hứa «lo công nhận bằng» | …Hồ sơ du học, xem thêm… |
-| mục 10 | Chương 8, mục 28 | Qua cửa khẩu, sân bay, không xách hộ hành lý cho người lạ hay người mới quen; không nhận hộ bưu kiện không rõ người gửi, không rõ bên trong là gì | …Đây cùng loại rủi ro với việc xách hộ hành lý, xem… |
-| mục 11 | mục 2 | Trước khi ra nước ngoài, lưu số tổng đài bảo hộ công dân +84 981 84 84 84 và số đường dây nóng của Đại sứ quán Việt Nam ở nước đến; chép ra giấy và gửi gia đình một bản | …u thì báo cho tổng đài bảo hộ công dân hoặc Đại sứ quán, xem… |
+| mục 9 | Chương 32, mục 9 | Không mua bằng nước ngoài, không làm giả giấy tờ trong hồ sơ, và không trả tiền cho dịch vụ hứa «lo công nhận bằng» | …Hồ sơ du học, xem thêm… |
+| mục 10 | Chương 8, mục 27 | Qua cửa khẩu, sân bay, không xách hộ hành lý cho người lạ hay người mới quen; không nhận hộ bưu kiện không rõ người gửi, không rõ bên trong là gì | …Đây cùng loại rủi ro với việc xách hộ hành lý, xem… |
+| mục 11 | mục 2 | Trước khi ra nước ngoài, kể cả khi đi du học, lưu số tổng đài bảo hộ công dân +84 981 84 84 84 và số đường dây nóng của Đại sứ quán Việt Nam ở nước đến; chép ra giấy và gửi gia đình một bản | …u thì báo cho tổng đài bảo hộ công dân hoặc Đại sứ quán, xem… |
 | mục 11 | mục 7 | Chụp hộ chiếu, thị thực, căn cước, lưu ở hai nơi khác nhau; mất hộ chiếu ở nước ngoài thì báo công an sở tại, rồi trong 2 ngày làm việc nộp đơn báo mất cho Đại sứ quán | …Gửi kèm ảnh hộ chiếu như ở… |
-| mục 12 | Chương 8, mục 28 | Qua cửa khẩu, sân bay, không xách hộ hành lý cho người lạ hay người mới quen; không nhận hộ bưu kiện không rõ người gửi, không rõ bên trong là gì | …Không nhận mang hộ thuốc cho người lạ, xem… |
+| mục 12 | Chương 8, mục 27 | Qua cửa khẩu, sân bay, không xách hộ hành lý cho người lạ hay người mới quen; không nhận hộ bưu kiện không rõ người gửi, không rõ bên trong là gì | …Không nhận mang hộ thuốc cho người lạ, xem… |
 | mục 12 | mục 7 | Chụp hộ chiếu, thị thực, căn cước, lưu ở hai nơi khác nhau; mất hộ chiếu ở nước ngoài thì báo công an sở tại, rồi trong 2 ngày làm việc nộp đơn báo mất cho Đại sứ quán | …Chụp đơn thuốc và hộp thuốc lưu lại như ở… |
 
 ## 22-thu-gian
@@ -1473,7 +1470,7 @@ Tổng cộng 1763 tham chiếu.
 | mục 3 | Chương 9, mục 30 | Không giữ ma túy hộ người khác, và không cho bạn bè dùng ma túy ở nhà, phòng trọ hay phòng hát của mình | …hà, phòng trọ, phòng hát do mình thuê, và cầm hộ ma tuý, xem… |
 | mục 3 | mục 4 | Không ăn kẹo, không uống nước người lạ đưa, không nhận ống tinh dầu người khác đưa; ly nước đã rời khỏi tầm mắt thì gọi ly mới | …Đồ uống, kẹo người lạ đưa xem… |
 | mục 4 | Chương 2, mục 6 | Đừng chuyển sang thuốc lá điện tử hay thuốc lá nung nóng để cai thuốc: ở Việt Nam đã cấm dùng từ năm 2025, người dùng bị phạt 3 đến 5 triệu đồng | …Thuốc lá điện tử xem… |
-| mục 4 | Chương 8, mục 28 | Qua cửa khẩu, sân bay, không xách hộ hành lý cho người lạ hay người mới quen; không nhận hộ bưu kiện không rõ người gửi, không rõ bên trong là gì | …Xách hộ hành lý cho người lạ xem… |
+| mục 4 | Chương 8, mục 27 | Qua cửa khẩu, sân bay, không xách hộ hành lý cho người lạ hay người mới quen; không nhận hộ bưu kiện không rõ người gửi, không rõ bên trong là gì | …Xách hộ hành lý cho người lạ xem… |
 | mục 4 | mục 3 | Trong phòng karaoke, quán bar, homestay mà có người lấy ma tuý ra mời thì đứng dậy về ngay; người rủ, người tổ chức và người dùng đều bị xử | …Có người lấy ma tuý ra mời ngay tại bàn thì xem… |
 | mục 5 | Chương 3, mục 18 | Khi tâm trạng sa sút, làm trước mấy việc rẻ mà hiệu quả: vận động, ra chỗ có ánh sáng, ngủ đúng giờ, tìm người để nói, có ý nghĩ tự tử thì gọi người hỗ trợ | …Đây là phần nói kỹ hơn của… |
 | mục 5 | Chương 1, mục 25 | Khi trầm cảm hoặc có ý nghĩ tự tử, gọi ngay cho người hỗ trợ; trong nhà không trữ sẵn thuốc ngủ và thuốc trừ sâu | …Có ý nghĩ tự tử xem… |
@@ -1578,13 +1575,13 @@ Tổng cộng 1763 tham chiếu.
 | mục 2 | Chương 16, mục 2 | Đã có chẩn đoán xác định gút, viêm gan B mạn, phổi tắc nghẽn mạn tính, ung thư hay đái tháo đường có biến chứng: hỏi xem bạn có được khám thẳng ở bệnh viện cấp cơ bản và được cấp phiếu chuyển dùng một năm không | …anh mục của Bộ Y tế thì tự đến cũng được 100% mức hưởng, xem… |
 | mục 2 | Chương 16, mục 6 | Đăng ký nơi khám chữa bệnh ban đầu gần nhà, là nơi sẽ theo dõi bệnh mạn tính cho bạn; chuyển chỗ ở thì khai báo tạm trú để khám ở nơi mới vẫn được hưởng đủ bảo hiểm | …hì khám ở bệnh viện cấp cơ bản nơi đó vẫn được hưởng đủ, xem… |
 | mục 3 | Chương 16, mục 3 | Tái khám đúng khoảng cách bác sĩ hẹn, ghi kết quả mỗi lần vào cùng một cuốn sổ, mang kết quả cũ khi đi khám nơi khác | …Ghi chỉ số bệnh mạn tính vào một cuốn sổ xem… |
-| mục 4 | Chương 8, mục 35 | Bạn là người bị hại và muốn đòi bồi thường: đi qua tòa, hòa giải hoặc luật sư, đừng gặp riêng bên kia và đừng gắn «trả tiền» với «tôi không đưa lên báo, lên mạng» | …gắn chuyện «trả tiền» với lời dọa đưa lên báo, lên mạng, xem… |
+| mục 4 | Chương 8, mục 34 | Bạn là người bị hại và muốn đòi bồi thường: đi qua tòa, hòa giải hoặc luật sư, đừng gặp riêng bên kia và đừng gắn «trả tiền» với «tôi không đưa lên báo, lên mạng» | …gắn chuyện «trả tiền» với lời dọa đưa lên báo, lên mạng, xem… |
 | mục 5 | Chương 13, mục 3 | Đột nhiên méo miệng, một bên tay yếu, nói không rõ: gọi 115 ngay, đừng chờ, đừng tự lái xe đi | …Nguy kịch thì gọi 115, các dấu hiệu phải gọi ngay xem… |
 | mục 5 | Chương 13, mục 7 | Ngực đau như bị đè, tức, thắt quá 15 phút không đỡ, hoặc đau kèm vã mồ hôi lạnh, buồn nôn, khó thở: gọi 115, đừng cố chịu, đừng tự lái xe | …và… |
-| mục 6 | Chương 7, mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng | …Người chưa có bảo hiểm y tế xem… |
+| mục 6 | Chương 7, mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng; cả nhà mua cùng năm thì từ người thứ hai trở đi được giảm | …Người chưa có bảo hiểm y tế xem… |
 | mục 7 | Chương 33, mục 7 | Nhà có người khuyết tật thì nộp đơn ở UBND xã để xác định mức độ khuyết tật, rồi hỏi một lần cho đủ các chế độ đi kèm giấy xác nhận | …m ở Uỷ ban nhân dân xã để hưởng chế độ người khuyết tật, xem… |
 | mục 7 | Chương 9, mục 19 | Trước khi ra tay đánh người, tính trước cái giá: phạt tiền, bồi thường, và có thể đi tù | …chi phí chữa trị, thu nhập bị mất và tổn thất tinh thần, xem… |
-| mục 8 | Chương 8, mục 39 | Không đưa tiền, quà cho người đang xử lý vụ việc của mình: từ 2 triệu đồng là tội đưa hối lộ; bị ép đưa mà tự khai báo trước khi bị phát giác thì được coi là không có tội | …h là chuyện nặng hơn nhiều, có thể thành tội đưa hối lộ, xem… |
+| mục 8 | Chương 8, mục 38 | Không đưa tiền, quà cho người đang xử lý vụ việc của mình: từ 2 triệu đồng là tội đưa hối lộ; bị ép đưa mà tự khai báo trước khi bị phát giác thì được coi là không có tội | …h là chuyện nặng hơn nhiều, có thể thành tội đưa hối lộ, xem… |
 | mục 9 | Chương 2, mục 10 | Đánh răng kỹ, mỗi ngày làm sạch kẽ răng một lần; mất răng thì đi khám nha khoa | …Răng bị đau, sâu thì khám sớm, xem… |
 | mục 11 | Chương 16, mục 5 | Bệnh mạn tính đã ổn định: hỏi bác sĩ kê đơn dài ngày (tối đa 90 ngày với bệnh trong danh mục) và xin chuyển về trạm y tế nơi bạn đăng ký ban đầu để lĩnh thuốc | … đơn thuốc dài ngày hoặc chuyển về trạm y tế lĩnh thuốc, xem… |
 | mục 12 | mục 3 | Mỗi lần khám, chữa bệnh xong, tự giữ một bản bệnh án, kết quả xét nghiệm, phim chụp | …Ra viện thì giữ bảng kê cuối cùng chung với bệnh án, xem… |
@@ -1670,6 +1667,7 @@ Tổng cộng 1763 tham chiếu.
 | mục 4 | Chương 2, mục 19 | Uống ít hoặc không uống rượu bia | …và… |
 | mục 7 | Chương 13, mục 11 | Một bên chân đột nhiên sưng, căng, ấn đau: đi khám sớm; thêm khó thở đột ngột hoặc đau ngực thì gọi 115 ngay | …ột bên bắp chân sưng đau gợi ý huyết khối tĩnh mạch sâu, xem… |
 | mục 7 | Chương 1, mục 25 | Khi trầm cảm hoặc có ý nghĩ tự tử, gọi ngay cho người hỗ trợ; trong nhà không trữ sẵn thuốc ngủ và thuốc trừ sâu | …Có ý nghĩ làm hại bản thân thì xem thêm… |
+| mục 11 | Chương 7, mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng; cả nhà mua cùng năm thì từ người thứ hai trở đi được giảm | …người thứ hai trở đi đóng ít hơn, xem… |
 | mục 11 | Chương 18, mục 2 | Đóng bảo hiểm xã hội bắt buộc đủ 6 tháng trước khi sinh thì mẹ được nghỉ sinh 6 tháng (con thứ hai 7 tháng) hưởng bằng mức lương bình quân đóng bảo hiểm; bố được nghỉ 5 đến 14 ngày làm việc | …ội mà chồng đủ điều kiện thì chồng nhận trợ cấp một lần, xem… |
 | mục 13 | Chương 20, mục 13 | Theo dõi các dấu hiệu vàng da ở trẻ sơ sinh: vàng trong 24 giờ đầu, hoặc li bì khó đánh thức, bỏ bú thì đi cấp cứu ngay trong ngày; vàng ngày càng đậm, phân bạc màu thì đi khám sớm | …Vàng da sơ sinh không nằm trong gói này, xem… |
 | mục 13 | mục 14 | Con sơ sinh phải khám hay nằm viện khi chưa có thẻ bảo hiểm y tế: đưa giấy chứng sinh (bản gốc hoặc bản chụp) để được hưởng bảo hiểm y tế, không cần đợi làm xong khai sinh | …chẩn đoán và điều trị theo bảo hiểm y tế, xem… |
@@ -1741,8 +1739,8 @@ Tổng cộng 1763 tham chiếu.
 | mục 9 | mục 8 | Đau buồn hơn nửa năm vẫn đứng yên một chỗ, sống không nổi qua ngày, thì đi khám khoa tâm thần hoặc khoa tâm lý lâm sàng | …Vì vậy trước hết đối chiếu với… |
 | mục 9 | mục 4 | Người thân chết vì tự tử, tai nạn hay bị giết hại thì đừng cố gồng một mình; chủ động tìm người hỗ trợ chuyên môn | …Người mất thân nhân vì tự tử, tai nạn, bị giết hại ở… |
 | mục 9 | mục 8 | Đau buồn hơn nửa năm vẫn đứng yên một chỗ, sống không nổi qua ngày, thì đi khám khoa tâm thần hoặc khoa tâm lý lâm sàng | …Người đã mắc kẹt ở… |
-| mục 10 | Chương 5, mục 12 | Mua bảo hiểm y tế tự nguyện cho cả nhà theo hộ gia đình, đóng cùng năm để từ người thứ hai trở đi được giảm | …Thẻ bảo hiểm y tế đóng theo hộ gia đình xem… |
-| mục 10 | Chương 8, mục 24 | Tài sản có trước khi cưới thì giữ giấy tờ chứng minh; bố mẹ cho tiền mua nhà thì ghi rõ cho riêng con; thoả thuận tài sản vợ chồng phải công chứng trước khi đăng ký kết hôn | …Tài sản trước khi cưới và thoả thuận tài sản xem… |
+| mục 10 | Chương 7, mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng; cả nhà mua cùng năm thì từ người thứ hai trở đi được giảm | …Thẻ bảo hiểm y tế đóng theo hộ gia đình xem… |
+| mục 10 | Chương 10, mục 10 | Trước khi kết hôn, đọc quy tắc mặc định của luật về tài sản vợ chồng rồi hãy quyết định có lập thoả thuận tài sản công chứng hay không; giữ giấy tờ chứng minh tài sản có trước khi cưới | …Tài sản trước khi cưới và thoả thuận tài sản xem… |
 | mục 10 | Chương 10, mục 23 | Ly hôn khi có con chưa thành niên, ghi rõ bằng văn bản chuyện nuôi con và thăm con: ai trực tiếp nuôi, mỗi tháng cấp dưỡng bao nhiêu, gặp con lúc nào; ghi càng cụ thể, sau ly hôn càng ít phải ra toà | …Con ở với ai, tiền cấp dưỡng, quyền thăm con xem… |
 | mục 10 | Chương 2, mục 21 | Muốn bớt rượu bia thì trước hết đếm xem mỗi tuần uống bao nhiêu, rồi nói chuyện với bác sĩ vài phút | …Muốn bớt rượu xem… |
 | mục 11 | Chương 1, mục 25 | Khi trầm cảm hoặc có ý nghĩ tự tử, gọi ngay cho người hỗ trợ; trong nhà không trữ sẵn thuốc ngủ và thuốc trừ sâu | …Số điện thoại và giờ mở có thể đổi, xem lại… |
@@ -1816,7 +1814,7 @@ Tổng cộng 1763 tham chiếu.
 | mục 15 | Chương 6, mục 28 | Đừng bỏ tiền «chữa đồng tính», đừng đưa người nhà đi «chữa», đi cúng để «đổi» xu hướng tính dục | …Vì sao đừng đi «chữa» xem… |
 | mục 15 | mục 8 | Theo khuyến nghị phòng bệnh của Mỹ, cho con từ 12 đến 18 tuổi làm sàng lọc trầm cảm; câu hỏi tâm lý trong phiếu khám ở trường không phải là chẩn đoán | …Có thể đưa con đi khám tâm thần theo… |
 | mục 16 | mục 17 | Con khó bảo, bản thân hay không nhịn được mà đánh mắng con, thì đi một khoá lớp dạy cha mẹ cách làm cụ thể | …Học cách nào thì xem… |
-| mục 16 | Chương 8, mục 42 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …Người khác trong nhà đánh con, xem… |
+| mục 16 | Chương 8, mục 41 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …Người khác trong nhà đánh con, xem… |
 | mục 17 | mục 8 | Theo khuyến nghị phòng bệnh của Mỹ, cho con từ 12 đến 18 tuổi làm sàng lọc trầm cảm; câu hỏi tâm lý trong phiếu khám ở trường không phải là chẩn đoán | …ề cảm xúc nặng thì đưa đi khám tâm thần hoặc tâm lý nhi, xem… |
 | mục 18 | mục 14 | Con mê chơi game thì trước hết xem giấc ngủ, bài tập, thời gian ra ngoài có bị lấn mất không, đừng chỉ đếm số phút chơi | …Con mê game thì trước hết làm theo… |
 | mục 19 | Chương 13, mục 42 | Bị xâm hại tình dục: đến chỗ an toàn rồi gọi 113; trước khi được khám đừng tắm, đừng giặt quần áo, đừng dọn phòng; trong 72 giờ đến bệnh viện | …rước khi được khám, đừng tắm cho con, đừng giặt quần áo, xem… |
@@ -1844,10 +1842,10 @@ Tổng cộng 1763 tham chiếu.
 | mục 6 | mục 10 | Làm tự do thì tự đóng bảo hiểm xã hội tự nguyện và bảo hiểm y tế; nhưng làm thuê có lương, có người quản lý từ 1 tháng trở lên thì nơi làm việc phải đóng bảo hiểm xã hội bắt buộc, dù hợp đồng gọi tên gì | …Muốn tự đóng bảo hiểm xã hội tiếp sau khi xuất ngũ, xem… |
 | mục 8 | mục 3 | Đã có lệnh gọi khám sức khoẻ hay gọi nhập ngũ thì đi đúng hẹn; không đi có thể bị phạt đến 75 triệu đồng, tái phạm có thể bị phạt tù | …Mức phạt khi không đi theo lệnh gọi nghĩa vụ công an, xem… |
 | mục 9 | Chương 23, mục 8 | Trước khi bỏ tiền học lấy chứng chỉ, kiểm ba việc: chứng chỉ đó có thuộc hệ thống giáo dục quốc dân hoặc là chứng chỉ kỹ năng nghề quốc gia không, nơi cấp có thẩm quyền không, và có tra được trên cơ sở dữ liệu văn bằng không | …Chứng chỉ nghề, xem… |
-| mục 9 | Chương 32, mục 10 | Không mua bằng nước ngoài, không làm giả giấy tờ trong hồ sơ, và không trả tiền cho dịch vụ hứa «lo công nhận bằng» | …Bằng nước ngoài, xem… |
+| mục 9 | Chương 32, mục 9 | Không mua bằng nước ngoài, không làm giả giấy tờ trong hồ sơ, và không trả tiền cho dịch vụ hứa «lo công nhận bằng» | …Bằng nước ngoài, xem… |
 | mục 9 | mục 7 | Muốn vào khu vực nhà nước thì thi công chức: luật chỉ đòi đủ 18 tuổi, vòng 1 thi trắc nghiệm trên máy tính, người đã hoàn thành nghĩa vụ quân sự được cộng 2,5 điểm | …oại hình đào tạo nói ở trên là của tuyển dụng công chức, xem… |
-| mục 10 | Chương 5, mục 42 | Không có nơi làm việc đóng bảo hiểm xã hội thì tự đóng bảo hiểm xã hội tự nguyện, ưu tiên đóng đủ 15 năm; đóng mức thấp nhất thì hưởng lương hưu khoảng 6 đến 8 năm là gỡ lại số tiền đã đóng | …Đóng tự nguyện bao lâu thì gỡ lại tiền, xem… |
-| mục 10 | Chương 7, mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng | …Bảo hiểm y tế, xem… |
+| mục 10 | Chương 5, mục 41 | Không có nơi làm việc đóng bảo hiểm xã hội thì tự đóng bảo hiểm xã hội tự nguyện, ưu tiên đóng đủ 15 năm; đóng mức thấp nhất thì hưởng lương hưu khoảng 6 đến 8 năm là gỡ lại số tiền đã đóng | …Đóng tự nguyện bao lâu thì gỡ lại tiền, xem… |
+| mục 10 | Chương 7, mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng; cả nhà mua cùng năm thì từ người thứ hai trở đi được giảm | …Bảo hiểm y tế, xem… |
 | mục 10 | Chương 7, mục 17 | Bị gián đoạn đóng bảo hiểm xã hội thì đừng vội rút một lần: thời gian đã đóng được bảo lưu và cộng dồn | …Đóng ngắt quãng, xem… |
 | mục 11 | mục 10 | Làm tự do thì tự đóng bảo hiểm xã hội tự nguyện và bảo hiểm y tế; nhưng làm thuê có lương, có người quản lý từ 1 tháng trở lên thì nơi làm việc phải đóng bảo hiểm xã hội bắt buộc, dù hợp đồng gọi tên gì | …Nếu thực chất bạn làm thuê có người quản lý, xem… |
 | mục 13 | Chương 21, mục 5 | Lời mời ra nước ngoài làm «việc nhẹ lương cao», không cần bằng cấp, không hợp đồng, không qua doanh nghiệp có giấy phép thì từ chối; tự vượt biên không làm thủ tục là vi phạm pháp luật | …Lời mời việc lương cao ở nước ngoài, xem… |
@@ -1858,15 +1856,14 @@ Tổng cộng 1763 tham chiếu.
 
 | Ở đâu | Tham chiếu | Trỏ tới mục | Ngữ cảnh |
 | --- | --- | --- | --- |
-| mục 1 | mục 9 | Về nước cần dùng bằng thì nộp hồ sơ công nhận sớm trên Cổng Dịch vụ công quốc gia: thường 20 ngày làm việc, cần xác minh thì đến 30 ngày làm việc | …Thủ tục và thời gian xin công nhận khi về nước, xem… |
+| mục 1 | mục 8 | Về nước cần dùng bằng thì nộp hồ sơ công nhận sớm trên Cổng Dịch vụ công quốc gia: thường 20 ngày làm việc, cần xác minh thì đến 30 ngày làm việc | …Thủ tục và thời gian xin công nhận khi về nước, xem… |
 | mục 2 | mục 4 | Trước khi giảm xuống học bán thời gian, xin nghỉ học, bỏ học hay chuyển trường khi du học, hỏi trường xem còn được làm thêm không | … chừng thì thời hạn phải rời Mỹ khác với người học xong, xem… |
-| mục 3 | mục 13 | Du học Nhật: xin giấy phép hoạt động ngoài tư cách lưu trú trước khi đi làm thêm, và không làm quá 28 giờ mỗi tuần | …Du học Nhật, xem… |
-| mục 6 | Chương 21, mục 3 | Biết Đại sứ quán làm được gì khi bạn gặp nạn ở nước ngoài: thăm khi bị bắt, giúp tìm luật sư, cấp hộ chiếu; tiền vé về nước và viện phí thì họ chỉ tạm ứng, bạn phải trả lại | …Cơ quan đại diện làm được và không làm được việc gì, xem… |
-| mục 9 | mục 1 | Trước khi đóng học phí du học, kiểm trường và chương trình có đủ điều kiện để bằng được công nhận ở Việt Nam | …Trường hợp được miễn thủ tục công nhận, xem… |
-| mục 10 | mục 1 | Trước khi đóng học phí du học, kiểm trường và chương trình có đủ điều kiện để bằng được công nhận ở Việt Nam | …Bằng thật nhưng chương trình không đủ điều kiện ở… |
-| mục 11 | mục 2 | Du học Mỹ: quy định giới hạn thị thực F-1 tối đa bốn năm đã bị toà án huỷ ngày 16/11/2026, hiện vẫn là «học đến khi xong»; theo dõi xem chính phủ có kháng cáo không | …p» thành 30 ngày, và trang eCFR vẫn hiển thị câu chữ đó, xem… |
-| mục 12 | mục 3 | Du học Mỹ, Canada, Anh, Úc: kiểm giới hạn giờ làm thêm của từng nước, tính riêng trong kỳ học, kỳ nghỉ và theo loại việc | …Giới hạn giờ làm thêm khi học ở Canada, xem… |
-| mục 13 | mục 3 | Du học Mỹ, Canada, Anh, Úc: kiểm giới hạn giờ làm thêm của từng nước, tính riêng trong kỳ học, kỳ nghỉ và theo loại việc | …Giờ làm thêm ở Mỹ, Canada, Anh, Úc, xem… |
+| mục 3 | mục 12 | Du học Nhật: xin giấy phép hoạt động ngoài tư cách lưu trú trước khi đi làm thêm, và không làm quá 28 giờ mỗi tuần | …Du học Nhật, xem… |
+| mục 8 | mục 1 | Trước khi đóng học phí du học, kiểm trường và chương trình có đủ điều kiện để bằng được công nhận ở Việt Nam | …Trường hợp được miễn thủ tục công nhận, xem… |
+| mục 9 | mục 1 | Trước khi đóng học phí du học, kiểm trường và chương trình có đủ điều kiện để bằng được công nhận ở Việt Nam | …Bằng thật nhưng chương trình không đủ điều kiện ở… |
+| mục 10 | mục 2 | Du học Mỹ: quy định giới hạn thị thực F-1 tối đa bốn năm đã bị toà án huỷ ngày 16/11/2026, hiện vẫn là «học đến khi xong»; theo dõi xem chính phủ có kháng cáo không | …p» thành 30 ngày, và trang eCFR vẫn hiển thị câu chữ đó, xem… |
+| mục 11 | mục 3 | Du học Mỹ, Canada, Anh, Úc: kiểm giới hạn giờ làm thêm của từng nước, tính riêng trong kỳ học, kỳ nghỉ và theo loại việc | …Giới hạn giờ làm thêm khi học ở Canada, xem… |
+| mục 12 | mục 3 | Du học Mỹ, Canada, Anh, Úc: kiểm giới hạn giờ làm thêm của từng nước, tính riêng trong kỳ học, kỳ nghỉ và theo loại việc | …Giờ làm thêm ở Mỹ, Canada, Anh, Úc, xem… |
 
 ## 33-song-sau-khi-khuyet-tat
 
@@ -1883,7 +1880,7 @@ Tổng cộng 1763 tham chiếu.
 | mục 4 | mục 7 | Nhà có người khuyết tật thì nộp đơn ở UBND xã để xác định mức độ khuyết tật, rồi hỏi một lần cho đủ các chế độ đi kèm giấy xác nhận | …c hằng tháng hệ số 1,0, tức 540.000 đồng, xin ở UBND xã, xem… |
 | mục 5 | Chương 17, mục 7 | Nhà có người nằm liệt giường lâu ngày, coi loét do tì đè là kẻ thù số một: dùng đệm hơi chống loét chạy điện, trở mình định giờ, mỗi ngày xem một lượt các chỗ xương nhô | …u ngày thì phòng loét bằng đệm hơi và trở mình định giờ, xem… |
 | mục 6 | Chương 6, mục 10 | Đừng bỏ nhiều tiền mua thực phẩm chức năng, cao bổ, đồ bổ để "bồi bổ cơ thể" | …hực phẩm chức năng quảng cáo như thuốc là cùng một kiểu, xem… |
-| mục 6 | Chương 5, mục 28 | Mua online thì tin quy định của sàn và của luật, đừng tin lời người livestream và các «đánh giá tốt» | …Đã mua online mà muốn đòi tiền, xem… |
+| mục 6 | Chương 5, mục 27 | Mua online thì tin quy định của sàn và của luật, đừng tin lời người livestream và các «đánh giá tốt» | …Đã mua online mà muốn đòi tiền, xem… |
 | mục 7 | Chương 7, mục 8 | Người khuyết tật nặng hoặc đặc biệt nặng làm tờ khai xin trợ cấp xã hội hằng tháng, nộp online hoặc ở bất kỳ Bộ phận Một cửa nào | …Mức trợ cấp từng loại và cách nộp tờ khai, xem… |
 | mục 7 | mục 10 | Người khuyết tật nặng và đặc biệt nặng được miễn vé xe buýt, giảm vé tàu, xe khách, máy bay; người khuyết tật mang xe lăn, nạng lên xe công cộng không phải trả thêm tiền | …Miễn, giảm vé xe buýt, tàu, xe khách, máy bay, xem… |
 | mục 7 | mục 9 | Nuôi con từ 18 tuổi có giấy xác nhận khuyết tật, hoặc người thân mất từ 81% khả năng lao động: đăng ký người phụ thuộc để giảm thuế thu nhập cá nhân | … hằng tháng, nhưng giấy xác nhận vẫn dùng cho giảm thuế, xem… |
