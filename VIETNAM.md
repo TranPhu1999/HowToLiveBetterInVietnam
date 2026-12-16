@@ -15,6 +15,7 @@ File này ghi các quyết định khi chuyển cuốn sách sang bối cảnh V
 | 7 | Mục hạ từ A xuống B vì luật Việt Nam không nêu đích danh tình huống: giữ B | 2026-12-16. Ch10 mục 19, 22; Ch11 mục 18 |
 | 8 | Giấy xác nhận tình trạng hôn nhân: đăng ký kết hôn trong nước không cần nộp từ 09/01/2025, nhưng vẫn xin được (NĐ 07/2025, khoản 2 Điều 23 NĐ 123) | 2026-12-16. Sửa Ch8 mục 24 và Ch10 mục 13 |
 | 9 | Gộp mục trùng: Ch32 mục 6 → Ch21 mục 2; Ch5 mục 12 → Ch7 mục 9; Ch8 mục 24 → Ch10 mục 10, 11 | 2026-12-16. Dùng `node drafts/delete-entry.mjs`; map số gốc ở `drafts/maps/NN.json` có thêm khoá `merged` |
+| 10 | «Cập nhật gần đây» tính từ 2026-12-17 (`SINCE` trong tools/updates.mjs); các mục trước đó đều là bản dịch, không ghi là mới thêm | 2026-12-16. Trước đó updates.json ghi cả 771 mục là «mới thêm 2026-12-15». updates.mjs nay nhận nhãn tiếng Việt và bỏ số mục, neo trong «Chương N, mục M (…)» khi so. |
 
 ## Quyết định nhỏ (tự quyết, dễ đổi lại)
 

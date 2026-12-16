@@ -7,16 +7,16 @@
 **Cẩm nang sống ở Việt Nam (đang Việt hoá).** Bản này dựa trên [《高性价比人生指南》](https://github.com/eternity4719/HowToLiveBetter) của eternity4719 (giấy phép CC BY 4.0), đang được viết lại cho người sống ở Việt Nam: luật, thủ tục, số liệu và đường dây nóng của Việt Nam. Cả 35 chương đã có bản tiếng Việt. Quy ước xem [VIETNAM.md](VIETNAM.md).
 
 Sách nói cách sống lâu, bớt ốm, và khi gặp nạn thì cứu thế nào. Sách nói cách bớt tiêu tiền oan, và việc gì dễ làm bạn bị lừa hay dính kiện. Sách nói khi mất việc, hết tiền thì nhận được gì, mở quán, mở công ty, làm website cần thủ tục gì. Sách cũng nói chuyện yêu, cưới, sinh con, ra nước ngoài và học nghề. Phần luật, bảo hiểm y tế, bảo hiểm xã hội viết theo quy định hiện hành của Việt Nam.<br>
-790 lời khuyên, mỗi lời khuyên ghi rõ bỏ ra gì, đổi lại gì và bằng chứng chắc đến đâu. Nguồn chỉ lấy bài báo khoa học và văn bản chính thức. Một số ít vụ việc không có công bố chính thức thì dẫn bài báo gốc có tên phóng viên, kèm bản lưu trang web.
+771 lời khuyên, mỗi lời khuyên ghi rõ bỏ ra gì, đổi lại gì và bằng chứng chắc đến đâu. Nguồn chỉ lấy bài báo khoa học và văn bản chính thức. Một số ít vụ việc không có công bố chính thức thì dẫn bài báo gốc có tên phóng viên, kèm bản lưu trang web.
 
 Bạn không cần làm hết. Đây là danh sách để chọn, không phải danh sách việc phải làm. Chọn được một hai mục là đủ. Chính người viết cũng chưa làm được phần lớn các mục này.
 
 Nội dung có thể đã cũ, cũng có thể có chỗ sai. Nhiều chính sách mỗi địa phương làm một kiểu. Khi thật sự đi làm thủ tục, đi khám hay ra toà, hãy lấy lời của cơ quan địa phương, bác sĩ và luật sư làm chuẩn. Thấy chỗ sai, mời bạn [mở issue](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/issues).
 
 [![Tra cứu trực tuyến](https://img.shields.io/badge/Tra%20c%E1%BB%A9u%20tr%E1%BB%B1c%20tuy%E1%BA%BFn-b%E1%BA%A5m%20v%C3%A0o%20%C4%91%C3%A2y-3451b2?style=flat-square)](https://meotomo.com/howtolivebetterinvietnam/)
-[![Số mục](https://img.shields.io/badge/S%E1%BB%91%20m%E1%BB%A5c-790%20m%E1%BB%A5c-18794e?style=flat-square)](#mục-lục)
-[![Mức bằng chứng](https://img.shields.io/badge/M%E1%BB%A9c%20b%E1%BA%B1ng%20ch%E1%BB%A9ng-A%20499%20%C2%B7%20B%20237%20%C2%B7%20C%2054-915930?style=flat-square)](#mức-bằng-chứng)
-[![Tài liệu gốc](https://img.shields.io/badge/T%C3%A0i%20li%E1%BB%87u%20g%E1%BB%91c-2638%20link-565a5f?style=flat-square)](docs/kiem-chung/)
+[![Số mục](https://img.shields.io/badge/S%E1%BB%91%20m%E1%BB%A5c-771%20m%E1%BB%A5c-18794e?style=flat-square)](#mục-lục)
+[![Mức bằng chứng](https://img.shields.io/badge/M%E1%BB%A9c%20b%E1%BA%B1ng%20ch%E1%BB%A9ng-A%20448%20%C2%B7%20B%20258%20%C2%B7%20C%2065-915930?style=flat-square)](#mức-bằng-chứng)
+[![Tài liệu gốc](https://img.shields.io/badge/T%C3%A0i%20li%E1%BB%87u%20g%E1%BB%91c-2593%20link-565a5f?style=flat-square)](docs/kiem-chung/)
 [![Giấy phép](https://img.shields.io/badge/Gi%E1%BA%A5y%20ph%C3%A9p-CC%20BY%204.0-565a5f?style=flat-square)](#giấy-phép)
 [![Claude Code hỗ trợ viết](https://img.shields.io/badge/Claude%20Code-h%E1%BB%97%20tr%E1%BB%A3%20vi%E1%BA%BFt-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.com/claude-code)
 
@@ -104,8 +104,8 @@ Skill cho trợ lý AI chạy được trên Claude Code và Codex. Cài xong, b
 - **Muốn nhớ lâu, vài ngày ôn lại một lần**: tải [bộ thẻ Anki](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.apkg), mở bằng Anki là nhập được. Mỗi mục là một thẻ, chia thành bộ con theo chương. Mặt trước là lời khuyên, mặt sau là phần «Nói dễ hiểu», chi phí và mức bằng chứng. Bạn có thể chỉ học vài chương, hoặc lọc theo nhãn. Sau này tải lại và nhập lần nữa thì nội dung thẻ được cập nhật, lịch sử ôn tập vẫn còn.
 - **Bốn bản tải về này tự tạo lại mỗi lần sách được sửa**, đường link tải không đổi. Bản đã gửi cho người khác thì không tự cập nhật, nên lấy bản trực tuyến làm chuẩn.
 - **Không hiểu dãy số**: mỗi mục có một dòng «Nói dễ hiểu». Dòng này dịch cách viết của nghiên cứu ở cột «Lợi ích» thành lời thường, kiểu «nguy cơ tử vong thấp hơn khoảng 12%» hay «bị phạt bao nhiêu tiền». Dòng này chỉ dùng điều đã có ở cột «Lợi ích», không thêm số mới. Chỉ đọc dòng này cũng đủ để quyết định. Cột «Lợi ích» giữ nguyên mọi con số, muốn tự đối chiếu thì xem cột đó.
-- **Chỉ muốn xem kết luận chắc nhất**: trên trang tra cứu, chọn mức bằng chứng A, chỉ còn 499 mục có con số cụ thể, lấy từ phân tích gộp hoặc thử nghiệm lớn.
-- **Chỉ muốn xem việc đáng làm nhất**: chọn hiệu quả/chi phí «rất cao» sẽ được 123 mục. Đó là những mục không tốn tiền, tiện tay làm, không cần kiên trì, mà lợi ích ở mức lớn nhất. Chọn thêm một mục «Đổi lại được gì» thì có danh sách ưu tiên cho thước đo đó.
+- **Chỉ muốn xem kết luận chắc nhất**: trên trang tra cứu, chọn mức bằng chứng A, chỉ còn 448 mục có con số cụ thể, lấy từ phân tích gộp hoặc thử nghiệm lớn.
+- **Chỉ muốn xem việc đáng làm nhất**: chọn hiệu quả/chi phí «rất cao» sẽ được 116 mục. Đó là những mục không tốn tiền, tiện tay làm, không cần kiên trì, mà lợi ích ở mức lớn nhất. Chọn thêm một mục «Đổi lại được gì» thì có danh sách ưu tiên cho thước đo đó.
 - **Đừng lo khi tên chương bắt đầu bằng «Đừng»**: tên chương nói điều chương đó muốn tránh (đừng chết sớm, đừng phí thời gian). Tên chương không có nghĩa mọi mục bên dưới đều bảo bạn đừng làm gì. Việc thật sự phải làm nằm ở tiêu đề từng mục, luôn bắt đầu bằng động từ, tự nói rõ là «làm gì» hay «đừng làm gì». Một chương có cả hai loại. Chương 4 vừa có «Đổi câu "tôi định làm việc này" thành "mấy giờ, ở đâu, gặp tình huống gì thì làm gì"», vừa có «Không bật tivi và đọc tin cuộn liên tục». Hãy đọc theo tiêu đề mục, đừng suy từ giọng của tên chương.
 
 Mỗi lời khuyên trông như thế này (Chương 5, mục 4, chép nguyên văn):
@@ -176,7 +176,7 @@ Mỗi lời khuyên đều ghi mức bằng chứng:
 | B | Có nghiên cứu ủng hộ nhưng không nói được một con số chắc chắn; hoặc chỉ dựa vào mẫu nhỏ, một nghiên cứu đơn lẻ |
 | C | Kinh nghiệm của người viết, hoặc cách làm được thừa nhận rộng rãi, không có tài liệu nghiên cứu trực tiếp |
 
-Cả cuốn có 790 mục, trong đó mức A 499 mục, mức B 237 mục, mức C 54 mục. Có 91 mục ghi tranh cãi, 0 chỗ ghi «cần kiểm». Mục mức A hoặc B có tranh cãi thì ghi «Tranh cãi» và nêu bằng chứng phía ngược lại. Nguồn chỉ lấy tài liệu gốc: bài báo khoa học kèm DOI hoặc link PubMed, báo cáo của cơ quan chính thức như WHO, CDC, Cục Thống kê, văn bản luật trên cổng thông tin chính thức. Không dẫn bài thuật lại. Với vụ việc không có công bố chính thức, một số ít mục dẫn bài báo gốc có tên phóng viên. Bài đó chỉ dùng để chứng minh «đã có chuyện như vậy xảy ra». Cột Nguồn kèm bản lưu trang web, cột Ghi chú ghi rõ «chỉ có báo chí đưa tin». Con số chưa chắc thì ghi «cần kiểm».
+Cả cuốn có 771 mục, trong đó mức A 448 mục, mức B 258 mục, mức C 65 mục. Có 92 mục ghi tranh cãi, 1 chỗ ghi «cần kiểm». Mục mức A hoặc B có tranh cãi thì ghi «Tranh cãi» và nêu bằng chứng phía ngược lại. Nguồn chỉ lấy tài liệu gốc: bài báo khoa học kèm DOI hoặc link PubMed, báo cáo của cơ quan chính thức như WHO, CDC, Cục Thống kê, văn bản luật trên cổng thông tin chính thức. Không dẫn bài thuật lại. Với vụ việc không có công bố chính thức, một số ít mục dẫn bài báo gốc có tên phóng viên. Bài đó chỉ dùng để chứng minh «đã có chuyện như vậy xảy ra». Cột Nguồn kèm bản lưu trang web, cột Ghi chú ghi rõ «chỉ có báo chí đưa tin». Con số chưa chắc thì ghi «cần kiểm».
 
 Mức A chỉ nói «có con số cụ thể, nguồn kiểm được», không nói con số đó chắc chắn là quan hệ nhân quả. Trong mức A có thử nghiệm chia nhóm ngẫu nhiên, cũng có nghiên cứu chỉ theo dõi và ghi lại, không chia nhóm. Loại sau không tách được là việc đó có tác dụng, hay người làm việc đó vốn đã khoẻ hơn. Muốn biết là loại nào thì xem cột Lợi ích. Ghi «chia nhóm ngẫu nhiên» là loại trước, ghi «chỉ theo dõi, không chia nhóm» là loại sau. Với mục về luật và chính sách, mức A nghĩa là đã dẫn được nguyên văn điều luật hoặc văn bản chính thức.
 
@@ -194,7 +194,7 @@ Mức bằng chứng chỉ trả lời «con số này có tin được không»
 
 Mức thấp nhất của ba loại chi phí là «không tốn tiền, tiện tay làm, không cần kiên trì». «Tiện tay làm» nghĩa là mỗi lần chỉ mất vài phút, hoặc làm luôn khi đang làm việc khác.
 
-Cả cuốn có 790 mục: hiệu quả/chi phí rất cao 123 mục (16%), cao 349 mục (44%), bình thường 318 mục (40%). Mức giữa có nhiều mục là cố ý. Độ lớn lợi ích bên dưới chỉ chia ba bậc lớn, vừa, nhỏ, chia nhỏ hơn nữa chỉ là làm ra vẻ chính xác.
+Cả cuốn có 771 mục: hiệu quả/chi phí rất cao 116 mục (15%), cao 340 mục (44%), bình thường 315 mục (41%). Mức giữa có nhiều mục là cố ý. Độ lớn lợi ích bên dưới chỉ chia ba bậc lớn, vừa, nhỏ, chia nhỏ hơn nữa chỉ là làm ra vẻ chính xác.
 
 **Mức này là đánh giá của người viết, không phải bằng chứng.** Theo chuẩn của sách, bản thân nó chỉ tính là mức C. Nó và mức bằng chứng là hai chuyện khác nhau, không cái nào ảnh hưởng cái nào. Một mục có thể có bằng chứng mức A mà hiệu quả/chi phí chỉ bình thường. Ví dụ vắc xin zona có thử nghiệm giai đoạn 3 cho hiệu lực 97.2%, nhưng hai mũi khoảng 7,4 triệu đồng, và zona hiếm khi gây tử vong. Một mục cũng có thể chỉ có bằng chứng mức C mà hiệu quả/chi phí rất cao, như đặt mật khẩu khoá màn hình điện thoại và mã PIN cho SIM. «Bình thường» không có nghĩa là không nên làm. Mọi mục trong sách đều là việc nên làm, chỉ là ở mức này bạn phải tự cân nhắc khoản chi đó có đáng không.
 

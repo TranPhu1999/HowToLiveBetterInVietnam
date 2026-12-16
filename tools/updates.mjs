@@ -19,7 +19,7 @@ import { spawnSync } from 'node:child_process';
 import { ROOT } from './lib/book.mjs';
 
 const CHECK = process.argv.includes('--check');
-const SINCE = '2026-10-01';
+const SINCE = '2026-12-17'; // 越南语版译完的日子；之前的条目全是翻译，不算新增
 const OUT = 'updates.json';
 const FIELDS = ['标题', '成本', '说人话', '收益', '证据等级', '备注'];
 
@@ -32,9 +32,15 @@ const git = (args, input) => {
 
 // ---------- 解析 ----------
 // 引用里的条号和锚点会随顺延和补锚点变，抹掉再比
-const norm = s => s.replace(/\s+/g, '')
+// 越南语版的引用写成「Chương N, mục M (锚点)」，同样抹掉条号和括号里的锚点
+const norm = s => s
+  .replace(/\b(Chương|[Mm]ục)\s+\d+/g, '$1 #')
+  .replace(/([Mm]ục #)\s*\([^()]{1,80}\)/g, '$1')
+  .replace(/\s+/g, '')
   .replace(/第\d+(节|条)/g, '第#$1')
   .replace(/(第#条)（[^（）]{1,30}）/g, '$1');
+// 越南语栏名对到内部键名，updates.json 的格式不变
+const VI_FIELD = { 'Chi phí': '成本', 'Nói dễ hiểu': '说人话', 'Lợi ích': '收益', 'Mức bằng chứng': '证据等级', 'Ghi chú': '备注' };
 
 function parse(text) {
   const out = [];
@@ -48,6 +54,7 @@ function parse(text) {
     }
     if (!e) continue;
     if ((m = /^- (成本|说人话|收益|证据等级|备注)：(.*)$/.exec(line))) e.f[m[1]] = m[2].trim();
+    else if ((m = /^- (Chi phí|Nói dễ hiểu|Lợi ích|Mức bằng chứng|Ghi chú):\s*(.*)$/.exec(line))) e.f[VI_FIELD[m[1]]] = m[2].trim();
   }
   for (const x of out) x.n = Object.fromEntries(FIELDS.map(k => [k, norm(x.f[k] ?? '')]));
   return out;

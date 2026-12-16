@@ -18,7 +18,7 @@ mục đích, ví dụ «xem mục 16 (giấy vay và bảo lãnh)». Trong mệ
 bạn», «không được») không tính. `--check` coi tham chiếu không có neo là lỗi. Tham chiếu
 theo khoảng («mục 11 đến 14») được miễn neo.
 
-Tổng cộng 1760 tham chiếu.
+Tổng cộng 2028 tham chiếu.
 
 ## 01-dung-chet-som
 
@@ -95,6 +95,7 @@ Tổng cộng 1760 tham chiếu.
 | mục 20 | Chương 27, mục 18 | Mang thai thì tiêm một mũi vắc xin cúm bất hoạt (loại tiêm), giai đoạn nào của thai kỳ cũng tiêm được; không dùng vắc xin cúm xịt mũi | …Phụ nữ mang thai xem… |
 | mục 20 | Chương 16, mục 12 | Bị phổi tắc nghẽn mạn tính (COPD) thì mỗi lần tái khám, nhờ bác sĩ hoặc dược sĩ xem bạn dùng bình hít một lượt; đã nằm viện vì đợt cấp thì sau khi ra viện đi tập phục hồi chức năng hô hấp | …Người bệnh phổi tắc nghẽn mạn tính xem… |
 | mục 23 | mục 46 | Từ 45 tuổi, ai có cha mẹ, anh chị em ruột bị ung thư dạ dày, nhiễm vi khuẩn HP hoặc đã bị viêm teo dạ dày thì hỏi bác sĩ về nội soi dạ dày định kỳ | …người từ 45 tuổi thuộc nhóm nguy cơ cao xem… |
+| mục 25 | Chương 29, mục 11 | Muốn có người nghe mình nói thì gọi đường dây Ngày Mai; nguy hiểm trước mắt gọi 115; trẻ em và người lo cho trẻ gọi 111; cần khám thì đến khoa tâm thần hoặc khoa tâm lý lâm sàng | …Danh sách đường dây hỗ trợ và nơi khám xem… |
 | mục 25 | mục 32 | Khi ý nghĩ tự tử vừa xuất hiện, nói ngay với một người bên cạnh và đừng ở một mình trong mấy chục phút đó | …i gian này và kết cục lâu dài sau lần tự tử không thành, xem… |
 | mục 25 | mục 33 | Đừng coi việc được cứu sống là đường lui: sau khi uống thuốc diệt cỏ hay ngộ độc khí CO, cấp cứu có thể giữ được mạng nhưng không giữ được phổi và não | …Hậu quả để lại sau khi được cứu sống, xem… |
 | mục 26 | Chương 13, mục 12 | Chảy máu nhiều thì lấy tay ấn chặt vào vết thương; chảy ở tay chân mà ấn không cầm được thì buộc garô; đồng thời gọi 115 | …Cách dùng garô xem… |
@@ -793,6 +794,7 @@ Tổng cộng 1760 tham chiếu.
 | mục 24 | Chương 10, mục 13 | Đăng ký kết hôn chỉ cần một tờ khai và giấy tờ tùy thân, hai người cùng có mặt ở Uỷ ban nhân dân xã, không mất lệ phí, thường nhận giấy ngay trong ngày | …Đăng ký kết hôn xem… |
 | mục 25 | mục 21 | Mua online bị lừa, mua đồ cũ bị lừa: báo sàn trước, báo công an sau; mua của người kinh doanh dưới 100 triệu đồng thì kiện theo thủ tục rút gọn | …Thủ tục kiện xem… |
 | mục 26 | Chương 9, mục 16 | Không cho thuê, cầm cố hay đưa thẻ căn cước, tài khoản VNeID cho người khác dùng, và không dùng thẻ của người khác để làm thủ tục | …Thẻ căn cước xem… |
+| mục 26 | Chương 12, mục 4 | Không đứng tên góp vốn, làm chủ công ty hộ người khác; cũng không nhờ người khác đứng tên phần vốn của mình | …Đứng tên phần vốn hộ người khác xem… |
 | mục 26 | mục 43 | Người quen nhờ bạn «quét mặt giúp», «làm chứng cho khoản vay» hay đọc mã OTP thì đừng nhận lời: đó là vay «AB», người vay là bạn chứ không phải người bảo lãnh | …Bị nhờ vay hộ xem… |
 | mục 27 | Chương 9, mục 30 | Không giữ ma túy hộ người khác, và không cho bạn bè dùng ma túy ở nhà, phòng trọ hay phòng hát của mình | …Giữ ma tuý hộ người khác xem… |
 | mục 27 | Chương 21, mục 12 | Mang thuốc ra nước ngoài thì kiểm quy định của nước đến trước: thuốc cảm, thuốc ho có pseudoephedrin hay codein, thuốc ngủ, thuốc an thần, thuốc giảm đau mạnh thì mang nguyên hộp, kèm đơn hoặc giấy bác sĩ, chỉ mang đủ dùng cho mình | …Mang thuốc ra nước ngoài xem… |
@@ -829,6 +831,7 @@ Tổng cộng 1760 tham chiếu.
 | mục 42 | Chương 9, mục 15 | Đòi nợ thì không giữ người, không nhốt người, không kéo đến nhà con nợ ở lì không đi; không thuê dịch vụ đòi nợ | …Chủ nợ kéo đến nhà, dọa nạt thì báo công an, xem… |
 | mục 42 | Chương 1, mục 37 | Khi cờ bạc đến mức vay tiền để gỡ, tâm trạng buồn chán kéo dài: nói ngay với người thân, gọi hỗ trợ, rồi giao thẻ ngân hàng và mật khẩu thanh toán cho người nhà giữ | …để gỡ thì giúp họ giao thẻ ngân hàng cho người khác giữ, xem… |
 | mục 42 | Chương 9, mục 13 | Chơi bài, đánh cờ với người quen thì không ăn tiền; không làm cái, không thu tiền xâu, không cá cược qua mạng | …Bản thân cờ bạc có thể bị xử, xem… |
+| mục 42 | Chương 10, mục 12 | Khi vợ hoặc chồng tự vay khoản nợ lớn không vì nhu cầu gia đình, đừng ký tên hay nhắn tin nhận trả thay: khoản đó không tự động thành nợ chung | …Quy tắc chung khi vợ hoặc chồng tự vay nợ xem… |
 | mục 42 | mục 17 | Cho vay thì viết giấy vay nợ ghi rõ ai vay, bao nhiêu, lãi bao nhiêu, bao giờ trả, và chuyển khoản; ký bảo lãnh cho người khác thì phải biết đến hạn họ không trả là bạn trả thay | …y chung hoặc ký bảo lãnh thì vẫn phải trả theo hợp đồng, xem… |
 | mục 43 | Chương 9, mục 6 | Ai rủ bạn «làm đẹp hồ sơ» để vay ngân hàng, như làm giả sao kê lương, hợp đồng lao động, rồi chia phần trăm theo số tiền vay, thì từ chối | …và… |
 | mục 43 | mục 17 | Cho vay thì viết giấy vay nợ ghi rõ ai vay, bao nhiêu, lãi bao nhiêu, bao giờ trả, và chuyển khoản; ký bảo lãnh cho người khác thì phải biết đến hạn họ không trả là bạn trả thay | …Muốn bảo lãnh thì ký đúng hợp đồng bảo lãnh, xem… |
@@ -887,6 +890,7 @@ Tổng cộng 1760 tham chiếu.
 | mục 23 | Chương 8, mục 30 | Sau khi quan hệ hoặc chat khỏa thân, người kia dọa báo công an, tung ảnh, báo cơ quan bạn để đòi tiền: không chuyển đồng nào, không xoá tin nhắn nào, báo công an ngay | …công an hay báo gia đình để đòi tiền sau khi quan hệ thì xem… |
 | mục 26 | Chương 8, mục 10 | Bị tấn công không tránh được thì có thể chống trả, nhưng chỉ đánh trả người đang ra tay, và họ dừng thì bạn dừng | …Cách chống trả trong giới hạn xem… |
 | mục 26 | Chương 8, mục 44 | Lắp khóa cửa chính, khóa cửa sổ và một đèn cảm biến ngoài cửa, ra ngoài thì khóa thật: chống trộm vào nhà dựa vào mấy thứ này, chỉ lắp chuông báo động thì không thấy tác dụng | …Giữ nhà khỏi trộm xem… |
+| mục 29 | Chương 23, mục 22 | Không mua bằng, chứng chỉ giả, không nhờ người thi hộ để được tuyển dụng, lên bậc hay bổ nhiệm: bị phát hiện bao nhiêu năm sau vẫn bị xử, có thể bị buộc thôi việc và phạt tù | …Mua bằng giả hay nhờ thi hộ để được tuyển dụng xem… |
 
 ## 10-yeu-va-cuoi
 
@@ -920,6 +924,7 @@ Tổng cộng 1760 tham chiếu.
 | mục 10 | mục 11 | Khi cha mẹ cho tiền hoặc cho đất để con mua nhà, làm rõ bằng giấy tờ ngay lúc giao là cho riêng, cho chung hay cho vay | …là của riêng thì khi tranh chấp bị coi là tài sản chung, xem… |
 | mục 11 | mục 12 | Khi vợ hoặc chồng tự vay khoản nợ lớn không vì nhu cầu gia đình, đừng ký tên hay nhắn tin nhận trả thay: khoản đó không tự động thành nợ chung | …Khoản vay một bên tự ký xem… |
 | mục 12 | Chương 8, mục 17 | Cho vay thì viết giấy vay nợ ghi rõ ai vay, bao nhiêu, lãi bao nhiêu, bao giờ trả, và chuyển khoản; ký bảo lãnh cho người khác thì phải biết đến hạn họ không trả là bạn trả thay | …Quy tắc chung về giấy vay nợ và bảo lãnh xem… |
+| mục 12 | Chương 8, mục 42 | Người nhà cờ bạc mắc nợ thì đừng vội trả thay: nợ do vợ hoặc chồng vi phạm pháp luật mà có là nợ riêng của người đó | …Nợ cờ bạc của người nhà xem… |
 | mục 12 | mục 11 | Khi cha mẹ cho tiền hoặc cho đất để con mua nhà, làm rõ bằng giấy tờ ngay lúc giao là cho riêng, cho chung hay cho vay | …Vì vậy nên làm rõ ngay từ lúc giao như… |
 | mục 13 | Chương 8, mục 24 | Trước khi cưới, xem giấy xác nhận tình trạng hôn nhân của người kia; người hứa cưới mà liên tục vay tiền, đòi chuyển tiền thì dừng lại | …bạn vẫn nên tự xem giấy tờ của người kia trước khi cưới, xem… |
 | mục 13 | mục 21 | Đã làm đám cưới cũng phải đăng ký kết hôn: chưa đăng ký thì luật không coi là vợ chồng, một người mất thì người kia không được thừa kế với tư cách vợ hoặc chồng | …đám cưới mà chưa đăng ký thì luật không coi là vợ chồng, xem… |
@@ -1954,3 +1959,311 @@ Tổng cộng 1760 tham chiếu.
 | mục 10 | Chương 6, mục 36 | Đừng bỏ nhiều tiền tích trữ đồ «ngày tận thế» (đèn pin đắt tiền, ba lô chiến thuật, bộ đồ cứu sinh trọn gói, thực phẩm dự trữ dài hạn) để phòng thảm hoạ lớn; chuẩn bị một túi đồ khẩn cấp gồm nước, đồ ăn khô, thuốc, đèn pin cho vài ngày là đủ | …Trữ đồ ăn, nước uống, thuốc bao nhiêu, xem… |
 | mục 10 | mục 5 | Mất điện sau bão, lũ thì đừng chạy máy phát điện trong nhà, trong ga ra, trong ki-ốt; đặt máy ở ngoài trời, xa cửa ra vào và cửa sổ ít nhất 6 m; đừng đốt than, đốt bếp ga để sưởi trong phòng kín, đừng nổ máy ô tô trong ga ra để sưởi | …Sau bão mất điện, dùng máy phát điện thế nào, xem… |
 | mục 10 | mục 3 | Ở vùng núi, mưa lớn kéo dài hoặc có tin cảnh báo lũ quét, sạt lở thì rời nhà sát suối, chân dốc, lên chỗ cao theo hướng dẫn của chính quyền, kể cả ban đêm; thấy nước suối đục, nghe tiếng động lạ trong núi thì chạy lên cao ngay; đã đi rồi thì đừng quay lại lấy đồ; đi chơi núi thì không cắm trại ven suối | …Ở vùng núi sau bão, xem… |
+
+## docs/bi-cho-nghi-viec-lam-gi-truoc
+
+| Ở đâu | Tham chiếu | Trỏ tới mục | Ngữ cảnh |
+| --- | --- | --- | --- |
+| Bị cho nghỉ việc thì làm gì tr | Chương 7, mục 2 | Bị nợ lương thì trong 6 tháng yêu cầu hoà giải viên lao động qua UBND xã hoặc Sở Nội vụ; hoà giải không xong thì kiện ra toà, người lao động đòi lương được miễn án phí | …Chỉ bị nợ lương mà vẫn đang làm thì đọc thẳng… |
+| Ngay hôm đó: trước khi ký giấy | Chương 19, mục 7 | Bị công ty ép nghỉ thì đừng ký ngay đơn tự xin nghỉ hay biên bản thoả thuận nghỉ việc; tự muốn nghỉ thì báo trước bằng văn bản đủ 45 ngày, 30 ngày hoặc 3 ngày làm việc | …Xem… |
+| Ngay hôm đó: trước khi ký giấy | Chương 19, mục 7 | Bị công ty ép nghỉ thì đừng ký ngay đơn tự xin nghỉ hay biên bản thoả thuận nghỉ việc; tự muốn nghỉ thì báo trước bằng văn bản đủ 45 ngày, 30 ngày hoặc 3 ngày làm việc | …Xem… |
+| Ngay hôm đó: trước khi ký giấy | Chương 8, mục 39 | Cuộc gọi, buổi nói chuyện có thể dẫn tới tranh chấp thì ghi âm lại; giữ file gốc, ghi rõ ghi lúc nào, ở đâu, với ai, và không tung lên mạng | …Xem… |
+| Ngay hôm đó: trước khi ký giấy | Chương 19, mục 8 | Trước khi nghỉ việc, lưu lại hợp đồng, bảng kê trả lương, bảng chấm công, quá trình đóng bảo hiểm và tin nhắn công việc | …Xem… |
+| Ngay hôm đó: trước khi ký giấy | Chương 11, mục 7 | Nghỉ việc không mang theo mã nguồn, danh sách khách hàng hay tài liệu kỹ thuật; không tải lên đám mây cá nhân và không dùng lại ở công ty mới | …Xem… |
+| Ngay hôm đó: trước khi ký giấy | Chương 11, mục 6 | Nghỉ việc thì bàn giao sạch tài khoản và quyền truy cập; không xoá dữ liệu, không cài cửa hậu, không đổi mật khẩu khoá hệ thống, kể cả khi công ty nợ lương | …Xem… |
+| Từ hôm đó đến vài ngày sau: tí | Chương 19, mục 4 | Bị cho thôi việc vì tái cơ cấu, lý do kinh tế thì đòi trợ cấp mất việc làm, ít nhất 2 tháng lương; nghỉ vì lý do khác thì xem mình có năm nào chưa đóng bảo hiểm thất nghiệp để tính trợ cấp thôi việc | …Xem… |
+| Từ hôm đó đến vài ngày sau: tí | Chương 19, mục 4 | Bị cho thôi việc vì tái cơ cấu, lý do kinh tế thì đòi trợ cấp mất việc làm, ít nhất 2 tháng lương; nghỉ vì lý do khác thì xem mình có năm nào chưa đóng bảo hiểm thất nghiệp để tính trợ cấp thôi việc | …Xem… |
+| Từ hôm đó đến vài ngày sau: tí | Chương 19, mục 5 | Công ty đơn phương cho nghỉ vì bạn thường xuyên không hoàn thành việc, ốm điều trị lâu chưa hồi phục hay vì thiên tai, dịch bệnh thì phải báo trước 45 ngày, 30 ngày hoặc 3 ngày làm việc; báo trước thiếu ngày nào phải trả lương ngày đó | …Xem… |
+| Từ hôm đó đến vài ngày sau: tí | Chương 19, mục 5 | Công ty đơn phương cho nghỉ vì bạn thường xuyên không hoàn thành việc, ốm điều trị lâu chưa hồi phục hay vì thiên tai, dịch bệnh thì phải báo trước 45 ngày, 30 ngày hoặc 3 ngày làm việc; báo trước thiếu ngày nào phải trả lương ngày đó | …Xem… |
+| Từ hôm đó đến vài ngày sau: tí | Chương 19, mục 6 | Bị công ty cho nghỉ trái luật thì đòi được nhận lại làm, đòi lương những ngày không được làm cộng ít nhất 2 tháng lương; không muốn quay lại thì đòi thêm trợ cấp thôi việc | …Xem… |
+| Từ hôm đó đến vài ngày sau: tí | Chương 19, mục 2 | Làm đủ 12 tháng cho một chủ thì có ít nhất 12 ngày nghỉ hằng năm hưởng nguyên lương; nghỉ việc mà chưa nghỉ hết thì đòi tiền lương những ngày đó | …Xem… |
+| Từ hôm đó đến vài ngày sau: tí | Chương 19, mục 1 | Làm thêm giờ phải được bạn đồng ý và trả ít nhất 150% vào ngày thường, 200% vào ngày nghỉ hằng tuần, 300% vào ngày lễ, tết; công ty không trả thì yêu cầu hoà giải hoặc báo Sở Nội vụ | …Xem… |
+| Từ hôm đó đến vài ngày sau: tí | Chương 19, mục 17 | Nhận trợ cấp thôi việc, trợ cấp mất việc làm thì không phải nộp thuế thu nhập cá nhân, kể cả phần công ty trả cao hơn mức luật theo quy chế; thấy bị khấu trừ thuế thì hỏi lại | …Xem… |
+| Tuần đầu | Chương 19, mục 16 | Nghỉ việc thì đòi đủ ba thứ: giấy xác nhận nghỉ việc (thông báo chấm dứt hợp đồng bằng văn bản), sổ bảo hiểm xã hội đã chốt thời gian đóng, và tiền thanh toán trong 14 ngày làm việc | …Xem… |
+| Tuần đầu | Chương 7, mục 1 | Mất việc thì trong 3 tháng nộp hồ sơ hưởng trợ cấp thất nghiệp, nộp online được | …Xem… |
+| Tuần đầu | Chương 7, mục 1 | Mất việc thì trong 3 tháng nộp hồ sơ hưởng trợ cấp thất nghiệp, nộp online được | …Xem… |
+| Tuần đầu | Chương 7, mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng; cả nhà mua cùng năm thì từ người thứ hai trở đi được giảm | …Xem… |
+| Tuần đầu | Chương 7, mục 3 | Không có tiền thuê luật sư mà thuộc hộ nghèo hoặc diện chính sách, xin trợ giúp pháp lý miễn phí của Nhà nước | …Xem… |
+| Tuần đầu | Chương 11, mục 12 | Đọc kỹ điều khoản «không làm cho đối thủ sau khi nghỉ việc» trước khi ký hợp đồng lao động; luật Việt Nam chỉ ghi rõ thoả thuận bảo vệ bí mật kinh doanh, còn hiệu lực của điều khoản cấm làm cho đối thủ thì chưa có hướng dẫn thống nhất | …Xem… |
+| Tuần đầu | Chương 19, mục 21 | Nghỉ việc mà công ty đòi «phạt hợp đồng», giữ lương hay trừ lương: hỏi khoản đó dựa vào văn bản nào; luật chỉ cho đòi lại chi phí đào tạo có hợp đồng đào tạo, và đòi bồi thường khi bạn tự nghỉ trái luật | …Xem… |
+| Tuần đầu | Chương 29, mục 3 | Mất việc rồi thì trước hết giữ giờ giấc, giữ thẻ bảo hiểm y tế và xếp lịch tìm việc cố định; đừng ở lì trong nhà cả ngày | …Xem… |
+| Tháng đầu | Chương 7, mục 2 | Bị nợ lương thì trong 6 tháng yêu cầu hoà giải viên lao động qua UBND xã hoặc Sở Nội vụ; hoà giải không xong thì kiện ra toà, người lao động đòi lương được miễn án phí | …Xem… |
+| Tháng đầu | Chương 7, mục 21 | Bị nợ lương thì xác định ai là người thuê mình: chủ cơ sở không đăng ký kinh doanh, chủ chính khi cai thầu không trả, hay gia đình thuê giúp việc, rồi đòi đúng người | …Xem… |
+| Tháng đầu | Chương 8, mục 18 | Bị nợ tiền thì khởi kiện trong 3 năm; thời hiệu khởi kiện chỉ tính lại khi người nợ nhận nợ hoặc trả một phần; tranh chấp lao động có mốc 6 tháng, 1 năm | …Xem… |
+| Tháng đầu | Chương 7, mục 5 | Tìm việc thì hỏi Trung tâm Dịch vụ việc làm của tỉnh trước; trả tiền cho môi giới thì chỉ trả cho nơi có giấy phép và niêm yết giá | …Xem… |
+| Tháng đầu | Chương 7, mục 13 | Đi tìm việc thì đừng chỉ rải hồ sơ: học cách xin việc, đặt mục tiêu rõ và nhờ người quen giới thiệu | …Xem… |
+| Tháng đầu | Chương 7, mục 14 | Đi xin việc thì không nộp tiền cọc, không giao bản gốc giấy tờ, không ký khoản vay học phí do nơi tuyển dụng sắp đặt, không vào đa cấp, không vay nặng lãi | …Xem… |
+| Tháng đầu | Chương 23, mục 9 | Muốn học nghề thì đi đường có tiền Nhà nước hỗ trợ trước, đừng vội tự bỏ tiền đăng ký lớp thương mại | …Xem… |
+| Tháng đầu | Chương 7, mục 12 | Muốn tự làm ăn để có việc làm thì hỏi vay vốn giải quyết việc làm của Ngân hàng Chính sách xã hội qua các hội, đoàn thể ở xã; đừng vay qua app | …Xem… |
+| Mấy tháng sau đó | Chương 5, mục 25 | Để dành quỹ dự phòng bằng 3 đến 6 tháng chi tiêu, gửi ở nơi rút ra được ngay | …Xem… |
+| Mấy tháng sau đó | Chương 29, mục 12 | Ba tháng đầu sau biến cố, hoãn mọi quyết định lớn không đảo ngược được | …Xem… |
+| Mấy tháng sau đó | Chương 7, mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng; cả nhà mua cùng năm thì từ người thứ hai trở đi được giảm | …Xem… |
+| Mấy tháng sau đó | Chương 7, mục 17 | Bị gián đoạn đóng bảo hiểm xã hội thì đừng vội rút một lần: thời gian đã đóng được bảo lưu và cộng dồn | …Xem… |
+| Mấy tháng sau đó | Chương 7, mục 7 | Thu nhập bình quân không quá 1,5 triệu đồng/người/tháng ở nông thôn hoặc 2 triệu đồng ở thành thị thì đề nghị UBND xã rà soát công nhận hộ nghèo, hộ cận nghèo | …Xem… |
+| Mấy tháng sau đó | Chương 29, mục 11 | Muốn có người nghe mình nói thì gọi đường dây Ngày Mai; nguy hiểm trước mắt gọi 115; trẻ em và người lo cho trẻ gọi 111; cần khám thì đến khoa tâm thần hoặc khoa tâm lý lâm sàng | …Xem… |
+| Mấy tháng sau đó | Chương 8, mục 18 | Bị nợ tiền thì khởi kiện trong 3 năm; thời hiệu khởi kiện chỉ tính lại khi người nợ nhận nợ hoặc trả một phần; tranh chấp lao động có mốc 6 tháng, 1 năm | …Xem… |
+
+## docs/do-du-phong-trong-nha
+
+| Ở đâu | Tham chiếu | Trỏ tới mục | Ngữ cảnh |
+| --- | --- | --- | --- |
+| Đồ dự phòng trong nhà: mua gì, | Chương 1, mục 26 | Trong nhà có sẵn bình chữa cháy, chăn chữa cháy, mặt nạ thoát hiểm và túi sơ cứu, mỗi năm kiểm tra một lần | …Bài này đi kèm… |
+| Đồ dự phòng trong nhà: mua gì, | Chương 1, mục 3 | Lắp đầu báo khói trong nhà; ai sưởi bằng than, củi hoặc chạy máy phát điện thì lắp thêm báo khí CO và không đốt than trong phòng kín | …Chọn và lắp đầu báo khói, báo khí CO, xem… |
+| Đồ dự phòng trong nhà: mua gì, | Chương 1, mục 4 | Mua gas ở cửa hàng đủ điều kiện, đặt bình cách bếp ít nhất 1,5 m; ngửi thấy mùi gas thì khoá van, mở cửa, không bật tắt điện | …Bình gas, dây dẫn gas, xem… |
+| 2. Ba món chữa cháy | Chương 13, mục 24 | Khi cháy nhà, cúi thấp hoặc bò dưới khói, che mũi miệng bằng khăn ướt, sờ cửa trước khi mở, cửa nóng thì không mở; đi thang bộ, không đi thang máy, ra được rồi thì không quay lại | …ch thoát ra (cúi thấp, sờ cửa trước khi mở, đi thang bộ) xem… |
+| 2. Ba món chữa cháy | Chương 1, mục 3 | Lắp đầu báo khói trong nhà; ai sưởi bằng than, củi hoặc chạy máy phát điện thì lắp thêm báo khí CO và không đốt than trong phòng kín | …Đầu báo khói xem… |
+| 3. Túi sơ cứu có gì | Chương 13, mục 12 | Chảy máu nhiều thì lấy tay ấn chặt vào vết thương; chảy ở tay chân mà ấn không cầm được thì buộc garô; đồng thời gọi 115 | …arô, khi nào không buộc, vì sao buộc rồi đừng tự nới ra, xem… |
+| 3. Túi sơ cứu có gì | Chương 13, mục 14 | Bị bỏng nước sôi, bỏng nhiệt thì xả ngay dưới vòi nước mát 20 phút; đừng bôi kem đánh răng, nước mắm, dầu | …ại chỗ chỉ làm một việc là xả dưới vòi nước mát 20 phút, xem… |
+| 3. Túi sơ cứu có gì | Chương 13, mục 15 | Đột nhiên nổi mẩn khắp người, kèm khó thở hoặc choáng ngất: xử lý như sốc phản vệ, gọi 115 ngay và nói rõ | …Adrenalin là thuốc kê đơn, xem… |
+| 4. Đèn, liên lạc và kêu cứu | Chương 35, mục 9 | Bị vùi trong nhà đổ sập sau động đất thì che miệng mũi, giữ sức, gõ vào ống nước, vào tường hoặc thổi còi để báo hiệu, đừng gào khóc liên tục; thoát ra rồi thì đừng quay vào nhà hư hỏng lấy đồ | …ào ống nước, vào tường hoặc thổi còi đỡ mất sức hơn gào, xem… |
+| 5. Mỗi năm kiểm tra một lần, m | Chương 1, mục 3 | Lắp đầu báo khói trong nhà; ai sưởi bằng than, củi hoặc chạy máy phát điện thì lắp thêm báo khí CO và không đốt than trong phòng kín | …Mỗi năm thay pin một lần, xem… |
+| 6. Những thứ không cần mua | Chương 13, mục 1 | Có người ngã gục, gọi không trả lời, không thở bình thường: ép tim ngay, ấn mạnh, nhờ người khác gọi 115 và tìm máy sốc điện AED | …Xem… |
+| 6. Những thứ không cần mua | Chương 5, mục 22 | Đừng tích trữ hàng vì «giá gạch» và các đợt sale lớn | … nhiều hơn thế thì phần dư thường để đến hết hạn rồi bỏ, xem… |
+| 6. Những thứ không cần mua | Chương 6, mục 36 | Đừng bỏ nhiều tiền tích trữ đồ «ngày tận thế» (đèn pin đắt tiền, ba lô chiến thuật, bộ đồ cứu sinh trọn gói, thực phẩm dự trữ dài hạn) để phòng thảm hoạ lớn; chuẩn bị một túi đồ khẩn cấp gồm nước, đồ ăn khô, thuốc, đèn pin cho vài ngày là đủ | …ền, ba lô chiến thuật và các thứ đồ «ngày tận thế» khác, xem… |
+
+## docs/dong-ho-sinh-hoc-va-ca-dem
+
+| Ở đâu | Tham chiếu | Trỏ tới mục | Ngữ cảnh |
+| --- | --- | --- | --- |
+| Cơ thể biết giờ bằng cách nào, | Chương 2, mục 39 | Làm ca đêm càng nhiều năm, nguy cơ tim mạch càng cao; đổi được vị trí thì đổi sớm | …Đây là bản dài của… |
+| 2. Đồng hồ chỉnh giờ theo ánh  | Chương 3, mục 2 | Dậy vào một giờ cố định mỗi sáng, cả cuối tuần cũng vậy | …Đây cũng là lý do… |
+| 9. Bài này không nói đến | Chương 2, mục 39 | Làm ca đêm càng nhiều năm, nguy cơ tim mạch càng cao; đổi được vị trí thì đổi sớm | …xem… |
+| 9. Bài này không nói đến | Chương 2, mục 38 | Thức khuya thì ngủ bù ngay tối hôm sau, đừng dồn đến cuối tuần | …xem… |
+| 9. Bài này không nói đến | Chương 2, mục 13 | Mỗi đêm ngủ khoảng 7 tiếng, giờ ngủ giờ dậy cố định | …xem… |
+| 9. Bài này không nói đến | Chương 3, mục 2 | Dậy vào một giờ cố định mỗi sáng, cả cuối tuần cũng vậy | …xem… |
+
+## docs/gap-nguoi-la-gap-nan
+
+| Ở đâu | Tham chiếu | Trỏ tới mục | Ngữ cảnh |
+| --- | --- | --- | --- |
+| Trên đường gặp người lạ gặp nạ | Chương 13, mục 2 | Người già bị ngã, có người ngã gục: ngồi xuống gọi họ, gọi 115, đừng vội nhấc người dậy; gặp người lạ thì ít nhất gọi 115 và chờ, vì bỏ đi khi người đó nguy đến tính mạng có thể bị xử tội | …Bài này là bản dài của… |
+| Dừng lại rồi thì có thể tốn nh | Chương 8, mục 15 | Trên mạng không chửi người, không bịa chuyện, không chia sẻ điều chưa kiểm chứng; bị tấn công trên mạng thì giữ chứng cứ trước rồi mới báo | …Bị chửi bới, lăng mạ thì xem… |
+| Dừng lại rồi thì có thể tốn nh | Chương 13, mục 1 | Có người ngã gục, gọi không trả lời, không thở bình thường: ép tim ngay, ấn mạnh, nhờ người khác gọi 115 và tìm máy sốc điện AED | …… |
+| Dừng lại rồi thì có thể tốn nh | Chương 19, mục 6 | Bị công ty cho nghỉ trái luật thì đòi được nhận lại làm, đòi lương những ngày không được làm cộng ít nhất 2 tháng lương; không muốn quay lại thì đòi thêm trợ cấp thôi việc | …Nếu công ty cho bạn nghỉ vì chuyện này, xem… |
+| Dừng lại rồi thì có thể tốn nh | Chương 8, mục 35 | Bị tấn công, bôi nhọ trên mạng: lưu chứng cứ trước, rồi báo nền tảng, báo công an hoặc kiện dân sự | …Sau đó báo nền tảng, báo công an hoặc kiện dân sự, xem… |
+| Dừng lại rồi thì có thể tốn nh | Chương 26, mục 5 | Có chỗ cho người dùng đăng bài thì dựng sẵn cách kiểm duyệt và nút khiếu nại; gỡ nội dung vi phạm chậm nhất 24 giờ khi cơ quan có thẩm quyền yêu cầu | … nội dung vi phạm trong 48 giờ khi người dùng khiếu nại, xem… |
+| Dừng lại rồi thì có thể tốn nh | Chương 29, mục 11 | Muốn có người nghe mình nói thì gọi đường dây Ngày Mai; nguy hiểm trước mắt gọi 115; trẻ em và người lo cho trẻ gọi 111; cần khám thì đến khoa tâm thần hoặc khoa tâm lý lâm sàng | …nguy hiểm trước mắt thì gọi 115, xem… |
+| Dừng lại rồi thì có thể tốn nh | Chương 1, mục 25 | Khi trầm cảm hoặc có ý nghĩ tự tử, gọi ngay cho người hỗ trợ; trong nhà không trữ sẵn thuốc ngủ và thuốc trừ sâu | …và… |
+| Khi nào «đi tiếp» càng đắt hơn | Chương 8, mục 1 | Khi gây tai nạn giao thông, dừng xe, cứu người, báo công an; đừng bỏ chạy | …gười lạ hay không, mà là xử lý tai nạn và không bỏ chạy, xem… |
+| Đã quyết dừng lại thì làm thế  | Chương 13, mục 1 | Có người ngã gục, gọi không trả lời, không thở bình thường: ép tim ngay, ấn mạnh, nhờ người khác gọi 115 và tìm máy sốc điện AED | …** Không trả lời, không thở bình thường thì ép tim ngay, xem… |
+| Đã quyết dừng lại thì làm thế  | Chương 8, mục 40 | Xảy ra chuyện tại chỗ thì quay toàn cảnh trước, rồi vị trí tương quan, cuối cùng mới đến chỗ hư hỏng và vết thương; giữ nguyên ảnh, video gốc | …Cách quay để làm chứng cứ, xem… |
+| Đã quyết dừng lại thì làm thế  | Chương 13, mục 39 | Bị thương hay mất tiền vì cứu người: đòi người gây ra tai nạn bồi thường trước, rồi hỏi Uỷ ban nhân dân xã về việc xét công nhận theo chính sách người có công | … bị thương hay mất tiền vì cứu người**, muốn đòi lại thì xem… |
+
+## docs/ket-hon-co-dang-khong
+
+| Ở đâu | Tham chiếu | Trỏ tới mục | Ngữ cảnh |
+| --- | --- | --- | --- |
+| Số liệu hôn nhân: đọc đúng con | Chương 10, mục 7 | Đọc số liệu hôn nhân chính thức của Cục Thống kê trước khi nghe người lớn giục cưới để hiểu đúng tuổi kết hôn và tỷ lệ ly hôn | …Chi tiết theo vùng xem… |
+| Khoản sức khoẻ: người đã kết h | Chương 10, mục 8 | Khi cân nhắc kết hôn, tính thêm lợi ích sức khoẻ nhưng nhớ trừ hao vì đó là số liệu quan sát | …Xem… |
+| Khoản thời gian: khoảng cách n | Chương 10, mục 9 | Trước khi đăng ký kết hôn, tính khoản thời gian bằng «lao động không được trả công» và bàn rõ việc phân chia | …Xem… |
+| Khoản tiền: quy tắc mặc định,  | Chương 10, mục 10 | Trước khi kết hôn, đọc quy tắc mặc định của luật về tài sản vợ chồng rồi hãy quyết định có lập thoả thuận tài sản công chứng hay không; giữ giấy tờ chứng minh tài sản có trước khi cưới | …Chi tiết xem… |
+| Khoản tiền: quy tắc mặc định,  | Chương 10, mục 11 | Khi cha mẹ cho tiền hoặc cho đất để con mua nhà, làm rõ bằng giấy tờ ngay lúc giao là cho riêng, cho chung hay cho vay | …Tiền cha mẹ cho để mua nhà xem… |
+| Khoản tiền: quy tắc mặc định,  | Chương 10, mục 12 | Khi vợ hoặc chồng tự vay khoản nợ lớn không vì nhu cầu gia đình, đừng ký tên hay nhắn tin nhận trả thay: khoản đó không tự động thành nợ chung | …Khoản nợ một bên tự vay xem… |
+| Chi phí rút lui: ly hôn đều ph | Chương 10, mục 15 | Tính chi phí rút lui trước khi cưới: ly hôn ở Việt Nam đều phải qua Toà án, thuận tình thì Toà vẫn hoà giải, một bên không đồng ý thì phải có căn cứ luật định | …Xem… |
+| Chi phí rút lui: ly hôn đều ph | Chương 10, mục 23 | Ly hôn khi có con chưa thành niên, ghi rõ bằng văn bản chuyện nuôi con và thăm con: ai trực tiếp nuôi, mỗi tháng cấp dưỡng bao nhiêu, gặp con lúc nào; ghi càng cụ thể, sau ly hôn càng ít phải ra toà | …Có con chưa thành niên thì xem… |
+| Chi phí rút lui: ly hôn đều ph | Chương 8, mục 41 | Bị bạo lực gia đình: gọi 113 để công an đến, giữ chứng cứ, rồi xin quyết định cấm người gây bạo lực tiếp xúc với bạn; gọi tổng đài 117 để được hỗ trợ | …Bị bạo lực thì xem… |
+| Tư cách pháp lý: vợ chồng là n | Chương 10, mục 18 | Cặp đôi cùng giới, khi cả hai còn minh mẫn, lập di chúc, văn bản chọn trước người giám hộ và văn bản chọn người đại diện khi chữa bệnh: luật không coi hai người là vợ chồng, không lập thì người kia không được thừa kế, không được quyết định thay | …Xem… |
+| Tư cách pháp lý: vợ chồng là n | Chương 10, mục 21 | Đã làm đám cưới cũng phải đăng ký kết hôn: chưa đăng ký thì luật không coi là vợ chồng, một người mất thì người kia không được thừa kế với tư cách vợ hoặc chồng | …đám cưới mà chưa đăng ký thì luật không coi là vợ chồng, xem… |
+| Chất lượng mối quan hệ: khoản  | Chương 10, mục 17 | Coi chất lượng mối quan hệ là một khoản tính sức khoẻ: cãi nhau thì nhắm vào việc, không nhắm vào người, không chửi, không mỉa mai | …Xem… |
+| Chất lượng mối quan hệ: khoản  | Chương 10, mục 20 | Mối quan hệ mắc kẹt trong cãi nhau lặp lại và chiến tranh lạnh thì hai người cùng đi trị liệu cặp đôi (trừ khi có bạo lực gia đình): ngồi chờ thì hầu như không tự khá lên | …Cãi nhau lặp lại mãi thì xem… |
+| 3. Tự tính cho mình: bảng điền | Chương 10, mục 16 | Ghi riêng một khoản cho việc «cưới vì cha mẹ, ông bà», đừng gộp chung với khoản của chính mình | …Xem… |
+| 4. Những hiểu lầm hay gặp | Chương 10, mục 13 | Đăng ký kết hôn chỉ cần một tờ khai và giấy tờ tùy thân, hai người cùng có mặt ở Uỷ ban nhân dân xã, không mất lệ phí, thường nhận giấy ngay trong ngày | …Xem… |
+| 4. Những hiểu lầm hay gặp | Chương 10, mục 21 | Đã làm đám cưới cũng phải đăng ký kết hôn: chưa đăng ký thì luật không coi là vợ chồng, một người mất thì người kia không được thừa kế với tư cách vợ hoặc chồng | …và… |
+
+## docs/lam-nen-tang-can-giay-phep-gi
+
+| Ở đâu | Tham chiếu | Trỏ tới mục | Ngữ cảnh |
+| --- | --- | --- | --- |
+| Làm nền tảng cần giấy phép gì: | Chương 12, mục 6 | Trước khi đăng ký doanh nghiệp, chuẩn bị sẵn tên, địa chỉ trụ sở, ngành nghề và vốn điều lệ; tự nộp hồ sơ qua mạng thì miễn lệ phí và có kết quả trong 3 ngày làm việc | …Lập doanh nghiệp, xem… |
+| Làm nền tảng cần giấy phép gì: | Chương 12, mục 12 | Hộ kinh doanh, doanh nghiệp khai thuế đúng hạn, kể cả năm không phải nộp thuế; từ năm 2026 hộ kinh doanh không còn thuế khoán mà tự thông báo, tự khai theo doanh thu thực tế | …Khai thuế, xem… |
+| Làm nền tảng cần giấy phép gì: | Chương 11, mục 5 | Không nhận gia công app, web cờ bạc, lừa đảo, khiêu dâm; không dựng cổng thanh toán hay dịch vụ mở khoá, xác thực tài khoản hộ «khách» | …Người làm thuê viết mã có lằn ranh riêng, xem… |
+| 1. Trước hết xem bạn đang làm  | Chương 26, mục 2 | Mở mạng xã hội hay trang thông tin tổng hợp thì phải lập doanh nghiệp và có giấy phép hoặc giấy xác nhận thông báo; trang cá nhân, trang nội bộ, trang chuyên ngành thì không phải xin | … phép ｜ Nghị định 147/2024/NĐ-CP, Điều 24 khoản 2, khoản 3 ｜… |
+| 1. Trước hết xem bạn đang làm  | Chương 11, mục 16 | Mở website, ứng dụng bán hàng có chức năng đặt hàng thì thông báo với cơ quan quản lý thương mại điện tử trước khi chạy; làm sàn cho người khác vào bán thì phải là pháp nhân và đăng ký | …trực tuyến ｜ Luật Thương mại điện tử 2025, Điều 14 khoản 1 ｜… |
+| 1. Trước hết xem bạn đang làm  | Chương 26, mục 4 | Làm sàn cho người khác vào bán thì xác thực danh tính người bán trước khi cho bán, duyệt tin đăng hàng và giữ dữ liệu hợp đồng ít nhất 3 năm | …i vận hành ｜ Luật Thương mại điện tử 2025, Điều 14 khoản 2 ｜… |
+| 1. Trước hết xem bạn đang làm  | Chương 26, mục 2 | Mở mạng xã hội hay trang thông tin tổng hợp thì phải lập doanh nghiệp và có giấy phép hoặc giấy xác nhận thông báo; trang cá nhân, trang nội bộ, trang chuyên ngành thì không phải xin | … phép ｜ Nghị định 147/2024/NĐ-CP, Điều 24 khoản 1, khoản 6 ｜… |
+| 1. Trước hết xem bạn đang làm  | Chương 26, mục 2 | Mở mạng xã hội hay trang thông tin tổng hợp thì phải lập doanh nghiệp và có giấy phép hoặc giấy xác nhận thông báo; trang cá nhân, trang nội bộ, trang chuyên ngành thì không phải xin | …ược làm ｜ Nghị định 147/2024/NĐ-CP, Điều 24 khoản 6 điểm d ｜… |
+| 1. Trước hết xem bạn đang làm  | Chương 26, mục 2 | Mở mạng xã hội hay trang thông tin tổng hợp thì phải lập doanh nghiệp và có giấy phép hoặc giấy xác nhận thông báo; trang cá nhân, trang nội bộ, trang chuyên ngành thì không phải xin | …ợp ｜ Giấy phép ｜ Nghị định 147/2024/NĐ-CP, Điều 24 khoản 1 ｜… |
+| 1. Trước hết xem bạn đang làm  | Chương 26, mục 3 | Làm game online cho người ở Việt Nam chơi thì lập doanh nghiệp và có giấy phép hoặc giấy chứng nhận đúng loại game trước khi phát hành | …ận thông báo phát hành ｜ Nghị định 147/2024/NĐ-CP, Điều 37 ｜… |
+| 1. Trước hết xem bạn đang làm  | Chương 26, mục 1 | Nền tảng đừng tự nhận tiền của người mua rồi chuyển lại cho người bán; để tiền đi qua ngân hàng hoặc tổ chức trung gian thanh toán có giấy phép | …24/NĐ-CP, Điều 3 khoản 17, Điều 8 khoản 7, Điều 22 khoản 2 ｜… |
+| 1. Trước hết xem bạn đang làm  | Chương 11, mục 17 | Đưa hệ thống AI ra cho người khác dùng dưới tên mình thì tự phân loại rủi ro trước, thông báo nếu rủi ro trung bình hoặc cao, và đánh dấu, gắn nhãn âm thanh, hình ảnh, video do AI tạo | …ải được đánh dấu ｜ Luật Trí tuệ nhân tạo 2025, Điều 10, 11 ｜… |
+| Bốn chỗ hay nhầm | Chương 12, mục 6 | Trước khi đăng ký doanh nghiệp, chuẩn bị sẵn tên, địa chỉ trụ sở, ngành nghề và vốn điều lệ; tự nộp hồ sơ qua mạng thì miễn lệ phí và có kết quả trong 3 ngày làm việc | …Muốn làm mấy việc này thì lập doanh nghiệp trước, xem… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 5 | Có chỗ cho người dùng đăng bài thì dựng sẵn cách kiểm duyệt và nút khiếu nại; gỡ nội dung vi phạm chậm nhất 24 giờ khi cơ quan có thẩm quyền yêu cầu | …à trang nội bộ ｜ Nghị định 147/2024/NĐ-CP, Điều 24 khoản 4 ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 5 | Có chỗ cho người dùng đăng bài thì dựng sẵn cách kiểm duyệt và nút khiếu nại; gỡ nội dung vi phạm chậm nhất 24 giờ khi cơ quan có thẩm quyền yêu cầu | … ｜ Mạng xã hội ｜ Nghị định 147/2024/NĐ-CP, Điều 35 khoản 5 ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 5 | Có chỗ cho người dùng đăng bài thì dựng sẵn cách kiểm duyệt và nút khiếu nại; gỡ nội dung vi phạm chậm nhất 24 giờ khi cơ quan có thẩm quyền yêu cầu | … ｜ Mạng xã hội ｜ Nghị định 147/2024/NĐ-CP, Điều 35 khoản 8 ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 5 | Có chỗ cho người dùng đăng bài thì dựng sẵn cách kiểm duyệt và nút khiếu nại; gỡ nội dung vi phạm chậm nhất 24 giờ khi cơ quan có thẩm quyền yêu cầu | … ｜ Mạng xã hội ｜ Nghị định 147/2024/NĐ-CP, Điều 35 khoản 7 ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 6 | Mạng xã hội chỉ cho tài khoản đã xác thực bằng số điện thoại di động Việt Nam đăng bài, bình luận, livestream; không bắt người dùng gửi ảnh giấy tờ tuỳ thân để xác thực | … ｜ Mạng xã hội ｜ Nghị định 147/2024/NĐ-CP, Điều 27 khoản 3 ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 6 | Mạng xã hội chỉ cho tài khoản đã xác thực bằng số điện thoại di động Việt Nam đăng bài, bình luận, livestream; không bắt người dùng gửi ảnh giấy tờ tuỳ thân để xác thực | … tuyến ｜ Luật Bảo vệ dữ liệu cá nhân 2025, Điều 29 khoản 2 ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 7 | Người dùng dưới 16 tuổi thì để cha mẹ đăng ký tài khoản bằng thông tin của cha mẹ; game phải giới hạn giờ chơi của người dưới 18 tuổi | …g xã hội, game ｜ Nghị định 147/2024/NĐ-CP, Điều 27, 39, 48 ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 7 | Người dùng dưới 16 tuổi thì để cha mẹ đăng ký tài khoản bằng thông tin của cha mẹ; game phải giới hạn giờ chơi của người dưới 18 tuổi | …út mỗi ngày ｜ Game ｜ Nghị định 147/2024/NĐ-CP, Điều 39, 48 ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 10 | Chọn máy chủ: trước hết hỏi ngừng chạy bao lâu thì chịu được và có ai vận hành không, rồi mới so giá; mạng xã hội, trang tổng hợp thì phải có máy chủ đặt tại Việt Nam | … ｜ Mạng xã hội ｜ Nghị định 147/2024/NĐ-CP, Điều 27 khoản 2 ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 4 | Làm sàn cho người khác vào bán thì xác thực danh tính người bán trước khi cho bán, duyệt tin đăng hàng và giữ dữ liệu hợp đồng ít nhất 3 năm | … thị ｜ Sàn ｜ Luật Thương mại điện tử 2025, Điều 17 khoản 1 ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 4 | Làm sàn cho người khác vào bán thì xác thực danh tính người bán trước khi cho bán, duyệt tin đăng hàng và giữ dữ liệu hợp đồng ít nhất 3 năm | …Sàn ｜ Luật Thương mại điện tử 2025, Điều 17 khoản 1 điểm e ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 4 | Làm sàn cho người khác vào bán thì xác thực danh tính người bán trước khi cho bán, duyệt tin đăng hàng và giữ dữ liệu hợp đồng ít nhất 3 năm | …àng ｜ Luật Thương mại điện tử 2025, Điều 17 khoản 2 điểm i ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 4 | Làm sàn cho người khác vào bán thì xác thực danh tính người bán trước khi cho bán, duyệt tin đăng hàng và giữ dữ liệu hợp đồng ít nhất 3 năm | … ｜ Luật Thương mại điện tử 2025, Điều 17 khoản 2 điểm e, g ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 8 | Người dùng đăng nội dung xâm phạm bản quyền thì nền tảng nhanh chóng gỡ hoặc chặn khi biết; làm vậy thì được miễn trách nhiệm | …i dung do người dùng đăng ｜ Luật Sở hữu trí tuệ, Điều 198b ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 11 | Dữ liệu cá nhân của người dùng bị lộ, bị sửa hay bị mất thì khắc phục ngay, báo cơ quan chuyên trách bảo vệ dữ liệu cá nhân chậm nhất 72 giờ và lập biên bản | …m soát dữ liệu ｜ Luật Bảo vệ dữ liệu cá nhân 2025, Điều 23 ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 9 | Đưa dữ liệu cá nhân của người dùng ra nước ngoài, kể cả lưu trên máy chủ hay đám mây ở nước ngoài, thì lập hồ sơ đánh giá tác động và gửi cơ quan chuyên trách trong 60 ngày | …chuyển dữ liệu ｜ Luật Bảo vệ dữ liệu cá nhân 2025, Điều 20 ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 11, mục 15 | Làm ứng dụng thì chỉ thu dữ liệu cá nhân cần cho tính năng, xin đồng ý riêng cho từng mục đích, không đặt sẵn ô «đồng ý»; dữ liệu của trẻ từ đủ 7 tuổi phải có đồng ý của cả trẻ và cha mẹ | …dữ liệu cá nhân ｜ Luật Bảo vệ dữ liệu cá nhân 2025, Điều 9 ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 26, mục 12 | Bán gói hội viên tự gia hạn thì báo người dùng ít nhất 7 ngày làm việc trước mỗi lần hết hạn và để người dùng huỷ bất kỳ lúc nào | … hạn ｜ Luật Bảo vệ quyền lợi người tiêu dùng 2023, Điều 42 ｜… |
+| 2. Mở ra rồi thì ngày nào cũng | Chương 11, mục 15 | Làm ứng dụng thì chỉ thu dữ liệu cá nhân cần cho tính năng, xin đồng ý riêng cho từng mục đích, không đặt sẵn ô «đồng ý»; dữ liệu của trẻ từ đủ 7 tuổi phải có đồng ý của cả trẻ và cha mẹ | …tổ chức bị phạt 20 đến 40 triệu đồng, xem… |
+| 3. Chọn máy chủ | Chương 26, mục 9 | Đưa dữ liệu cá nhân của người dùng ra nước ngoài, kể cả lưu trên máy chủ hay đám mây ở nước ngoài, thì lập hồ sơ đánh giá tác động và gửi cơ quan chuyên trách trong 60 ngày | …Chi tiết xem… |
+
+## docs/moi-biet-mac-benh-man-tinh
+
+| Ở đâu | Tham chiếu | Trỏ tới mục | Ngữ cảnh |
+| --- | --- | --- | --- |
+| Tuần nhận chẩn đoán | Chương 29, mục 2 | Tuần nhận chẩn đoán bệnh nặng, đừng đi lấy kết quả một mình; mọi quyết định ngoài việc chữa bệnh để lại vài hôm | …Xem… |
+| Tuần nhận chẩn đoán | Chương 16, mục 1 | Uống thuốc đủ theo chỉ định của bác sĩ, đừng thấy đỡ là tự ngừng | …Xem… |
+| Tuần nhận chẩn đoán | Chương 2, mục 12 | Định kỳ xét nghiệm mỡ máu; đã được bác sĩ kê thuốc huyết áp, thuốc mỡ máu thì uống đều mỗi ngày, đừng tự ngừng | …Xem… |
+| Tuần nhận chẩn đoán | Chương 1, mục 7 | Đo huyết áp; nếu cao thì uống thuốc cho đến khi đạt mục tiêu | …Xem… |
+| Tuần nhận chẩn đoán | Chương 5, mục 11 | Khi được kê đơn hoặc đi mua thuốc, hỏi có thuốc khác hãng cùng hoạt chất, cùng hàm lượng, giá rẻ hơn không | …Xem… |
+| Tuần nhận chẩn đoán | Chương 16, mục 7 | Mới chẩn đoán đái tháo đường thì khám đáy mắt một lần, sau đó khám theo hẹn của bác sĩ; mỗi năm khám bàn chân một lần | …Xem… |
+| Tuần nhận chẩn đoán | Chương 16, mục 9 | Đã chẩn đoán gút, có hạt tophi, phim chụp thấy xương bị bào mòn hoặc mỗi năm lên cơn từ 2 lần trở lên thì uống thuốc hạ axit uric lâu dài, giữ axit uric máu dưới 360 µmol/L | …Xem… |
+| Tuần nhận chẩn đoán | Chương 16, mục 9 | Đã chẩn đoán gút, có hạt tophi, phim chụp thấy xương bị bào mòn hoặc mỗi năm lên cơn từ 2 lần trở lên thì uống thuốc hạ axit uric lâu dài, giữ axit uric máu dưới 360 µmol/L | …Xem… |
+| Tuần nhận chẩn đoán | Chương 6, mục 19 | Đi khám thấy axit uric cao nhưng chưa từng bị gút, chưa từng đau thì đừng bắt đầu uống thuốc hạ axit uric | …Xem… |
+| Tuần nhận chẩn đoán | Chương 2, mục 4 | Chọn một ngày bỏ thuốc lá; có thể bỏ hẳn một lần, cũng có thể giảm dần rồi bỏ hẳn | …Xem… |
+| Tuần nhận chẩn đoán | Chương 2, mục 3 | Muốn cai thuốc lá thì đừng chỉ dựa vào chịu đựng: hỏi bác sĩ về thuốc hỗ trợ cai; ở Việt Nam hiện có kẹo cao su, viên ngậm nicotin và bupropion | …Xem… |
+| Tuần nhận chẩn đoán | Chương 2, mục 5 | Gọi tổng đài tư vấn cai thuốc lá miễn phí 1800 6606, hoặc đến phòng tư vấn cai thuốc lá ở bệnh viện, để có người theo dõi trong lúc cai | …Xem… |
+| Ba tháng đầu | Chương 16, mục 3 | Tái khám đúng khoảng cách bác sĩ hẹn, ghi kết quả mỗi lần vào cùng một cuốn sổ, mang kết quả cũ khi đi khám nơi khác | …Xem… |
+| Ba tháng đầu | Chương 24, mục 3 | Mỗi lần khám, chữa bệnh xong, tự giữ một bản bệnh án, kết quả xét nghiệm, phim chụp | …Xem… |
+| Ba tháng đầu | Chương 16, mục 6 | Đăng ký nơi khám chữa bệnh ban đầu gần nhà, là nơi sẽ theo dõi bệnh mạn tính cho bạn; chuyển chỗ ở thì khai báo tạm trú để khám ở nơi mới vẫn được hưởng đủ bảo hiểm | …Xem… |
+| Ba tháng đầu | Chương 16, mục 6 | Đăng ký nơi khám chữa bệnh ban đầu gần nhà, là nơi sẽ theo dõi bệnh mạn tính cho bạn; chuyển chỗ ở thì khai báo tạm trú để khám ở nơi mới vẫn được hưởng đủ bảo hiểm | …Xem… |
+| Ba tháng đầu | Chương 16, mục 2 | Đã có chẩn đoán xác định gút, viêm gan B mạn, phổi tắc nghẽn mạn tính, ung thư hay đái tháo đường có biến chứng: hỏi xem bạn có được khám thẳng ở bệnh viện cấp cơ bản và được cấp phiếu chuyển dùng một năm không | …Xem… |
+| Ba tháng đầu | Chương 7, mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng; cả nhà mua cùng năm thì từ người thứ hai trở đi được giảm | …Xem… |
+| Ba tháng đầu | Chương 2, mục 9 | Đổi muối ăn trong nhà sang muối ít natri (muối có kali), nhất là nhà có người từng đột quỵ hoặc người từ 60 tuổi bị tăng huyết áp | …Xem… |
+| Ba tháng đầu | Chương 2, mục 11 | Mỗi ngày đi bộ đủ 7.000–8.000 bước, hoặc mỗi tuần đi bộ nhanh tổng cộng 150–300 phút | …Xem… |
+| Ba tháng đầu | Chương 2, mục 19 | Uống ít hoặc không uống rượu bia | …Xem… |
+| Ba tháng đầu | Chương 2, mục 20 | Người ngày nào cũng uống rượu, hễ ngừng là run tay, tim đập nhanh thì đừng tự cai ở nhà | …Xem… |
+| Ba tháng đầu | Chương 16, mục 4 | Đừng bỏ điều trị chính thống để thử bài thuốc truyền miệng hay thực phẩm chức năng | …Xem… |
+| Ba tháng đầu | Chương 6, mục 10 | Đừng bỏ nhiều tiền mua thực phẩm chức năng, cao bổ, đồ bổ để "bồi bổ cơ thể" | …Xem… |
+| Ba tháng đầu | Chương 16, mục 9 | Đã chẩn đoán gút, có hạt tophi, phim chụp thấy xương bị bào mòn hoặc mỗi năm lên cơn từ 2 lần trở lên thì uống thuốc hạ axit uric lâu dài, giữ axit uric máu dưới 360 µmol/L | …Xem… |
+| Ba tháng đầu | Chương 34, mục 1 | Trước khi uống cùng lúc hai loại thuốc cảm hoặc thuốc giảm đau, đọc bảng thành phần: chỉ một loại được có paracetamol; lỡ uống quá liều thì đi viện ngay trong ngày, kể cả khi chưa thấy khó chịu | …Xem… |
+| Ba tháng đầu | Chương 34, mục 3 | Người từ 60 tuổi, từng xuất huyết dạ dày, đang uống thuốc chống đông hoặc corticoid thì hỏi bác sĩ trước khi uống thuốc giảm đau nhóm ibuprofen | …Xem… |
+| Ba tháng đầu | Chương 16, mục 10 | Đã từng bị gút thì khi đi nhậu, ăn nướng, ăn lẩu, đừng ăn một bữa thật nhiều thịt và hải sản, uống ít rượu bia | …Xem… |
+| Khi bệnh đã ổn định | Chương 16, mục 5 | Bệnh mạn tính đã ổn định: hỏi bác sĩ kê đơn dài ngày (tối đa 90 ngày với bệnh trong danh mục) và xin chuyển về trạm y tế nơi bạn đăng ký ban đầu để lĩnh thuốc | …Xem… |
+| Khi bệnh đã ổn định | Chương 16, mục 3 | Tái khám đúng khoảng cách bác sĩ hẹn, ghi kết quả mỗi lần vào cùng một cuốn sổ, mang kết quả cũ khi đi khám nơi khác | …Xem… |
+| Khi bệnh đã ổn định | Chương 5, mục 11 | Khi được kê đơn hoặc đi mua thuốc, hỏi có thuốc khác hãng cùng hoạt chất, cùng hàm lượng, giá rẻ hơn không | …Xem… |
+| Khi bệnh đã ổn định | Chương 16, mục 7 | Mới chẩn đoán đái tháo đường thì khám đáy mắt một lần, sau đó khám theo hẹn của bác sĩ; mỗi năm khám bàn chân một lần | …Xem… |
+| Khi bệnh đã ổn định | Chương 16, mục 13 | Có đái tháo đường (típ 1 thì từ năm thứ 5 của bệnh) hoặc tăng huyết áp thì mỗi năm xét nghiệm tỷ số albumin/creatinin niệu và creatinin máu để phát hiện sớm bệnh thận mạn | …Xem… |
+| Khi bệnh đã ổn định | Chương 16, mục 9 | Đã chẩn đoán gút, có hạt tophi, phim chụp thấy xương bị bào mòn hoặc mỗi năm lên cơn từ 2 lần trở lên thì uống thuốc hạ axit uric lâu dài, giữ axit uric máu dưới 360 µmol/L | …Xem… |
+| Khi bệnh đã ổn định | Chương 16, mục 8 | Đã từng bị sỏi thận thì uống nước để mỗi ngày đạt 2,5–3 lít, ăn muối dưới 6 gam | …Xem… |
+| Khi bệnh đã ổn định | Chương 1, mục 20 | Người có bệnh tim mạch và người cao tuổi tiêm vắc xin cúm mỗi năm | …Xem… |
+| Khi bệnh đã ổn định | Chương 24, mục 1 | Ốm thông thường thì khám ở cơ sở trước, cần lên bệnh viện lớn thì xin giấy chuyển cơ sở (chuyển tuyến), để bảo hiểm y tế trả đủ mức | …Xem… |
+| Khi bệnh đã ổn định | Chương 24, mục 2 | Định tự lên bệnh viện lớn ở tỉnh khác, ở Hà Nội hay TP.HCM mà không có giấy chuyển: hỏi trước bảo hiểm y tế trả bao nhiêu phần | …Xem… |
+
+## docs/truoc-khi-doi-viec-doi-thanh-pho
+
+| Ở đâu | Tham chiếu | Trỏ tới mục | Ngữ cảnh |
+| --- | --- | --- | --- |
+| Trước khi quyết định: khoản sứ | Chương 2, mục 39 | Làm ca đêm càng nhiều năm, nguy cơ tim mạch càng cao; đổi được vị trí thì đổi sớm | …Xem… |
+| Trước khi quyết định: khoản sứ | Chương 3, mục 13 | Đừng cứ tăng mãi giờ làm mỗi tuần: quá khoảng 49 giờ, làm thêm một giờ ra thêm càng ít việc | …Xem… |
+| Trước khi quyết định: khoản sứ | Chương 19, mục 9 | Làm việc có bụi, tiếng ồn, hoá chất thì công ty phải cho khám sức khỏe trước khi bố trí làm, khám định kỳ ít nhất 6 tháng một lần và khám phát hiện bệnh nghề nghiệp; công ty trả tiền, bạn giữ một bản kết quả | …Xem… |
+| Trước khi quyết định: con ngườ | Chương 19, mục 15 | Bị cấp trên, đồng nghiệp chửi bới, làm nhục, bắt nạt hay quấy rối tình dục kéo dài thì đừng cắn răng chịu: ghi lại từng lần, rồi báo theo đúng loại hành vi | …Xem… |
+| Trước khi quyết định: con ngườ | Chương 22, mục 8 | Coi việc gặp gỡ mọi người đều đặn là một khoản chi cho sức khoẻ, đừng chỉ tìm người khi buồn: người ít giao tiếp có nguy cơ tử vong cao hơn, dù chưa tách được cái nào là nguyên nhân | …Xem… |
+| Trước khi quyết định: con ngườ | Chương 10, mục 6 | Khi cân nhắc yêu xa, đừng ngại khoảng cách mà hãy chuẩn bị cho 3 tháng đầu sau khi chuyển về gần nhau | …Xem… |
+| Trước khi quyết định: con ngườ | Chương 29, mục 12 | Ba tháng đầu sau biến cố, hoãn mọi quyết định lớn không đảo ngược được | …Xem… |
+| Trước khi quyết định: con ngườ | Chương 3, mục 10 | Khuya rồi thì đừng ra quyết định lớn, đừng gửi tin nhắn quan trọng | …Xem… |
+| Trước khi quyết định: khoản th | Chương 4, mục 18 | Khi chọn chỗ ở, đặt thời gian đi làm lên hàng đầu, rút ngắn thời gian đi một chiều | …Xem… |
+| Trước khi quyết định: khoản th | Chương 4, mục 18 | Khi chọn chỗ ở, đặt thời gian đi làm lên hàng đầu, rút ngắn thời gian đi một chiều | …Xem… |
+| Trước khi quyết định: khoản th | Chương 4, mục 3 | Khi quyết định có làm tiếp không, chỉ xem phần sẽ phải bỏ thêm và phần sẽ thu về, không xem đã bỏ vào bao nhiêu | …Xem… |
+| Trước khi quyết định: khoản th | Chương 4, mục 2 | Trước khi bắt đầu một việc, viết sẵn điều kiện dừng | …Xem… |
+| Trước khi quyết định: khoản ti | Chương 5, mục 25 | Để dành quỹ dự phòng bằng 3 đến 6 tháng chi tiêu, gửi ở nơi rút ra được ngay | …Xem… |
+| Trước khi quyết định: khoản ti | Chương 23, mục 12 | Đừng coi «trên mạng nói lương cao» là nghề đang thiếu người; xem thống kê thu nhập chính thức và hỏi trung tâm dịch vụ việc làm của tỉnh | …Xem… |
+| Trước khi quyết định: khoản ti | Chương 7, mục 16 | Ép tiền ở và tiền ăn xuống thấp nhất: thuê ghép theo tháng thay vì thuê theo ngày, tự nấu thay vì gọi đồ ăn | …Xem… |
+| Trước khi quyết định: khoản ti | Chương 31, mục 10 | Làm tự do thì tự đóng bảo hiểm xã hội tự nguyện và bảo hiểm y tế; nhưng làm thuê có lương, có người quản lý từ 1 tháng trở lên thì nơi làm việc phải đóng bảo hiểm xã hội bắt buộc, dù hợp đồng gọi tên gì | …Xem… |
+| Trước khi quyết định: khoản ti | Chương 31, mục 10 | Làm tự do thì tự đóng bảo hiểm xã hội tự nguyện và bảo hiểm y tế; nhưng làm thuê có lương, có người quản lý từ 1 tháng trở lên thì nơi làm việc phải đóng bảo hiểm xã hội bắt buộc, dù hợp đồng gọi tên gì | …Xem… |
+| Trước khi quyết định: khoản ti | Chương 23, mục 6 | Tự tính «học tiếp hay đi làm» thành một bài toán: tiền lương mấy năm đi làm sớm, so với phần chênh thu nhập mỗi năm trong mấy chục năm sau | …Xem… |
+| Trước khi quyết định: khoản ti | Chương 7, mục 2 | Bị nợ lương thì trong 6 tháng yêu cầu hoà giải viên lao động qua UBND xã hoặc Sở Nội vụ; hoà giải không xong thì kiện ra toà, người lao động đòi lương được miễn án phí | …Muốn nghỉ vì công ty nợ lương thì đọc trước… |
+| Trước khi quyết định: khoản ti | Chương 19, mục 20 | Công ty không đóng hay đóng thiếu bảo hiểm xã hội thì báo cơ quan bảo hiểm xã hội hoặc thanh tra lao động để công ty đóng bù; thời gian không được đóng bảo hiểm thất nghiệp vẫn tính trợ cấp thôi việc khi nghỉ | …Xem… |
+| Trước khi nộp đơn nghỉ | Chương 19, mục 7 | Bị công ty ép nghỉ thì đừng ký ngay đơn tự xin nghỉ hay biên bản thoả thuận nghỉ việc; tự muốn nghỉ thì báo trước bằng văn bản đủ 45 ngày, 30 ngày hoặc 3 ngày làm việc | …Xem… |
+| Trước khi nộp đơn nghỉ | Chương 19, mục 7 | Bị công ty ép nghỉ thì đừng ký ngay đơn tự xin nghỉ hay biên bản thoả thuận nghỉ việc; tự muốn nghỉ thì báo trước bằng văn bản đủ 45 ngày, 30 ngày hoặc 3 ngày làm việc | …Xem… |
+| Trước khi nộp đơn nghỉ | Chương 11, mục 12 | Đọc kỹ điều khoản «không làm cho đối thủ sau khi nghỉ việc» trước khi ký hợp đồng lao động; luật Việt Nam chỉ ghi rõ thoả thuận bảo vệ bí mật kinh doanh, còn hiệu lực của điều khoản cấm làm cho đối thủ thì chưa có hướng dẫn thống nhất | …Xem… |
+| Trước khi nộp đơn nghỉ | Chương 19, mục 21 | Nghỉ việc mà công ty đòi «phạt hợp đồng», giữ lương hay trừ lương: hỏi khoản đó dựa vào văn bản nào; luật chỉ cho đòi lại chi phí đào tạo có hợp đồng đào tạo, và đòi bồi thường khi bạn tự nghỉ trái luật | …Xem… |
+| Trước khi nộp đơn nghỉ | Chương 19, mục 2 | Làm đủ 12 tháng cho một chủ thì có ít nhất 12 ngày nghỉ hằng năm hưởng nguyên lương; nghỉ việc mà chưa nghỉ hết thì đòi tiền lương những ngày đó | …Xem… |
+| Trước khi nộp đơn nghỉ | Chương 19, mục 1 | Làm thêm giờ phải được bạn đồng ý và trả ít nhất 150% vào ngày thường, 200% vào ngày nghỉ hằng tuần, 300% vào ngày lễ, tết; công ty không trả thì yêu cầu hoà giải hoặc báo Sở Nội vụ | …Xem… |
+| Trước khi nộp đơn nghỉ | Chương 8, mục 18 | Bị nợ tiền thì khởi kiện trong 3 năm; thời hiệu khởi kiện chỉ tính lại khi người nợ nhận nợ hoặc trả một phần; tranh chấp lao động có mốc 6 tháng, 1 năm | …và… |
+| Trước khi nộp đơn nghỉ | Chương 19, mục 8 | Trước khi nghỉ việc, lưu lại hợp đồng, bảng kê trả lương, bảng chấm công, quá trình đóng bảo hiểm và tin nhắn công việc | …Xem… |
+| Trước khi nộp đơn nghỉ | Chương 8, mục 39 | Cuộc gọi, buổi nói chuyện có thể dẫn tới tranh chấp thì ghi âm lại; giữ file gốc, ghi rõ ghi lúc nào, ở đâu, với ai, và không tung lên mạng | …Xem… |
+| Những ngày rời chỗ cũ | Chương 19, mục 16 | Nghỉ việc thì đòi đủ ba thứ: giấy xác nhận nghỉ việc (thông báo chấm dứt hợp đồng bằng văn bản), sổ bảo hiểm xã hội đã chốt thời gian đóng, và tiền thanh toán trong 14 ngày làm việc | …Xem… |
+| Những ngày rời chỗ cũ | Chương 11, mục 6 | Nghỉ việc thì bàn giao sạch tài khoản và quyền truy cập; không xoá dữ liệu, không cài cửa hậu, không đổi mật khẩu khoá hệ thống, kể cả khi công ty nợ lương | …Xem… |
+| Những ngày rời chỗ cũ | Chương 11, mục 7 | Nghỉ việc không mang theo mã nguồn, danh sách khách hàng hay tài liệu kỹ thuật; không tải lên đám mây cá nhân và không dùng lại ở công ty mới | …Xem… |
+| Những ngày rời chỗ cũ | Chương 19, mục 9 | Làm việc có bụi, tiếng ồn, hoá chất thì công ty phải cho khám sức khỏe trước khi bố trí làm, khám định kỳ ít nhất 6 tháng một lần và khám phát hiện bệnh nghề nghiệp; công ty trả tiền, bạn giữ một bản kết quả | …Xem… |
+| Những ngày rời chỗ cũ | Chương 19, mục 17 | Nhận trợ cấp thôi việc, trợ cấp mất việc làm thì không phải nộp thuế thu nhập cá nhân, kể cả phần công ty trả cao hơn mức luật theo quy chế; thấy bị khấu trừ thuế thì hỏi lại | …Xem… |
+| Những ngày rời chỗ cũ | Chương 7, mục 1 | Mất việc thì trong 3 tháng nộp hồ sơ hưởng trợ cấp thất nghiệp, nộp online được | …Xem… |
+| Những ngày rời chỗ cũ | Chương 29, mục 3 | Mất việc rồi thì trước hết giữ giờ giấc, giữ thẻ bảo hiểm y tế và xếp lịch tìm việc cố định; đừng ở lì trong nhà cả ngày | …Xem… |
+| Khi ký hợp đồng ở chỗ mới | Chương 8, mục 16 | Đọc hết nội dung rồi mới ký; không ký vào giấy trắng hay văn bản còn chỗ trống, và giữ lại một bản đã ký | …Xem… |
+| Khi ký hợp đồng ở chỗ mới | Chương 19, mục 24 | Ký hợp đồng lao động xong thì giữ một bản của mình; chưa được đưa thì nhắn yêu cầu ngay hôm đó, nói rõ những ô nào còn trống lúc ký | …Xem… |
+| Khi ký hợp đồng ở chỗ mới | Chương 19, mục 3 | Thử việc tối đa 60 ngày với việc cần trình độ cao đẳng trở lên, 30 ngày với trung cấp, công nhân kỹ thuật, 6 ngày làm việc với việc khác; lương thử việc ít nhất 85% và mỗi công việc chỉ thử một lần | …Xem… |
+| Khi ký hợp đồng ở chỗ mới | Chương 19, mục 19 | Làm việc từ 1 tháng trở lên mà chưa có hợp đồng lao động bằng văn bản thì đề nghị ký ngay; hợp đồng có thời hạn đã hết mà bạn vẫn làm, quá 30 ngày không ký mới thì thành hợp đồng không xác định thời hạn | …Xem… |
+| Khi ký hợp đồng ở chỗ mới | Chương 11, mục 13 | Mã nguồn viết theo nhiệm vụ công ty giao thuộc về công ty; dự án cá nhân, kể cả dự án mã nguồn mở, thì làm bằng thời gian và máy của mình, không trộn mã công ty | …Xem… |
+| Khi ký hợp đồng ở chỗ mới | Chương 11, mục 12 | Đọc kỹ điều khoản «không làm cho đối thủ sau khi nghỉ việc» trước khi ký hợp đồng lao động; luật Việt Nam chỉ ghi rõ thoả thuận bảo vệ bí mật kinh doanh, còn hiệu lực của điều khoản cấm làm cho đối thủ thì chưa có hướng dẫn thống nhất | …Xem… |
+| Tìm chỗ ở ở thành phố mới | Chương 22, mục 9 | Chọn chỗ ở thì tính cả cây xanh xung quanh, nhưng đừng trông vào chuyện «năng ra công viên» để sống lâu | …Xem… |
+| Tìm chỗ ở ở thành phố mới | Chương 15, mục 1 | Thuê nhà thì ghi vào hợp đồng số tiền cọc, ngày trả cọc và những trường hợp bị trừ cọc; chụp ảnh tình trạng phòng lúc nhận | …Xem… |
+| Tìm chỗ ở ở thành phố mới | Chương 15, mục 5 | Trước khi thuê nhà, xem căn cước và giấy chứng nhận (sổ đỏ, sổ hồng) của người cho thuê; người đứng ra cho thuê không phải chủ thì đòi giấy đồng ý của chủ; mọi khoản tiền đều chuyển khoản, ghi nội dung | …Xem… |
+| Tìm chỗ ở ở thành phố mới | Chương 15, mục 3 | Thuê nhà qua môi giới thì chuyển tiền cọc, tiền thuê thẳng vào tài khoản của chủ nhà; đừng đưa tiền cho người môi giới cầm hộ | …Xem… |
+| Tìm chỗ ở ở thành phố mới | Chương 15, mục 7 | Thuê phòng ở chung cư mini, nhà trọ nhiều tầng thì xem trước lối thoát khi cháy: có lối ra thứ hai không, khung sắt cửa sổ có mở được không, xe máy có để chắn lối ra không | …Xem… |
+| Tìm chỗ ở ở thành phố mới | Chương 15, mục 4 | Nhà đang thuê bị chủ bán, chủ mất, hay bị ngân hàng xử lý tài sản thế chấp, bạn vẫn được thuê đến hết hạn hợp đồng | …Xem… |
+| Tìm chỗ ở ở thành phố mới | Chương 15, mục 2 | Thuê nhà mà bị chủ nhà cắt điện nước, thay khoá, doạ đuổi đi khi hợp đồng còn hạn, thì gọi công an và giữ bằng chứng; đừng tự xô xát | …Xem… |
+| Tìm chỗ ở ở thành phố mới | Chương 7, mục 15 | Thiếu chỗ ở thì nộp đơn thuê nhà ở xã hội trước | …Xem… |
+| Tìm chỗ ở ở thành phố mới | Chương 15, mục 6 | Mua nhà cũ qua môi giới thì trả tiền vào tài khoản đứng tên người bán, trả phần lớn khi ký hợp đồng công chứng; phí môi giới trả cho doanh nghiệp môi giới qua tài khoản | …Xem… |
+| Tìm chỗ ở ở thành phố mới | Chương 15, mục 8 | Mua đất ở quê để làm nhà thì chỉ mua đất đã có giấy chứng nhận ghi là đất ở; mua đất nông nghiệp về tự xây nhà là bị phạt và buộc trả lại đất như cũ | …Xem… |
+| Sau khi chuyển đến: bảo hiểm v | Chương 19, mục 18 | Đổi chỗ làm, chuyển sang tỉnh khác thì báo nơi làm mới số sổ bảo hiểm xã hội cũ để đóng tiếp, không cần làm thủ tục chuyển bảo hiểm xã hội; xem lại quá trình đóng trên VssID | …Xem… |
+| Sau khi chuyển đến: bảo hiểm v | Chương 7, mục 17 | Bị gián đoạn đóng bảo hiểm xã hội thì đừng vội rút một lần: thời gian đã đóng được bảo lưu và cộng dồn | …Xem… |
+| Sau khi chuyển đến: bảo hiểm v | Chương 19, mục 18 | Đổi chỗ làm, chuyển sang tỉnh khác thì báo nơi làm mới số sổ bảo hiểm xã hội cũ để đóng tiếp, không cần làm thủ tục chuyển bảo hiểm xã hội; xem lại quá trình đóng trên VssID | …Xem… |
+| Sau khi chuyển đến: bảo hiểm v | Chương 16, mục 6 | Đăng ký nơi khám chữa bệnh ban đầu gần nhà, là nơi sẽ theo dõi bệnh mạn tính cho bạn; chuyển chỗ ở thì khai báo tạm trú để khám ở nơi mới vẫn được hưởng đủ bảo hiểm | …Xem… |
+| Sau khi chuyển đến: bảo hiểm v | Chương 7, mục 9 | Không có bảo hiểm y tế qua nơi làm việc thì mua bảo hiểm y tế hộ gia đình và đóng liên tục; hộ cận nghèo được Nhà nước hỗ trợ tiền đóng; cả nhà mua cùng năm thì từ người thứ hai trở đi được giảm | …Xem… |
+| Sau khi chuyển đến: bảo hiểm v | Chương 16, mục 2 | Đã có chẩn đoán xác định gút, viêm gan B mạn, phổi tắc nghẽn mạn tính, ung thư hay đái tháo đường có biến chứng: hỏi xem bạn có được khám thẳng ở bệnh viện cấp cơ bản và được cấp phiếu chuyển dùng một năm không | …Xem… |
+| Sau khi chuyển đến: bảo hiểm v | Chương 24, mục 2 | Định tự lên bệnh viện lớn ở tỉnh khác, ở Hà Nội hay TP.HCM mà không có giấy chuyển: hỏi trước bảo hiểm y tế trả bao nhiêu phần | …Xem… |
+| Sau khi chuyển đến: bảo hiểm v | Chương 24, mục 3 | Mỗi lần khám, chữa bệnh xong, tự giữ một bản bệnh án, kết quả xét nghiệm, phim chụp | …Xem… |
+| Sau khi chuyển đến: bảo hiểm v | Chương 5, mục 2 | Mỗi năm tự quyết toán thuế thu nhập cá nhân nếu bạn có khoản được giảm trừ mà nơi làm việc chưa tính | …Xem… |
+
+## docs/viec-can-lam-truoc-sau-khi-sinh
+
+| Ở đâu | Tham chiếu | Trỏ tới mục | Ngữ cảnh |
+| --- | --- | --- | --- |
+| 1. Khi chuẩn bị có thai | Chương 27, mục 1 | Định có thai thì uống mỗi ngày 0,4 mg axit folic, bắt đầu ít nhất 1 tháng trước khi có thai | …Xem… |
+| 1. Khi chuẩn bị có thai | Chương 27, mục 11 | Trước khi có thai thì kiểm tra thẻ bảo hiểm y tế còn hạn; chưa có thì mua sớm, vì người mua theo hộ gia đình lần đầu phải chờ 30 ngày thẻ mới dùng được | …Xem… |
+| 1. Khi chuẩn bị có thai | Chương 18, mục 2 | Đóng bảo hiểm xã hội bắt buộc đủ 6 tháng trước khi sinh thì mẹ được nghỉ sinh 6 tháng (con thứ hai 7 tháng) hưởng bằng mức lương bình quân đóng bảo hiểm; bố được nghỉ 5 đến 14 ngày làm việc | …Xem… |
+| 1. Khi chuẩn bị có thai | Chương 2, mục 2 | Không hút thuốc trong nhà và trên xe ô tô, cũng đừng để khách hút trong nhà | …Xem… |
+| 1. Khi chuẩn bị có thai | Chương 5, mục 35 | Nhà có người sống nhờ thu nhập của bạn thì mua bảo hiểm tử kỳ cho người kiếm tiền trước, đừng mua cho con trước | …Xem… |
+| 2. Sau khi có thai, trước khi  | Chương 27, mục 2 | Biết có thai thì đi khám thai lần đầu trong 12 tuần đầu, xin sổ theo dõi sức khoẻ bà mẹ và trẻ em, rồi khám thai định kỳ bằng thẻ bảo hiểm y tế | …Xem… |
+| 2. Sau khi có thai, trước khi  | Chương 27, mục 3 | Ngay lần khám thai đầu tiên, xét nghiệm HIV, giang mai và viêm gan B; mẹ dương tính vẫn có cách chặn lây sang con | …Xem… |
+| 2. Sau khi có thai, trước khi  | Chương 27, mục 4 | Suốt thai kỳ không hút một điếu thuốc, không uống một ngụm rượu bia; người nhà cũng không hút thuốc trong nhà | …Xem… |
+| 2. Sau khi có thai, trước khi  | Chương 27, mục 5 | Có yếu tố nguy cơ cao bị tiền sản giật thì từ sau tuần thai thứ 12 uống aspirin liều thấp mỗi ngày theo đơn bác sĩ | …Xem… |
+| 2. Sau khi có thai, trước khi  | Chương 27, mục 6 | Từ tuần thai thứ 24 trở đi làm một lần xét nghiệm sàng lọc đái tháo đường thai kỳ, đừng ngại uống nước đường | …Xem… |
+| 2. Sau khi có thai, trước khi  | Chương 34, mục 5 | Mang thai từ tuần 20 trở đi thì đừng tự uống thuốc giảm đau nhóm ibuprofen | …Xem… |
+| 2. Sau khi có thai, trước khi  | Chương 27, mục 7 | Thuộc lòng danh sách các dấu hiệu «phải đến viện ngay», áp dụng cả khi mang thai và trong 1 năm sau sinh | …Xem… |
+| 2. Sau khi có thai, trước khi  | Chương 27, mục 9 | Muốn đẻ không đau thì nói thẳng với bác sĩ; gây tê ngoài màng cứng không làm tăng nguy cơ phải mổ | …Xem… |
+| 2. Sau khi có thai, trước khi  | Chương 27, mục 10 | Không có chỉ định y khoa thì đừng tự xin mổ lấy thai, cũng đừng mổ để chọn ngày giờ đẹp | …Xem… |
+| 2. Sau khi có thai, trước khi  | Chương 27, mục 11 | Trước khi có thai thì kiểm tra thẻ bảo hiểm y tế còn hạn; chưa có thì mua sớm, vì người mua theo hộ gia đình lần đầu phải chờ 30 ngày thẻ mới dùng được | …Xem… |
+| 2. Sau khi có thai, trước khi  | Chương 18, mục 2 | Đóng bảo hiểm xã hội bắt buộc đủ 6 tháng trước khi sinh thì mẹ được nghỉ sinh 6 tháng (con thứ hai 7 tháng) hưởng bằng mức lương bình quân đóng bảo hiểm; bố được nghỉ 5 đến 14 ngày làm việc | …Xem… |
+| 2. Sau khi có thai, trước khi  | Chương 18, mục 3 | Biết điều này: chủ sử dụng lao động không được sa thải hay đơn phương chấm dứt hợp đồng vì bạn kết hôn, mang thai, nghỉ sinh hoặc đang nuôi con dưới 12 tháng | …Xem… |
+| 2. Sau khi có thai, trước khi  | Chương 20, mục 11 | Đồ lớn cho trẻ xét theo thứ tự «mượn, mua lại đồ cũ, mua mới», đừng sắm đủ một lần; nệm thì mua mới, ghế ô tô trẻ em cũ phải kiểm tra kỹ rồi mới dùng | …Xem… |
+| 2. Sau khi có thai, trước khi  | Chương 20, mục 10 | Mua bỉm (tã) không theo nhãn hiệu mà theo ba việc: vừa người con, thay đủ thường xuyên, mua thử gói nhỏ trước | …Xem… |
+| 2. Sau khi có thai, trước khi  | Chương 27, mục 12 | Trước khi ra viện, nhận giấy chứng sinh của con và đọc lại từng chữ; nghĩ sẵn tên con, tên phải bằng tiếng Việt, không dùng số hay ký hiệu | …Xem… |
+| 3. Khi nằm viện sinh | Chương 27, mục 8 | Vỡ ối thì nằm xuống tại chỗ, kê cao mông, gọi 115; đừng đi lại, đừng tắm | …Xem… |
+| 3. Khi nằm viện sinh | Chương 20, mục 4 | Cho con bú mẹ trong giờ đầu sau sinh, chỉ bú mẹ hoàn toàn trong 6 tháng đầu, không cho uống cả nước; đủ 6 tháng thì cho ăn dặm và tiếp tục cho bú | …Xem… |
+| 3. Khi nằm viện sinh | Chương 20, mục 2 | Tiêm mũi vắc xin viêm gan B đầu tiên cho trẻ trong vòng 24 giờ sau sinh; mẹ có HBsAg dương tính thì con được tiêm thêm huyết thanh kháng viêm gan B | …Xem… |
+| 3. Khi nằm viện sinh | Chương 20, mục 7 | Đồng ý cho con tiêm vitamin K lúc mới sinh, trước khi ra viện hỏi lại xem đã tiêm chưa | …Xem… |
+| 3. Khi nằm viện sinh | Chương 27, mục 13 | Đồng ý cho con lấy máu gót chân và đo thính lực để sàng lọc sơ sinh; từ 1/1/2027, mọi trẻ sơ sinh được Nhà nước hỗ trợ gói 5 bệnh cơ bản | …Xem… |
+| 4. Trước khi ra viện | Chương 27, mục 12 | Trước khi ra viện, nhận giấy chứng sinh của con và đọc lại từng chữ; nghĩ sẵn tên con, tên phải bằng tiếng Việt, không dùng số hay ký hiệu | …Xem… |
+| 4. Trước khi ra viện | Chương 27, mục 14 | Con sơ sinh phải khám hay nằm viện khi chưa có thẻ bảo hiểm y tế: đưa giấy chứng sinh (bản gốc hoặc bản chụp) để được hưởng bảo hiểm y tế, không cần đợi làm xong khai sinh | …Xem… |
+| 4. Trước khi ra viện | Chương 1, mục 10 | Đi ô tô cùng trẻ dưới 10 tuổi thì cho trẻ ngồi ghế an toàn ở hàng sau, không bế trên tay | …Xem… |
+| 5. Hai tháng đầu sau sinh | Chương 27, mục 15 | Trong 60 ngày kể từ ngày sinh, đăng ký khai sinh cho con; làm trực tuyến trên VNeID hoặc Cổng Dịch vụ công quốc gia thì cùng lúc được đăng ký thường trú và cấp thẻ bảo hiểm y tế | …Xem… |
+| 5. Hai tháng đầu sau sinh | Chương 18, mục 2 | Đóng bảo hiểm xã hội bắt buộc đủ 6 tháng trước khi sinh thì mẹ được nghỉ sinh 6 tháng (con thứ hai 7 tháng) hưởng bằng mức lương bình quân đóng bảo hiểm; bố được nghỉ 5 đến 14 ngày làm việc | …Xem… |
+| 5. Hai tháng đầu sau sinh | Chương 18, mục 1 | Khi tính chuyện có con, cộng trước các khoản Nhà nước hỗ trợ: giảm trừ thuế 6,2 triệu đồng mỗi tháng cho mỗi con, bảo hiểm y tế miễn phí đến 6 tuổi, miễn học phí trường công | …Xem… |
+| 5. Hai tháng đầu sau sinh | Chương 20, mục 1 | Cho trẻ dưới 1 tuổi nằm ngửa khi ngủ, trên mặt phẳng cứng, ngủ chung phòng nhưng không chung giường với bố mẹ, trên giường không để đồ mềm | …Xem… |
+| 5. Hai tháng đầu sau sinh | Chương 20, mục 5 | Pha sữa bột bằng nước từ 70 ℃ trở lên, nhất là cho trẻ sinh non, nhẹ cân và dưới 2 tháng tuổi; pha xong để nguội mới cho bú, bú thừa thì đổ đi | …Xem… |
+| 5. Hai tháng đầu sau sinh | Chương 20, mục 8 | Trẻ dưới 3 tháng tuổi sốt từ 38 ℃ thì đưa đi viện ngay, không theo dõi ở nhà | …Xem… |
+| 5. Hai tháng đầu sau sinh | Chương 20, mục 9 | Mệt đến đâu, tức đến đâu cũng không lắc mạnh trẻ nhỏ | …Xem… |
+| 5. Hai tháng đầu sau sinh | Chương 27, mục 16 | Đừng bỏ các lần khám sau sinh trong 42 ngày đầu; mẹ buồn chán kéo dài, có ý nghĩ làm hại mình hay hại con thì nói ngay với nhân viên y tế | …Xem… |
+| 5. Hai tháng đầu sau sinh | Chương 27, mục 7 | Thuộc lòng danh sách các dấu hiệu «phải đến viện ngay», áp dụng cả khi mang thai và trong 1 năm sau sinh | …Xem… |
+| 6. Từ hai tháng đến khi con tr | Chương 20, mục 3 | Đưa con tiêm đủ các vắc xin miễn phí trong Chương trình tiêm chủng mở rộng; lỡ lịch thì chỉ tiêm bù các mũi còn thiếu, không tiêm lại từ đầu | …Xem… |
+| 6. Từ hai tháng đến khi con tr | Chương 20, mục 4 | Cho con bú mẹ trong giờ đầu sau sinh, chỉ bú mẹ hoàn toàn trong 6 tháng đầu, không cho uống cả nước; đủ 6 tháng thì cho ăn dặm và tiếp tục cho bú | …Xem… |
+| 6. Từ hai tháng đến khi con tr | Chương 20, mục 6 | Không cho trẻ dưới 1 tuổi ăn mật ong, kể cả rơ lưỡi bằng mật ong | …Xem… |
+| 6. Từ hai tháng đến khi con tr | Chương 20, mục 12 | Trẻ bị chàm nặng hoặc dị ứng trứng: đừng tránh đậu phộng, cho ăn sớm theo hướng dẫn của bác sĩ, nhưng tuyệt đối không cho ăn hạt nguyên | …Xem… |
+| 6. Từ hai tháng đến khi con tr | Chương 34, mục 4 | Trẻ dưới 2 tuổi bị cảm thì đừng tự cho uống thuốc cảm phối hợp và thuốc ho | …Xem… |
+| 6. Từ hai tháng đến khi con tr | Chương 1, mục 11 | Nhà có trẻ nhỏ thì lắp chặn mở cửa sổ hoặc lưới, khung chắn ban công; khung chắn phải có cửa mở được từ bên trong để thoát khi cháy | …Xem… |
+| 6. Từ hai tháng đến khi con tr | Chương 30, mục 5 | Trẻ dưới 2 tuổi không ngồi xem màn hình, trẻ 2 đến 4 tuổi xem không quá 1 giờ mỗi ngày, trẻ đi học thì hạn chế giờ xem màn hình để giải trí | …Xem… |
+| 6. Từ hai tháng đến khi con tr | Chương 18, mục 3 | Biết điều này: chủ sử dụng lao động không được sa thải hay đơn phương chấm dứt hợp đồng vì bạn kết hôn, mang thai, nghỉ sinh hoặc đang nuôi con dưới 12 tháng | …Xem… |
+| 6. Từ hai tháng đến khi con tr | Chương 5, mục 2 | Mỗi năm tự quyết toán thuế thu nhập cá nhân nếu bạn có khoản được giảm trừ mà nơi làm việc chưa tính | …Xem… |
