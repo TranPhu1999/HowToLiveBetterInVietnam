@@ -18,7 +18,7 @@ import { tmpdir } from 'node:os';
 import { createHash } from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
 import { zip } from '../lib/zip.mjs';
-import { ROOT, SITE, TITLE, read, readBook, COST_W, ratioOf, gitCommit, buildStamp } from '../lib/book.mjs';
+import { ROOT, SITE, BOOK_TITLE as TITLE, ORIGINAL, STAMP_TZ, read, readBook, COST_W, ratioOf, gitCommit, buildStamp } from '../lib/book.mjs';
 
 const OUT = resolve(ROOT, process.argv[2] ?? 'dist/HowToLiveBetter.apkg');
 const NOW = new Date();
@@ -32,11 +32,12 @@ const noteId = (sec, n) => 1759900100000 + Number(sec) * 1000 + Number(n);
 const cardId = (sec, n) => 1759900200000 + Number(sec) * 1000 + Number(n);
 
 // ---------- 读条目 ----------
-const FIELD = { 成本: 'cost', 说人话: 'human', 证据等级: 'grade', 备注: 'note' };
+// Nhãn trường tiếng Việt (VIETNAM.md); nhãn tiếng Trung giữ lại để đọc được bản cũ
+const FIELD = { 'Chi phí': 'cost', 'Nói dễ hiểu': 'human', 'Mức bằng chứng': 'grade', 'Ghi chú': 'note', 成本: 'cost', 说人话: 'human', 证据等级: 'grade', 备注: 'note' };
 
 function parseSection(md) {
   const head = md.match(/^# (\d+)\. (.+)$/m);
-  if (!head) throw new Error('节文件第三行应该是「# N. 节名」');
+  if (!head) throw new Error('Dòng thứ ba của file chương phải là «# N. Tên chương»');
   const entries = [];
   let e = null;
   for (const line of md.split('\n')) {
@@ -48,7 +49,7 @@ function parseSection(md) {
       for (const kv of tag[1].split(/\s+/)) { const [k, v] = kv.split('='); e[k] = v; }
       continue;
     }
-    const f = line.match(/^- (成本|说人话|证据等级|备注)：(.*)$/);
+    const f = line.match(/^- (Chi phí|Nói dễ hiểu|Mức bằng chứng|Ghi chú|成本|说人话|证据等级|备注)(?:: ?|：)(.*)$/);
     if (f) e[FIELD[f[1]]] = f[2].trim();
   }
   return { sec: head[1], name: head[2].trim(), entries };
@@ -63,7 +64,14 @@ const esc = s => String(s ?? '').replace(/\*\*/g, '').replace(/\\([*_])/g, '$1')
 const pad = n => String(n).padStart(2, '0');
 const deckName = s => `${TITLE}::${pad(s.sec)} ${s.name}`;
 
-const FIELDS = ['节', '标题', '说人话', '成本', '要点', '链接'];
+// Tên trường của loại ghi chú đổi sang tiếng Việt; Anki khớp trường khi nhập lại theo id loại ghi chú (MODEL_ID) và thứ tự trường, không theo tên.
+const FIELDS = ['Chuong', 'TieuDe', 'NoiDeHieu', 'ChiPhi', 'TomTat', 'Link'];
+// Giá trị trong thẻ ẩn 成本标签 giữ cú pháp tiếng Trung; chữ hiện cho người đọc dùng cùng cách gọi với index.html
+const RATIO_VI = { '极高': 'rất cao', '高': 'cao', '一般': 'bình thường' };
+const RATIO_TAG = { '极高': 'rat-cao', '高': 'cao', '一般': 'binh-thuong' };
+const LEVEL_VI = { '大': 'lớn', '中': 'vừa', '小': 'nhỏ' };
+const LENS_VI = { '死亡率': 'Đổi lấy tuổi thọ', '金钱': 'Đổi lấy tiền', '时间': 'Đổi lấy thời gian, sức lực', '自由': 'Đổi lấy tự do bản thân' };
+const LENS_TAG = { '死亡率': 'tuoi-tho', '金钱': 'tien', '时间': 'thoi-gian', '自由': 'tu-do' };
 const notes = [];
 let due = 0;
 for (const s of sections) {
@@ -71,30 +79,31 @@ for (const s of sections) {
     const cost = (COST_W.money[e.钱] ?? 0) + (COST_W.time[e.时间] ?? 0) + (COST_W.will[e.毅力] ?? 0);
     const ratio = e.收益 ? ratioOf(cost, e.收益) : '';
     const grade = (e.grade ?? '').match(/^[ABC]/)?.[0] ?? '';
-    const dispute = /^争议/.test(e.note ?? '');
+    const dispute = /^(?:Tranh cãi|争议)/.test(e.note ?? '');
     const points = [
-      ratio && `性价比${ratio}`,
-      e.收益 && `收益${e.收益}`,
-      e.口径 && `口径：${e.口径}`,
-      grade && `证据 ${grade} 级${dispute ? '（有争议）' : ''}`,
+      ratio && `Hiệu quả/chi phí: ${RATIO_VI[ratio] ?? ratio}`,
+      e.收益 && `Lợi ích ${LEVEL_VI[e.收益] ?? e.收益}`,
+      e.口径 && (LENS_VI[e.口径] ?? e.口径),
+      grade && `Bằng chứng mức ${grade}${dispute ? ' (có tranh cãi)' : ''}`,
     ].filter(Boolean).join(' · ');
     const url = `${SITE}#e-${s.sec}-${e.n}`;
     const fields = [
-      `第 ${s.sec} 节 · ${esc(s.name)} · 第 ${e.n} 条`,
+      `Chương ${s.sec} · ${esc(s.name)} · mục ${e.n}`,
       esc(e.title),
       esc(e.human || ''),
       esc(e.cost || ''),
       esc(points),
-      `<a href="${url}">在线版看全文和来源</a>`,
+      `<a href="${url}">Xem toàn văn và nguồn trên bản trực tuyến</a>`,
     ];
-    const tags = [`第${pad(s.sec)}节`, grade && `证据${grade}`, ratio && `性价比${ratio}`, e.口径 && `口径${e.口径}`, dispute && '争议']
+    // Thẻ Anki không được có dấu cách; dùng chữ ASCII cho dễ gõ khi lọc
+    const tags = [`chuong-${pad(s.sec)}`, grade && `bang-chung-${grade}`, ratio && `hieu-qua-${RATIO_TAG[ratio]}`, e.口径 && `doi-lay-${LENS_TAG[e.口径] ?? e.口径}`, dispute && 'tranh-cai']
       .filter(Boolean);
     notes.push({ s, e, fields, tags, due: due++ });
   }
 }
 
 // ---------- 笔记类型和牌组 ----------
-const CSS = `.card { font-family: "Segoe UI", -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+const CSS = `.card { font-family: "Segoe UI", -apple-system, Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
   font-size: 18px; line-height: 1.7; text-align: left; max-width: 40em; margin: 0 auto; padding: 0 12px; color: #213547; background: #fff; }
 .nightMode.card, .night_mode .card { color: rgba(255,255,245,.86); background: #1b1b1f; }
 .sec { font-size: 13px; color: #67676c; }
@@ -107,20 +116,20 @@ a { color: #3451b2; }
 .nightMode a, .night_mode a { color: #a8b1ff; }
 .nightMode .sec, .nightMode .hint, .nightMode .label { color: #98989f; }`;
 
-const QFMT = `<div class="sec">{{节}}</div>
-<div class="q">{{标题}}</div>
-<div class="hint">想一想：为什么值得做，要花多少代价？</div>`;
-const AFMT = `<div class="sec">{{节}}</div>
-<div class="q">{{标题}}</div>
+const QFMT = `<div class="sec">{{Chuong}}</div>
+<div class="q">{{TieuDe}}</div>
+<div class="hint">Thử nghĩ: vì sao đáng làm, phải bỏ ra bao nhiêu?</div>`;
+const AFMT = `<div class="sec">{{Chuong}}</div>
+<div class="q">{{TieuDe}}</div>
 <hr id="answer">
-{{#说人话}}<div class="label">说人话</div><div>{{说人话}}</div>{{/说人话}}
-{{#成本}}<div class="label">成本</div><div>{{成本}}</div>{{/成本}}
-<div class="points">{{要点}}</div>
-<div class="link">{{链接}}</div>`;
+{{#NoiDeHieu}}<div class="label">Nói dễ hiểu</div><div>{{NoiDeHieu}}</div>{{/NoiDeHieu}}
+{{#ChiPhi}}<div class="label">Chi phí</div><div>{{ChiPhi}}</div>{{/ChiPhi}}
+<div class="points">{{TomTat}}</div>
+<div class="link">{{Link}}</div>`;
 
 const model = {
-  id: MODEL_ID, name: `${TITLE}（问答卡）`, type: 0, mod: NOW_S, usn: -1, sortf: 1, did: ROOT_DECK_ID,
-  tmpls: [{ name: '问答', ord: 0, qfmt: QFMT, afmt: AFMT, did: null, bqfmt: '', bafmt: '' }],
+  id: MODEL_ID, name: `${TITLE} (thẻ hỏi đáp)`, type: 0, mod: NOW_S, usn: -1, sortf: 1, did: ROOT_DECK_ID,
+  tmpls: [{ name: 'Hỏi đáp', ord: 0, qfmt: QFMT, afmt: AFMT, did: null, bqfmt: '', bafmt: '' }],
   flds: FIELDS.map((name, ord) => ({ name, ord, sticky: false, rtl: false, font: 'Arial', size: 20, media: [] })),
   css: CSS, latexPre: '', latexPost: '', latexsvg: false, req: [[0, 'any', [1]]], tags: [], vers: [],
 };
@@ -130,9 +139,10 @@ const deck = (id, name, desc = '') => ({
   newToday: [0, 0], revToday: [0, 0], lrnToday: [0, 0], timeToday: [0, 0], extendNew: 0, extendRev: 0,
 });
 const commit = gitCommit();
-const rootDesc = `《${TITLE}》全书条目，一条一张卡，按节分子牌组。生成于 ${buildStamp()}（北京时间）`
-  + `${commit ? `，正文提交 ${commit.slice(0, 7)}` : ''}。正文会继续更新，以 <a href="${SITE}">在线版</a> 为准；`
-  + '重新下载导入会更新卡片内容，复习记录保留。';
+const rootDesc = `Toàn bộ các mục của «${TITLE}», mỗi mục một thẻ, mỗi chương một bộ thẻ con. Tạo lúc ${buildStamp()} (${STAMP_TZ})`
+  + `${commit ? `, commit nội dung ${commit.slice(0, 7)}` : ''}. Nội dung còn được cập nhật, hãy lấy <a href="${SITE}">bản trực tuyến</a> làm chuẩn. `
+  + 'Tải lại và nhập lại sẽ cập nhật nội dung thẻ, lịch sử ôn tập vẫn giữ. '
+  + `Dựa trên «${ORIGINAL.title}» của ${ORIGINAL.author} (<a href="${ORIGINAL.url}">${ORIGINAL.url}</a>), giấy phép CC BY 4.0.`;
 const decks = {
   1: deck(1, 'Default'),
   [ROOT_DECK_ID]: deck(ROOT_DECK_ID, TITLE, rootDesc),
@@ -207,4 +217,4 @@ writeFileSync(OUT, zip([
   { name: 'media', data: Buffer.from('{}') },
 ], NOW));
 const missing = notes.filter(x => !x.fields[2]).length;
-console.log(`已生成 ${OUT}：${sections.length} 节 ${notes.length} 张卡${missing ? `，其中 ${missing} 张缺说人话` : ''}`);
+console.log(`Đã tạo ${OUT}: ${sections.length} chương, ${notes.length} thẻ${missing ? `, trong đó ${missing} thẻ thiếu «Nói dễ hiểu»` : ''}`);

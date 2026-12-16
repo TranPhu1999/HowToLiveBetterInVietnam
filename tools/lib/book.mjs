@@ -6,9 +6,12 @@ import { fileURLToPath } from 'node:url';
 import { execSync } from 'node:child_process';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
-export const REPO = 'https://github.com/eternity4719/HowToLiveBetter';
-export const SITE = 'https://eternity4719.github.io/HowToLiveBetter/';
-export const TITLE = '高性价比人生指南';
+export const REPO = 'https://github.com/TranPhu1999/HowToLiveBetterInVietnam';
+export const SITE = 'https://meotomo.com/howtolivebetterinvietnam/';
+// Tên sách tiếng Việt; các bản xuất EPUB/PDF/Anki/skill import nó làm TITLE.
+export const BOOK_TITLE = 'Cẩm nang sống ở Việt Nam';
+// Tác phẩm gốc (CC BY 4.0), phải ghi nguồn ở mọi bản xuất
+export const ORIGINAL = { title: '高性价比人生指南', author: 'eternity4719', url: 'https://github.com/eternity4719/HowToLiveBetter' };
 export const RELEASE = `${REPO}/releases/download/epub-latest`;
 
 // 一律按 LF 交给各套构建：Windows 上 core.autocrlf=true 检出的是 CRLF，离线版脚本
@@ -26,13 +29,15 @@ export function gitCommit() {
 }
 
 // 正文一天可能改好几轮，只给日期分不出是哪一版，所以精确到分钟。
-// CI 跑在 UTC 上，统一按北京时间显示，免得下载的人按自己那边的日期对不上。
+// CI 跑在 UTC 上，统一按越南时间（UTC+7）显示，免得下载的人按自己那边的日期对不上。
+// Việt hoá: trước đây là giờ Bắc Kinh; nhãn hiển thị là STAMP_TZ.
+export const STAMP_TZ = 'giờ Việt Nam, UTC+7';
 export function buildStamp() {
-  return new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Shanghai', dateStyle: 'short', timeStyle: 'short' }).format(new Date());
+  return new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Ho_Chi_Minh', dateStyle: 'short', timeStyle: 'short' }).format(new Date());
 }
 
 export function stripBackLink(md) {
-  return md.replace(/^\[← 回总目录\]\([^)]*\)\s*\n/, '');
+  return md.replace(/^\[← (?:回总目录|Về mục lục)\]\([^)]*\)\s*\n/, '');
 }
 
 // README 里从某个标题到下一个标题之间的一段
@@ -42,17 +47,17 @@ export function readBook() {
   const between = (from, to) => {
     const a = lines.findIndex(l => l.startsWith(from));
     const b = lines.findIndex((l, i) => i > a && l.startsWith(to));
-    if (a < 0 || b < 0) throw new Error(`README 里找不到 ${from} 到 ${to} 这一段`);
+    if (a < 0 || b < 0) throw new Error(`README không có đoạn từ ${from} đến ${to}`);
     return lines.slice(a, b).join('\n');
   };
-  const description = between('# 高性价比人生指南', '[![')
-    .split('\n').slice(1).map(l => l.replace(/<[^>]+>/g, '').trim()).filter(Boolean).join('');
-  const frontMd = between('## 这本书想回答的问题', '## 目录');
-  const contentsMd = between('## 目录', '## 正文')
+  const description = between('# Cẩm nang sống ở Việt Nam', '[![')
+    .split('\n').slice(1).map(l => l.replace(/<[^>]+>/g, '').trim()).filter(Boolean).join(' ');  // tiếng Việt cần dấu cách giữa các đoạn
+  const frontMd = between('## Cuốn sách này muốn trả lời câu hỏi gì', '## Mục lục');
+  const contentsMd = between('## Mục lục', '## Nội dung chính')
     .split('\n\n').filter(p => !p.includes('index.html')).join('\n\n');
   const bookFiles = unique([...contentsMd.matchAll(/\]\((book\/[^)#]+\.md)\)/g)].map(m => m[1]));
   const docFiles = unique([...readme.matchAll(/\]\((docs\/[^)#/]+\.md)\)/g)].map(m => m[1]));
-  if (bookFiles.length === 0) throw new Error('README 目录里没找到 book/ 文件');
+  if (bookFiles.length === 0) throw new Error('Mục lục README không có file book/ nào');
   return { readme, description, frontMd, contentsMd, bookFiles, docFiles };
 }
 

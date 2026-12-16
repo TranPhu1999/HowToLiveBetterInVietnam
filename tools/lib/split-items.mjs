@@ -1,47 +1,80 @@
-// 把一行写到底的超长「收益 / 备注」和串成一行的「来源」，在换话题、换出处的地方拆成子条目。
-// 起因是一条「收益」常常一整段一千多字（比如第 31 节第 1 条把十二条路的门槛写在一行里），
-// 读的时候是一整块，找不到哪句讲哪条路。
+// Tách các trường «Lợi ích», «Ghi chú» viết liền một dòng rất dài, và trường «Nguồn» nối nhiều tài liệu
+// trên một dòng, thành các mục con ở chỗ chuyển sang một căn cứ mới hoặc một tài liệu mới.
+// Lý do: một trường «Lợi ích» thường dài một hai nghìn ký tự, đọc thành một khối liền, khó thấy câu nào
+// nói về nghiên cứu nào, điều luật nào.
 //
-// 只改版式，不动正文的字：拆出来的块按顺序拼回去和原文逐字相同（来源栏丢掉的只是分隔用的「；」）。
-// 正文 md 仍然一个字段一行，index.html 的按行解析、sync-stats 的链接计数都不受影响。
+// Chỉ đổi cách trình bày, không đổi chữ: các khối tách ra nối lại theo thứ tự phải trùng từng ký tự với
+// bản gốc (ở cột Nguồn, thứ bị bỏ chỉ là dấu «;» dùng để ngăn cách).
+// File md vẫn giữ mỗi trường một dòng, nên index.html đọc theo dòng và sync-stats đếm link không bị ảnh hưởng.
 //
-// 四个出口用同一套规则：EPUB、PDF 在构建时调 splitLongItems；检索网页和离线单文件在 index.html 里
-// 有一份同样的 splitGain / splitSrc。**改这里的规则要同步改 index.html 里那份**，
-// `node tools/check-split.mjs` 会拿全书逐条比对两边拆出来的结果。
+// Bốn đầu ra dùng cùng một bộ quy tắc: EPUB, PDF gọi splitLongItems khi build; trang tra cứu và bản
+// offline một file có bản sao splitGain / splitSrc trong index.html (đoạn giữa hai dấu // <split-rules>).
+// **Sửa quy tắc ở đây thì phải sửa y hệt bên index.html**; `node tools/check-split.mjs` so kết quả hai bên
+// trên từng trường của cả cuốn sách.
+//
+// Ngưỡng: bản tiếng Trung tách khi dài từ 300 chữ Hán, khối ngắn hơn 25 chữ thì gộp lại. Cùng một nội dung,
+// bản tiếng Việt dài khoảng 2,3 đến 2,9 lần (trung vị «Lợi ích» 343 → 1006 ký tự, «Ghi chú» 188 → 532),
+// nên đổi thành 800 và 80 ký tự (đếm bằng String.length, giống bản cũ).
 
-export const GAIN_MIN_LEN = 300;  // 收益、备注短于这个字数的不拆
-export const GAIN_MIN_CHUNK = 25; // 拆出来太短的块并回上一块
+export const GAIN_MIN_LEN = 800;  // Lợi ích, Ghi chú ngắn hơn số ký tự này thì không tách
+export const GAIN_MIN_CHUNK = 80; // khối tách ra ngắn hơn số này thì gộp vào khối trước
 
-// 句号之后，下一句以这些开头，就当作换了一条依据
+// Sau một dấu chấm kết thúc câu, câu tiếp theo mở đầu bằng một trong các mẫu này thì coi là sang căn cứ mới
 export const GAIN_TOPIC_START = [
-  /^[^，。「」《》：；（）的]{1,12}看(《|[^，。「」的]{0,10}法[：「（第])/, // 当兵看兵役法：/ 考公务员看《…》；排除「的」，免得「它看的是…疗法（」被认进来
-  /^《[^》]{2,40}》/,                                                 // 《某条例》……
-  /^(?!该|本|此|这|同|上述|但|而|所以|因此|并且|也)[一-龥]{1,12}法(第[一二三四五六七八九十百零]+条|「)/, // 刑法第…条 / 义务教育法「；「该办法第五条」「但刑法第…条」是接着上文，不算
-  /^(另一|另有一|还有一|再一|又一)(项|篇)/,                            // 另一项试验
-  /^(国内|国外|国内外)也有/,
-  /^案例[一二三四五六七八九十]/,
-  /^(同一天|同一试验|同一指南|同一研究)/,
-  /^(美国|英国|欧洲|世界卫生组织|WHO|中国)[^，。]{0,20}(指南|共识|建议|学会)/,
-  /^(先说|再说|最后说|先看|再看|最后看)/,
-  /^一(项|篇)[^，。]{0,20}(试验|研究|综述|分析|调查)/,
-  /^(芬兰|北欧|英国|美国|日本|韩国|瑞典|丹麦|挪威|德国|法国|澳大利亚|加拿大|荷兰|台湾|香港|上海|北京)[^，。]{0,25}(研究|数据库|试验|队列|调查)/,
+  // văn bản pháp luật mới: «Nghị định 168/2024/NĐ-CP …», «Bộ luật Hình sự, Điều 22 …», «Theo Thông tư 64/2025 …»,
+  // «Ở Việt Nam, Luật …». Sau tên loại văn bản phải là chữ hoa, chữ số hoặc «số», để «Luật cũng …», «Nghị định này …» không tính
+  /^(?:(?:Theo|Còn theo|Ngoài ra,? theo)\s+|(?:Ở|Tại) Việt Nam,?\s+(?:theo\s+)?)?(?:Bộ luật|Luật|Pháp lệnh|Hiến pháp|Nghị định|Nghị quyết|Thông tư(?: liên tịch)?|Quyết định|Công văn|Chỉ thị|Văn bản hợp nhất|Án lệ|Bản án|Quy chuẩn|Tiêu chuẩn)\s+(?:\p{Lu}|\d|số\s)/u,
+  // nghiên cứu khác: «Một nghiên cứu …», «Một phân tích gộp khác …», «Thêm một thử nghiệm …»
+  /^(?:Một|Thêm một|Còn một|Lại một)\s+(?:nghiên cứu|thử nghiệm|phân tích(?: gộp)?|tổng quan(?: hệ thống)?|tổng hợp|khảo sát|điều tra|báo cáo|đoàn hệ|bài tổng quan|bài báo|hướng dẫn)(?=[\s,:.;)]|$)/u,
+  // thứ tự: «Nghiên cứu thứ hai …», «Phân tích gộp thứ ba …», «Vụ thứ hai …»
+  /^(?:Nghiên cứu|Thử nghiệm|Phân tích(?: gộp)?|Tổng quan|Khảo sát|Điều tra|Báo cáo|Vụ(?: án| việc)?|Trường hợp|Bản án)\s+thứ\s+(?:hai|ba|tư|năm|sáu|bảy|tám|chín|mười|[2-9])(?=[\s,:.;)]|$)/u,
+  // vụ việc: «Vụ việc: theo Báo …», «Vụ khác …»
+  /^(?:Vụ|Vụ án|Vụ việc|Trường hợp)(?::|\s+khác)/u,
+  /^(?:Tổng quan|Bản tổng quan|Bài tổng quan)\s+Cochrane/u,
+  // hướng dẫn chuyên môn: «Hướng dẫn NICE …», «Hướng dẫn của Bộ Y tế …», «Hướng dẫn năm 2020 …»; «Hướng dẫn cũng …» không tính
+  /^(?:Hướng dẫn|Khuyến cáo|Khuyến nghị|Đồng thuận)\s+(?:của\s+|năm\s+)?(?:\p{Lu}|\d)/u,
+  // cơ quan y tế kèm hướng dẫn, báo cáo, số liệu trong vài chục ký tự đầu: «WHO khuyến cáo …», «Bộ Y tế chưa có khuyến nghị …»
+  /^(?:Tổ chức Y tế Thế giới|WHO|Trung tâm Kiểm soát[^.,]{0,40}|CDC|NICE|NHS|USPSTF|FDA|IARC|UNICEF|Bộ Y tế)[^.]{0,40}?(?:hướng dẫn|khuyến cáo|khuyến nghị|đồng thuận|báo cáo|thống kê|số liệu|dữ liệu|ước tính)/u,
+  // căn cứ ở một nước khác: «Ở Đan Mạch, một nghiên cứu …», «Ở Việt Nam, hướng dẫn năm 2014 của Bộ Y tế …»
+  /^(?:Ở|Tại)\s+(?:Mỹ|Hoa Kỳ|Anh|Pháp|Đức|Ý|Nhật(?: Bản)?|Hàn Quốc|Trung Quốc|Đài Loan|Hồng Kông|Singapore|Thái Lan|Úc|Canada|Hà Lan|Đan Mạch|Thuỵ Điển|Thụy Điển|Na Uy|Phần Lan|Thuỵ Sĩ|Thụy Sĩ|Tây Ban Nha|Bỉ|Ấn Độ|châu Âu|Bắc Âu|Việt Nam)[^.]{0,40}?(?:nghiên cứu|thử nghiệm|phân tích(?: gộp)?|tổng quan|tổng hợp|khảo sát|điều tra|báo cáo|đoàn hệ|hướng dẫn|khuyến cáo|tài liệu)(?=[\s,:.;)]|$)/u,
+  /^(?:Dữ liệu|Số liệu)\s+(?:của|từ)\s+\p{Lu}/u,
+  /^Điều tra\s+(?:\p{Lu}|quốc gia|dân số)/u,
 ];
 
-// 收益、备注：按不在「」『』《》（）里的句号切句，遇到换话题的句子另起一块
+// Ngoặc và dấu trích dẫn: dấu chấm hay dấu «;» ở bên trong không phải chỗ tách
+const SPLIT_OPEN = '(«“「『《（', SPLIT_CLOSE = ')»”」』》）';
+// Từ đứng ngay trước dấu chấm mà là chữ viết tắt thì dấu chấm đó không kết thúc câu:
+// «TP. Hồ Chí Minh», «St. John's wort», «et al.», «v.v.», «U.S.»
+const SPLIT_ABBR = /(?:^|[\s(«“])(?:TP|Tp|TS|PGS|GS|ThS|BS|CN|KS|St|Dr|Mr|Mrs|Ms|Jr|Sr|Inc|Ltd|Co|Corp|No|Vol|tr|pp|vs|al|(?:\p{L}\.)+\p{L})$/u;
+
+// Lợi ích, Ghi chú: cắt câu ở dấu «. » (chấm + dấu cách) nằm ngoài ngoặc, ngoài «…», "…", ngoài **đậm**
+// và ngoài link <https://…>; số như 0.88 hay 1.366.200 không có dấu cách sau dấu chấm nên không bị cắt.
+// Câu nào mở đầu bằng căn cứ mới thì bắt đầu một khối mới.
 export function splitGain(text) {
   if (!text || text.length < GAIN_MIN_LEN) return [text];
   const sentences = [];
-  let buf = '', depth = 0;
-  for (const c of text) {
-    if ('「『《（'.includes(c)) depth++;
-    else if ('」』》）'.includes(c)) depth = Math.max(0, depth - 1);
+  let buf = '', depth = 0, quote = false, bold = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (c === '<' && text.startsWith('<http', i)) {
+      const j = text.indexOf('>', i);
+      if (j > 0) { buf += text.slice(i, j + 1); i = j; continue; }
+    }
+    if (c === '*' && text[i + 1] === '*') { bold = !bold; buf += '**'; i++; continue; }
+    if (c === '"') quote = !quote;
+    else if (SPLIT_OPEN.includes(c)) depth++;
+    else if (SPLIT_CLOSE.includes(c)) depth = Math.max(0, depth - 1);
     buf += c;
-    if (c === '。' && depth === 0) { sentences.push(buf); buf = ''; }
+    if (c === '.' && depth === 0 && !quote && !bold && text[i + 1] === ' ' && !SPLIT_ABBR.test(buf.slice(0, -1))) {
+      while (text[i + 1] === ' ') buf += text[++i];
+      sentences.push(buf); buf = '';
+    }
   }
   if (buf) sentences.push(buf);
   const chunks = [];
   for (const s of sentences) {
-    if (chunks.length && GAIN_TOPIC_START.some(re => re.test(s))) chunks.push(s);
+    const head = s.replace(/^\*\*/, '');
+    if (chunks.length && GAIN_TOPIC_START.some(re => re.test(head))) chunks.push(s);
     else if (chunks.length) chunks[chunks.length - 1] += s;
     else chunks.push(s);
   }
@@ -54,33 +87,44 @@ export function splitGain(text) {
   return out;
 }
 
-// 来源：「；」串起来的若干条文献，一条一行。和 index.html 原有的 splitSrc 同一条规则：
-// 括号和引号里的分号不算分隔符（法条原文里有「……代理或者追认；……」）
+// Nguồn: mỗi tài liệu một dòng. Các tài liệu ngăn nhau bằng «; » hoặc « ; », và mỗi tài liệu kết thúc
+// bằng link <https://…> (có khi kèm một chú thích trong ngoặc). Vì vậy chỉ tách ở dấu «;» theo sau là
+// khoảng trắng, nằm ngoài ngoặc, ngoài «…», "…", và đoạn từ dấu «;» trước đó đến đây có chứa link.
+// Dấu «;» không kèm link là nằm giữa một tài liệu: giữa hai đoạn trích «…»; «…», giữa các điều khoản
+// «Điều 7 khoản 6; Điều 32 khoản 10», hay sau «et al.» trong danh sách tác giả.
 export function splitSrc(text) {
-  const parts = []; let buf = '', depth = 0;
+  const parts = [];
+  let buf = '', seg = '', depth = 0, quote = false;
   for (let i = 0; i < text.length; i++) {
     const c = text[i];
-    if ('「『（'.includes(c)) depth++;
-    if ('」』）'.includes(c)) depth = Math.max(0, depth - 1);
-    const semi = c === '；' || (c === ';' && /\s/.test(text[i - 1] || '') && /\s/.test(text[i + 1] || ''));
-    if (semi && depth === 0) { parts.push(buf); buf = ''; continue; }
+    if (c === '<' && text.startsWith('<http', i)) {
+      const j = text.indexOf('>', i);
+      if (j > 0) { buf += text.slice(i, j + 1); seg += text.slice(i, j + 1); i = j; continue; }
+    }
+    if (c === '"') quote = !quote;
+    else if (SPLIT_OPEN.includes(c)) depth++;
+    else if (SPLIT_CLOSE.includes(c)) depth = Math.max(0, depth - 1);
+    if (c === ';' && depth === 0 && !quote && /\s/.test(text[i + 1] || ' ')) {
+      if (seg.includes('<http')) { parts.push(buf); buf = ''; seg = ''; continue; }
+      seg = '';
+    } else seg += c;
     buf += c;
   }
   parts.push(buf);
   return parts.map(s => s.trim()).filter(Boolean);
 }
 
-// 子条目开头像「1. 」会被 markdown 认成有序列表，转义掉
+// Mục con mở đầu kiểu «1. » sẽ bị markdown hiểu là danh sách có số, nên escape
 const safe = s => s.replace(/^(\d+)([.)])(\s)/, '$1\\$2$3');
 
-// 给 EPUB、PDF 用：把 md 里的长字段改写成「- 收益：」加一层子列表
+// Cho EPUB, PDF: viết lại trường dài trong md thành «- Lợi ích:» kèm một danh sách con
 export function splitLongItems(md) {
   return md.split('\n').map(line => {
-    const m = line.match(/^(\s*)- (收益|备注|来源)：(.*)$/);
+    const m = line.match(/^(\s*)- (Lợi ích|Ghi chú|Nguồn): ?(.*)$/);
     if (!m) return line;
     const [, indent, label, body] = m;
-    const chunks = label === '来源' ? splitSrc(body) : splitGain(body);
+    const chunks = label === 'Nguồn' ? splitSrc(body) : splitGain(body);
     if (chunks.length < 2) return line;
-    return `${indent}- ${label}：\n` + chunks.map(c => `${indent}  - ${safe(c.trim())}`).join('\n');
+    return `${indent}- ${label}:\n` + chunks.map(c => `${indent}  - ${safe(c.trim())}`).join('\n');
   }).join('\n');
 }

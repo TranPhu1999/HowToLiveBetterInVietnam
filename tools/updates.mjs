@@ -19,22 +19,28 @@ import { spawnSync } from 'node:child_process';
 import { ROOT } from './lib/book.mjs';
 
 const CHECK = process.argv.includes('--check');
-const SINCE = '2026-10-01';
+const SINCE = '2026-12-17'; // 越南语版译完的日子；之前的条目全是翻译，不算新增
 const OUT = 'updates.json';
 const FIELDS = ['标题', '成本', '说人话', '收益', '证据等级', '备注'];
 
 const day = sec => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Shanghai' }).format(new Date(sec * 1000));
 const git = (args, input) => {
   const r = spawnSync('git', ['-c', 'core.quotepath=false', ...args], { cwd: ROOT, input, maxBuffer: 1 << 30 });
-  if (r.status !== 0) throw new Error(`git ${args.join(' ')} 失败：${r.stderr}`);
+  if (r.status !== 0) throw new Error(`git ${args.join(' ')} thất bại: ${r.stderr}`);
   return r.stdout;
 };
 
 // ---------- 解析 ----------
 // 引用里的条号和锚点会随顺延和补锚点变，抹掉再比
-const norm = s => s.replace(/\s+/g, '')
+// 越南语版的引用写成「Chương N, mục M (锚点)」，同样抹掉条号和括号里的锚点
+const norm = s => s
+  .replace(/\b(Chương|[Mm]ục)\s+\d+/g, '$1 #')
+  .replace(/([Mm]ục #)\s*\([^()]{1,80}\)/g, '$1')
+  .replace(/\s+/g, '')
   .replace(/第\d+(节|条)/g, '第#$1')
   .replace(/(第#条)（[^（）]{1,30}）/g, '$1');
+// 越南语栏名对到内部键名，updates.json 的格式不变
+const VI_FIELD = { 'Chi phí': '成本', 'Nói dễ hiểu': '说人话', 'Lợi ích': '收益', 'Mức bằng chứng': '证据等级', 'Ghi chú': '备注' };
 
 function parse(text) {
   const out = [];
@@ -48,6 +54,7 @@ function parse(text) {
     }
     if (!e) continue;
     if ((m = /^- (成本|说人话|收益|证据等级|备注)：(.*)$/.exec(line))) e.f[m[1]] = m[2].trim();
+    else if ((m = /^- (Chi phí|Nói dễ hiểu|Lợi ích|Mức bằng chứng|Ghi chú):\s*(.*)$/.exec(line))) e.f[VI_FIELD[m[1]]] = m[2].trim();
   }
   for (const x of out) x.n = Object.fromEntries(FIELDS.map(k => [k, norm(x.f[k] ?? '')]));
   return out;
@@ -127,7 +134,7 @@ let SEQ = 0;
 // ---------- 取历史 ----------
 const sinceTs = Math.floor(new Date(`${SINCE}T00:00:00+08:00`).getTime() / 1000);
 const base = git(['rev-list', '-1', '--first-parent', `--before=${sinceTs}`, 'HEAD']).toString().trim();
-if (!base) throw new Error(`找不到 ${SINCE} 之前的提交。CI 上 checkout 要加 fetch-depth: 0`);
+if (!base) throw new Error(`Không tìm thấy commit nào trước ${SINCE}. Trên CI, bước checkout phải có fetch-depth: 0`);
 const log = git(['log', '--first-parent', '--reverse', '--diff-merges=first-parent', '--name-only',
   '--format=@%H %ct', `${base}..HEAD`, '--', 'book/']).toString();
 const commits = [];
@@ -184,14 +191,14 @@ const keys = Object.keys(items).sort((a, b) => {
 const json = `{"since":"${SINCE}","items":{\n${keys.map(k => `${JSON.stringify(k)}:${JSON.stringify(items[k])}`).join(',\n')}\n}}\n`;
 
 const nAdd = keys.filter(k => items[k].added).length, nChg = keys.length - nAdd;
-console.log(`最近更新：${SINCE} 起新增 ${nAdd} 条、改过 ${nChg} 条（比对了 ${commits.length} 个提交${dirty ? '加工作区' : ''}）`);
+console.log(`Cập nhật gần đây: từ ${SINCE} thêm mới ${nAdd} mục, sửa ${nChg} mục (đã so ${commits.length} commit${dirty ? ' và thư mục làm việc' : ''})`);
 
 const strip = s => JSON.stringify(Object.fromEntries(Object.entries(JSON.parse(s).items)
   .map(([k, v]) => [k, v.added ? 'added' : v.fields.join()])));
 const old = existsSync(join(ROOT, OUT)) ? readFileSync(join(ROOT, OUT), 'utf8') : '';
 if (CHECK) {
-  if (old && strip(old) === strip(json)) { console.log('updates.json 检查通过'); process.exit(0); }
-  console.log('updates.json 过时了。本地跑 node tools/sync-stats.mjs（或 node tools/updates.mjs），然后提交。');
+  if (old && strip(old) === strip(json)) { console.log('Kiểm tra updates.json: đạt'); process.exit(0); }
+  console.log('updates.json đã cũ. Chạy node tools/sync-stats.mjs (hoặc node tools/updates.mjs) ở máy, rồi commit.');
   process.exit(1);
 }
 if (old.replace(/\r\n/g, '\n') !== json) writeFileSync(join(ROOT, OUT), json);

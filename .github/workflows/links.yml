@@ -1,10 +1,10 @@
-# 失效链接检查：每周一跑一次全书外链，结果写在这次运行的 Summary 页里。
-# 只报告不报错（脚本退出码恒为 0），所以这个工作流永远是绿的，要看结果得点进去。
-# 「确定失效」那一档（404、410、DOI 查无此号）才需要修；
-# 「没连上」多半是 gov.cn 挡了境外机房 IP，连着几周都在才值得看；
-# 「加密握手不兼容」是老政府站的加密方式 Node 不认，浏览器能开，不用修。
-# 不挂在 book.yml 里：几百个外站的通断跟正文改没改无关，每次推送都跑既慢又吵。
-name: 失效链接检查
+# Kiểm tra link hỏng: thứ Hai hằng tuần quét mọi link ngoài trong sách, kết quả ghi ở trang Summary của lần chạy.
+# Chỉ báo cáo, không báo lỗi (mã thoát luôn là 0), nên workflow luôn xanh; muốn xem kết quả phải mở vào.
+# Chỉ nhóm «chắc chắn hỏng» (404, 410, DOI không tồn tại) mới cần sửa.
+# «Không kết nối được» thường do trang chính phủ chặn IP máy chủ nước ngoài; lặp lại nhiều tuần mới đáng xem.
+# «Bắt tay mã hoá không tương thích» là trang cũ dùng mã hoá Node không nhận, trình duyệt vẫn mở được, không cần sửa.
+# Không gộp vào book.yml: việc vài trăm trang ngoài sống hay chết không liên quan nội dung có đổi không, chạy mỗi lần push vừa chậm vừa ồn.
+name: Kiểm tra link hỏng
 
 on:
   schedule:
@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   links:
-    name: 失效链接检查
+    name: Kiểm tra link hỏng
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

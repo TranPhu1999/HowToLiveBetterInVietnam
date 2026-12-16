@@ -2,3 +2,7 @@
 .junie/
 node_modules/
 dist/
+.vercel
+.env*
+public/
+drafts/

@@ -6,14 +6,14 @@
 import { writeFileSync, mkdirSync, statSync } from 'node:fs';
 import { resolve, dirname, posix, basename } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { ROOT, REPO, SITE, TITLE, read, readBook, gitCommit, buildStamp, stripBackLink } from '../lib/book.mjs';
+import { ROOT, REPO, SITE, BOOK_TITLE as TITLE, ORIGINAL, STAMP_TZ, read, readBook, gitCommit, buildStamp, stripBackLink } from '../lib/book.mjs';
 import { splitLongItems } from '../lib/split-items.mjs';
 
 const OUT = resolve(ROOT, process.argv[2] ?? 'dist/HowToLiveBetter.pdf');
 const WORK = resolve(ROOT, 'dist/pdf-build.md');
 const PANDOC = process.env.PANDOC ?? 'pandoc';
 const TYPST = process.env.TYPST ?? 'typst';
-const STAMP = buildStamp();          // 「（北京时间）」写在模板和版本说明里，传给 pandoc 的值保持纯 ASCII
+const STAMP = buildStamp();          // múi giờ (STAMP_TZ) ghi trong mẫu và trang thông tin phiên bản, truyền riêng qua -V stamptz
 const COMMIT = gitCommit();
 
 const { description, frontMd, contentsMd, bookFiles, docFiles } = readBook();
@@ -24,25 +24,27 @@ bookFiles.forEach(f => anchorOf.set(f, 'sec-' + (basename(f).match(/^\d+/)?.[0] 
 docFiles.forEach((f, i) => anchorOf.set(f, `doc-${i + 1}`));
 
 const pages = [
-  { src: 'README.md', md: `# 前言\n\n${description}\n\n${frontMd}`, anchor: 'front' },
-  { src: 'README.md', md: contentsMd.replace(/^## 目录/, '# 各节简介'), anchor: 'contents' },
+  { src: 'README.md', md: `# Lời mở đầu\n\n${description}\n\n${frontMd}`, anchor: 'front' },
+  { src: 'README.md', md: contentsMd.replace(/^## Mục lục/, '# Tóm tắt các chương'), anchor: 'contents' },
   ...[...bookFiles, ...docFiles].map(src => ({ src, md: splitLongItems(stripBackLink(read(src))), anchor: anchorOf.get(src) })),
   { src: 'README.md', md: aboutMd(), anchor: 'about' },
 ];
 
 function aboutMd() {
-  const commitLine = COMMIT ? `- 对应提交：${COMMIT.slice(0, 7)}\n` : '';
-  return `# 版本说明
+  const commitLine = COMMIT ? `- Commit nội dung: ${COMMIT.slice(0, 7)}\n` : '';
+  return `# Thông tin phiên bản
 
-这本 PDF 由仓库里的 Markdown 正文自动排版，正文一改就重新排一本。手里这本的版本：
+File PDF này được dàn trang tự động từ các file Markdown trong kho. Mỗi lần nội dung thay đổi, một bản mới được dàn lại. Bản bạn đang đọc:
 
-- 生成时间：${STAMP}（北京时间）
-${commitLine}- 最新版下载、在线检索、提意见：${REPO}
-- 在线检索页（按关键词、章节、证据等级和成本筛选，也能存成单文件离线看）：${SITE}
+- Thời điểm tạo: ${STAMP} (${STAMP_TZ})
+${commitLine}- Tải bản mới nhất, tra cứu trực tuyến, góp ý: ${REPO}
+- Trang tra cứu trực tuyến (lọc theo từ khoá, chương, mức bằng chứng và chi phí, cũng lưu được thành một file để đọc offline): ${SITE}
 
-正文里指向书内其他节的链接已改成书内跳转；指向核实记录、许可证这类没排进书的文件的链接改成了 GitHub 网址。
+Các link trỏ tới chương khác trong sách đã được đổi thành link nhảy trong sách. Link tới những file không đưa vào sách, như hồ sơ kiểm chứng hay giấy phép, được đổi thành địa chỉ GitHub.
 
-正文以 CC BY 4.0 发布（https://creativecommons.org/licenses/by/4.0/）。可以转载、改编、商用，要写明出处「高性价比人生指南」并附仓库链接，改过内容的要注明改过。`;
+Bản tiếng Việt dựa trên «${ORIGINAL.title}» của ${ORIGINAL.author} (${ORIGINAL.url}), viết lại cho người sống ở Việt Nam.
+
+Nội dung phát hành theo giấy phép CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Bạn được chép lại, chỉnh sửa, dùng vào việc thương mại. Khi dùng phải ghi nguồn «${TITLE}» kèm link kho, ghi cả tác phẩm gốc «${ORIGINAL.title}» của ${ORIGINAL.author}. Nếu đã sửa nội dung thì ghi rõ là đã sửa.`;
 }
 
 // ---------- 链接：书内的改成锚点，书外的改成绝对网址 ----------
@@ -64,7 +66,7 @@ const body = pages.map(p => {
   const md = rewriteLinks(p.md, p.src)
     .replace(/<!--[\s\S]*?-->/g, '')                       // 成本标签这类 HTML 注释不进 PDF
     .replace(/^(# .+?)\s*$/m, `$1 {#${p.anchor}}`);        // 给这一页的一级标题挂锚点
-  if (!md.includes(`{#${p.anchor}}`)) throw new Error(`${p.src} 里没找到一级标题，挂不上锚点`);
+  if (!md.includes(`{#${p.anchor}}`)) throw new Error(`${p.src} không có tiêu đề cấp 1, không gắn được neo`);
   return md.trim();
 }).join('\n\n');
 
@@ -76,17 +78,22 @@ const run = (cmd, args) => {
   try {
     return execFileSync(cmd, args, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
   } catch (err) {
-    if (err.code === 'ENOENT') throw new Error(`找不到 ${cmd}，装上它或用环境变量 ${cmd === PANDOC ? 'PANDOC' : 'TYPST'} 指到可执行文件`);
-    throw new Error(`${cmd} 失败：\n${err.stderr || err.stdout || err.message}`);
+    if (err.code === 'ENOENT') throw new Error(`Không tìm thấy ${cmd}. Cài nó, hoặc đặt biến môi trường ${cmd === PANDOC ? 'PANDOC' : 'TYPST'} trỏ tới file chạy`);
+    throw new Error(`${cmd} lỗi:\n${err.stderr || err.stdout || err.message}`);
   }
 };
+
+// -V 的值原样进 typst 标记：去掉 Markdown 的加粗和链接，转义 typst 的特殊字符
+function plainText(md) {
+  return md.replace(/\*\*/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[\\#*_`$<>@\[\]]/g, c => '\\' + c);
+}
 
 const typFile = resolve(ROOT, 'dist/pdf-build.typ');
 run(PANDOC, [
   '--from=gfm+attributes', '--to=typst', '--wrap=none',
   `--template=${resolve(ROOT, 'tools/pdf/template.typ')}`,
-  '-V', `booktitle=${TITLE}`, '-V', `subtitle=${description}`,
-  '-V', `builddate=${STAMP}`, '-V', `commit=${COMMIT.slice(0, 7) || '未知'}`,
+  '-V', `booktitle=${TITLE}`, '-V', `subtitle=${plainText(description)}`,
+  '-V', `builddate=${STAMP}`, '-V', `stamptz=${STAMP_TZ}`, '-V', `commit=${COMMIT.slice(0, 7) || 'không rõ'}`,
   '-V', `site=${SITE}`, '-V', `repo=${REPO}`,
   '-o', typFile, WORK,
 ]);
@@ -95,4 +102,4 @@ if (log.trim()) console.log(log.trim());
 
 const entries = pages.filter(p => bookFiles.includes(p.src))
   .reduce((n, p) => n + p.md.split('\n').filter(l => l.startsWith('### ')).length, 0);
-console.log(`已生成 ${OUT}：${bookFiles.length} 节 ${entries} 条，附录 ${docFiles.length} 篇，${(statSync(OUT).size / 1048576).toFixed(1)} MB`);
+console.log(`Đã tạo ${OUT}: ${bookFiles.length} chương, ${entries} mục, ${docFiles.length} bài dài, ${(statSync(OUT).size / 1048576).toFixed(1)} MB`);

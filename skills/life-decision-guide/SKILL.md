@@ -1,129 +1,139 @@
 ---
 name: life-decision-guide
-description: 用《高性价比人生指南》(github.com/eternity4719/HowToLiveBetter) 的正文回答具体的人生决策：该不该做、值不值、怎么选、出事了先做什么、能领哪笔钱、这么干犯不犯法。先把相关条目查出来再答，按成本（钱/时间/毅力）、收益量级和证据等级 A/B/C 排序，每条都注明出自第几节第几条。触发词：该不该、值不值、要不要、划不划算、怎么选、帮我决定、这样犯法吗、能领什么、先做什么、性价比。
+description: Dùng nội dung cuốn «Cẩm nang sống ở Việt Nam» (github.com/TranPhu1999/HowToLiveBetterInVietnam) để trả lời các quyết định cụ thể trong cuộc sống ở Việt Nam về sức khoẻ, tiền bạc, pháp luật, công việc, gia đình, con cái: có nên làm không, có đáng không, chọn cái nào, gặp chuyện thì làm gì trước, được nhận khoản tiền nào, làm vậy có phạm luật không. Tra các mục liên quan trong sách trước rồi mới trả lời, xếp theo chi phí (tiền/thời gian/kiên trì), độ lớn lợi ích và mức bằng chứng A/B/C, mỗi ý đều ghi lấy từ chương mấy, mục mấy. Từ kích hoạt: có nên, có đáng không, đáng không, có cần không, có lợi không, chọn cái nào, giúp tôi quyết định, làm vậy có phạm pháp không, có bị phạt không, được nhận gì, được hưởng chế độ gì, làm gì trước, hiệu quả trên chi phí.
 ---
 
-# 人生决策：按《高性价比人生指南》查了再答
+# Quyết định trong cuộc sống: tra «Cẩm nang sống ở Việt Nam» rồi mới trả lời
 
-## 这个 skill 干什么
+## Skill này làm gì
 
-有人问一件具体的人生事情该怎么办，先去《高性价比人生指南》里把相关条目查出来，再按书里的算账方式排好序回答。
+Có người hỏi một việc cụ thể trong cuộc sống nên làm thế nào. Bạn tra các mục liên quan trong «Cẩm nang sống ở Việt Nam» trước, rồi xếp thứ tự theo cách sách tính toán để trả lời.
 
-**没查到就别答。** 回答里的每个数字、每条法条、每个结论都要能指回某一条正文；指不回去，就直说书里没写，可以给常识判断，但要标明那是常识不是书里的内容。不要凭记忆补数字、补 DOI、补法条条款号。
+**Không tra thấy thì đừng trả lời như thể sách có viết.** Mỗi con số, mỗi điều luật, mỗi kết luận trong câu trả lời phải chỉ ngược về được một mục trong sách. Không chỉ được thì nói thẳng là sách không viết. Bạn có thể đưa nhận định theo hiểu biết chung, nhưng phải ghi rõ đó là hiểu biết chung, không phải nội dung sách. Không tự điền số, DOI hay số điều luật theo trí nhớ.
 
-书把要换回的东西分成四样：寿命、时间与精力、金钱、人身自由。**四样分开算，不互相折算**——「总死亡率降 12%」和「每年省 500 元」不在一把尺子上。
+Sách chia thứ đổi lại được thành bốn loại: tuổi thọ, thời gian và sức lực, tiền, tự do thân thể. **Bốn loại tính riêng, không quy đổi sang nhau.** «Tổng tỷ lệ tử vong giảm 12%» và «mỗi năm tiết kiệm 500 nghìn đồng» không đo bằng cùng một thước.
 
-## 第 0 步：先看要不要马上停下
+## Bước 0: xem có phải dừng lại ngay không
 
-- **正在发生的急症**（倒地没呼吸、大出血、火灾、溺水、触电、中毒、卒中或心梗的症状）：先说打 120 / 119 和现场第一个动作，出处第 13 节，别先讲性价比。
-- **提到自杀念头、活不下去**：先给全国心理援助热线 12356，再按第 1 节和第 29 节里的条目说，不做劝导式分析，不评价动机。
-- **正在进行的法律程序**（已被传唤、已被拘留、已被起诉）：先指第 8 节对应条目，并说明书只给通用口径，个案要找律师。
-- 其余情况，照下面的步骤走。
+- **Cấp cứu đang xảy ra** (người ngã gục không thở, chảy máu nhiều, cháy, đuối nước, điện giật, ngộ độc, dấu hiệu đột quỵ hay nhồi máu cơ tim): nói trước số cần gọi và động tác đầu tiên tại chỗ. Số khẩn cấp theo sách: 115 là cấp cứu y tế, 114 là cứu hoả và cứu nạn, cứu hộ, 113 là công an. Nguồn là Chương 13. Đừng nói chuyện hiệu quả trên chi phí trước.
+- **Có nhắc đến ý nghĩ tự tử, không muốn sống nữa**: nói trước chỗ gọi được. Nguy hiểm trước mắt thì gọi 115 hoặc đến khoa cấp cứu. Muốn có người nghe mình nói thì gọi đường dây Ngày Mai (096 306 1414, do tình nguyện viên vận hành, giờ mở xem Chương 29, mục 11 (đường dây Ngày Mai)). Trẻ dưới 16 tuổi và người lớn lo cho trẻ gọi 111. Sau đó mới nói theo Chương 1, mục 25 (ý nghĩ tự tử) và các mục ở Chương 29. Không phân tích theo kiểu khuyên răn, không đánh giá động cơ.
+- **Đang có thủ tục pháp lý** (đã bị triệu tập, bị tạm giữ, tạm giam, bị khởi kiện hay khởi tố): chỉ ngay các mục tương ứng ở Chương 8. Nói rõ sách chỉ đưa hướng chung, vụ việc cụ thể phải hỏi luật sư.
+- Các trường hợp khác thì làm theo các bước dưới.
 
-## 第 1 步：把正文拿到手
+## Bước 1: lấy được nội dung sách
 
-下面三种情况按顺序看，对上哪种就用哪种。后面的命令都在「正文根目录」下跑，也就是有 `README.md` 和 `book/` 的那个目录。
+Xét ba trường hợp dưới theo thứ tự, gặp trường hợp nào thì dùng trường hợp đó. Các lệnh sau đều chạy ở «thư mục gốc của sách», là thư mục có `README.md` và `book/`.
 
-**随包自带**：这份 SKILL.md 旁边有 `references/book/`，正文根目录就是 `references/`，不用联网。下面说的 `README.md` 是 `references/README.md`，不是包根上那份安装说明。`references/VERSION.txt` 写着这份正文是哪天打的包，答复里涉及金额、时限、名单时把这个日期带上。
+**Có sẵn trong gói**: cạnh file SKILL.md này có `references/book/`. Thư mục gốc của sách là `references/`, không cần mạng. `README.md` nói ở dưới là `references/README.md`, không phải file hướng dẫn cài ở gốc gói. `references/VERSION.txt` ghi ngày đóng gói nội dung này. Câu trả lời có nhắc số tiền, thời hạn, danh sách thì ghi kèm ngày đó.
 
-**本地仓库**：当前目录或上级目录里有 `README.md` 和 `book/01-不要早死.md`，正文根目录就是它，直接读。
+**Kho trên máy**: thư mục hiện tại hoặc thư mục cha có `README.md` và `book/01-dung-chet-som.md`. Thư mục đó là thư mục gốc của sách, đọc thẳng.
 
-**远程**：都没有就现取。浅克隆一次最省事，后面所有命令都能照常用：
-
-```bash
-git clone --depth 1 https://github.com/eternity4719/HowToLiveBetter.git "${TMPDIR:-/tmp}/hltb"
-```
-
-不能用 git 时按文件取（文件名里的中文直接写就行）：
+**Lấy từ xa**: không có cả hai thì tải về. Clone nông một lần là gọn nhất, các lệnh sau vẫn dùng bình thường:
 
 ```bash
-curl -fsSL --compressed "https://raw.githubusercontent.com/eternity4719/HowToLiveBetter/main/book/02-不要慢慢死.md"
+git clone --depth 1 https://github.com/TranPhu1999/HowToLiveBetterInVietnam.git "${TMPDIR:-/tmp}/hltb-vn"
 ```
 
-这两条都走不通，就说明取不到正文，如实告诉用户，不要凭印象复述书的内容。
-
-## 第 2 步：定位到节
-
-先挑 1 到 3 节：读正文根目录 `README.md` 里「这本书想回答的问题」那张表（一节一行，写明这一节回答什么问题，并带着 `book/` 下对应的文件名），按用户问的事对上号。节的增删都反映在那张表里，这里不另留一份清单。
-
-节文件就在 `book/` 下，文件名自带节号和节名，`ls book/` 也能看全。
-
-长文在 `docs/`，一篇讲一件事（结婚划不划算、被裁了之后先做什么这类），`ls docs/` 能看全。
-
-## 第 3 步：把条目捞出来
-
-正文根目录里有 `index.tsv`（随包带的）就先搜它。它一行一条，列依次是节、条、标题、性价比、收益、口径、钱、时间、毅力、证据、争议、人群、文件：
+Không dùng được git thì tải từng file (tên file chương là chữ không dấu):
 
 ```bash
-grep -E '关键词1|关键词2' index.tsv
+curl -fsSL --compressed "https://raw.githubusercontent.com/TranPhu1999/HowToLiveBetterInVietnam/main/book/02-dung-chet-dan-mon.md"
 ```
 
-索引只有标题和标签，搜到之后仍要回 `book/` 把那几条整条读完。标题里没有那个词不等于书里没写，索引搜不到就接着搜正文。
+Cả hai cách đều không được thì nói thật với người dùng là không lấy được nội dung sách. Đừng kể lại nội dung sách theo ấn tượng.
 
-节文件最大的有 180 KB，别整篇读，按关键词捞。有 Grep / Read 这类工具就用工具，只有 shell 就用命令：
+## Bước 2: tìm đúng chương
+
+Chọn trước 1 đến 3 chương. Đọc bảng «Cuốn sách này muốn trả lời câu hỏi gì» trong `README.md` ở thư mục gốc của sách. Bảng có mỗi chương một dòng, ghi chương đó trả lời câu hỏi gì, kèm tên file tương ứng trong `book/`. So câu người dùng hỏi với bảng này. Thêm hay bớt chương thì bảng đó đổi theo, ở đây không giữ một danh sách riêng.
+
+File chương nằm trong `book/`. Tên file có sẵn số chương và tên chương viết không dấu, `ls book/` là thấy hết.
+
+Bài dài nằm trong `docs/`, mỗi bài nói một việc (kết hôn có đáng không, bị cho nghỉ việc thì làm gì trước…). `ls docs/` là thấy hết.
+
+## Bước 3: lấy các mục ra
+
+Thư mục gốc của sách có `index.tsv` (đi kèm gói) thì tìm trong đó trước. File có mỗi mục một dòng, các cột lần lượt là: Chương, Mục, Tiêu đề, Hiệu quả/chi phí, Lợi ích, Thước đo, Tiền, Thời gian, Kiên trì, Bằng chứng, Tranh cãi, Đối tượng, File:
 
 ```bash
-grep -rn '^### ' book/ | grep -E '关键词1|关键词2'        # 先看有哪些条目标题
-grep -rn -B2 -A8 '关键词' book/08-别把自己搭进去.md        # 正文里搜，带上下文
-sed -n '/^### 16\. /,/^### 17\. /p' book/08-别把自己搭进去.md  # 按条号抽一整条
+grep -iE 'từ khoá 1|từ khoá 2' index.tsv
 ```
 
-**抽出来的条目要整条读完**，尤其是「备注」栏——适用人群、争议、例外都写在那里，只读标题会把条件丢掉。
+Chỉ mục chỉ có tiêu đề và nhãn. Tìm thấy rồi vẫn phải quay về `book/` đọc hết từng mục. Tiêu đề không có từ đó không có nghĩa sách không viết. Chỉ mục không ra thì tìm tiếp trong nội dung.
 
-一条长这样：
+Tiếng Việt có dấu, nên gõ từ khoá có dấu đầy đủ. Tìm không ra thì thử từ ngắn hơn hoặc từ cùng nghĩa (ví dụ «bảo lãnh», «vay nợ», «giấy vay»).
+
+File chương lớn nhất khoảng 240 KB, đừng đọc cả file, hãy lọc theo từ khoá. Có công cụ kiểu Grep / Read thì dùng công cụ, chỉ có shell thì dùng lệnh:
+
+```bash
+grep -rn '^### ' book/ | grep -iE 'từ khoá 1|từ khoá 2'           # xem trước có những tiêu đề mục nào
+grep -n -B2 -A8 'bảo lãnh' book/08-dung-tu-hai-minh.md              # tìm trong nội dung, kèm ngữ cảnh
+sed -n '/^### 17\. /,/^### 18\. /p' book/08-dung-tu-hai-minh.md     # lấy trọn một mục theo số mục
+```
+
+**Mục lấy ra phải đọc hết**, nhất là dòng «Ghi chú». Đối tượng áp dụng, tranh cãi, ngoại lệ đều ghi ở đó. Chỉ đọc tiêu đề sẽ làm rơi mất điều kiện.
+
+Một mục trông như thế này (Chương 2, mục 9, có rút gọn):
 
 ```markdown
-### 5. 把家里的食盐换成低钠盐（钾盐）
+### 9. Đổi muối ăn trong nhà sang muối ít natri (muối có kali), nhất là nhà có người từng đột quỵ hoặc người từ 60 tuổi bị tăng huyết áp
 <!-- 成本标签: 钱=少 时间=少 毅力=否 收益=中 口径=死亡率 -->
-- 成本：每袋贵几元
-- 说人话：……死亡的概率低约 12%……
-- 收益：脑卒中降 14%，心血管事件降 13%，总死亡率降 12%
-- 证据等级：A
-- 来源：Neal B, et al. (2021). NEJM. https://doi.org/10.1056/NEJMoa2105675
-- 备注：争议。肾功能不全、正在吃保钾利尿剂的人不要用。……
+- Chi phí: Đắt hơn muối thường; giá và mức độ dễ mua ở Việt Nam chưa kiểm. …
+- Nói dễ hiểu: … nguy cơ tử vong thấp hơn khoảng 12%, đột quỵ thấp hơn khoảng 14%. …
+- Lợi ích: … nguy cơ tử vong thấp hơn khoảng 12% (RR 0.88). Đột quỵ thấp hơn khoảng 14% (RR 0.86). …
+- Mức bằng chứng: A
+- Nguồn: Neal B và cộng sự (2021). Effect of Salt Substitution on Cardiovascular Events and Death. NEJM. <https://doi.org/10.1056/NEJMoa2105675> ; …
+- Ghi chú: Tranh cãi: nghiên cứu PURE chỉ theo dõi lâu dài, không chia nhóm. …
 ```
 
-那行 HTML 注释是给机器读的成本标签：钱 0/少/多、时间 少/中/多、毅力 否/些/是、收益 大/中/小、口径 死亡率/金钱/时间/自由。少数条目末尾还有 `人群=`（怀孕、婴幼儿、孩子、老人、35岁、60岁、女性，逗号是或、加号是且），表示只对这些人有用；用户明显不在那个人群里时，这条可以不推荐。
+Dòng chú thích HTML là nhãn chi phí cho máy đọc. Nó giữ cú pháp tiếng Trung của bản gốc, nghĩa các khoá như sau:
 
-## 第 4 步：排序
+- `钱` là tiền: `0` = không tốn tiền hoặc còn tiết kiệm được; `少` = vài chục nghìn đến vài trăm nghìn đồng, hoặc dưới khoảng 500 nghìn đồng/tháng; `多` = từ vài triệu đồng trở lên, hoặc chi đáng kể trong thời gian dài.
+- `时间` là thời gian: `少` = vài phút một lần hoặc tiện tay làm luôn; `中` = vài giờ một lần, hoặc vài giờ mỗi tuần; `多` = chiếm thời gian mỗi ngày.
+- `毅力` là sự kiên trì: `否` = làm một lần là xong; `些` = đổi một thói quen hoặc chịu khó một chút; `是` = phải chống lại thói quen lâu dài.
+- `收益` là độ lớn lợi ích: `大` lớn, `中` vừa, `小` nhỏ.
+- `口径` là thước đo: `死亡率` tuổi thọ (kể cả kết cục sức khoẻ), `金钱` tiền, `时间` thời gian và sức lực, `自由` tự do thân thể.
 
-排序照书的算法，别凭感觉：
+Một số ít mục có thêm `人群=` ở cuối, nghĩa là chỉ có ích cho nhóm người đó: `怀孕` mang thai hoặc chuẩn bị mang thai, `婴幼儿` nhà có con dưới 3 tuổi, `孩子` nhà có con 3 đến 18 tuổi, `老人` nhà có người già, `35岁` từ 35 tuổi, `60岁` từ 60 tuổi, `女性` nữ. Dấu phẩy là «hoặc», dấu cộng là «và». Người dùng rõ ràng không thuộc nhóm đó thì có thể không đề xuất mục này. Trong `index.tsv` các giá trị này đã được ghi bằng tiếng Việt.
 
-1. 有 `index.tsv` 就直接用「性价比」那一列，它是打包时照书的算法算好的。没有索引时，档位的算法以仓库根目录的 `index.html` 为准，别凭记忆写，当场把那两行抠出来照着算：
+## Bước 4: xếp thứ tự
+
+Xếp theo cách tính của sách, không theo cảm tính:
+
+1. Có `index.tsv` thì dùng thẳng cột «Hiệu quả/chi phí». Cột này tính lúc đóng gói, theo đúng cách tính của sách. Không có chỉ mục thì cách tính mức lấy theo `index.html` ở thư mục gốc của kho. Đừng viết theo trí nhớ, hãy lấy ngay hai dòng đó ra rồi tính theo:
 
    ```bash
    grep -n 'COST_W = \|e\.ratio = ' index.html
    ```
 
-   前一行是三项成本各档的权重，成本分 = 钱 + 时间 + 毅力三项相加；后一行是收益量级配上成本分怎么落到「极高 / 高 / 一般」。
-2. 只按文件 curl 了正文、索引和 `index.html` 都没有时，别报性价比档，改成把收益量级和三个成本标签原样列出来，让用户自己掂量。
-3. 先按性价比，同档再按证据等级 A > B > C，再按跟用户处境的贴合度。
-4. **不同口径之间不排序**。换钱的和换寿命的分开列，各排各的。
-5. 「一般」不等于不该做，只是那笔花销得用户自己掂量。性价比是作者的判断，按书自己的标准只算 C 级，和证据等级是两回事。
+   Dòng đầu là trọng số từng mức của ba loại chi phí. Điểm chi phí = tiền + thời gian + kiên trì cộng lại. Dòng sau cho biết độ lớn lợi ích ghép với điểm chi phí thì ra mức nào: `极高` là «rất cao», `高` là «cao», `一般` là «bình thường».
+2. Chỉ tải được nội dung bằng curl, không có cả chỉ mục lẫn `index.html`: đừng báo mức hiệu quả trên chi phí. Hãy liệt kê nguyên độ lớn lợi ích và ba nhãn chi phí, để người dùng tự cân nhắc.
+3. Xếp theo hiệu quả trên chi phí trước. Cùng mức thì xếp theo mức bằng chứng A > B > C, rồi đến mức sát với hoàn cảnh người dùng.
+4. **Không xếp lẫn giữa các thước đo.** Mục đổi lấy tiền và mục đổi lấy tuổi thọ liệt kê riêng, mỗi nhóm tự xếp.
+5. «Bình thường» không có nghĩa là không nên làm, chỉ là khoản chi đó người dùng phải tự cân nhắc. Mức hiệu quả trên chi phí là đánh giá của người viết. Theo chuẩn của sách, bản thân nó chỉ tính là mức C, và là chuyện khác với mức bằng chứng.
 
-## 第 5 步：怎么写这份答复
+## Bước 5: viết câu trả lời
 
-排好序之后按这个结构写：
+Xếp xong thì viết theo khung này:
 
-1. **一句话结论**：这件事划不划算、该不该做、第一步是什么。
-2. **先做这几条**（3 到 7 条，按上面的序）。每条一行到三行：动作（动词开头）、花掉什么、换回什么、证据等级、出处写成「第 8 节第 17 条（借条和担保）」，括号里的词取自条目标题，方便用户自己翻。
-3. **别做 / 不用做的**：书里明确说不值得或有反面证据的，单列出来。
-4. **书里没写的**：如实说，不要拿常识冒充书的内容。
-5. 需要的话补一句复查点：什么时候回头再看一次，或者什么信号出现就改主意。
+1. **Kết luận một câu**: việc này có đáng không, có nên làm không, bước đầu tiên là gì.
+2. **Làm trước mấy việc này** (3 đến 7 mục, theo thứ tự ở trên). Mỗi mục một đến ba dòng: việc cần làm (bắt đầu bằng động từ), bỏ ra gì, đổi lại gì, mức bằng chứng, nguồn ghi dạng «Chương 8, mục 17 (giấy vay nợ)». Từ trong ngoặc lấy từ tiêu đề mục để người dùng tự lật tìm.
+3. **Việc không nên làm / không cần làm**: sách nói rõ không đáng, hoặc có bằng chứng ngược lại, thì liệt kê riêng.
+4. **Sách không viết**: nói thật, đừng lấy hiểu biết chung giả làm nội dung sách.
+5. Cần thì thêm một câu về lúc xem lại: khi nào nên quay lại xem, hoặc thấy dấu hiệu gì thì đổi ý.
 
-写的时候守住这几条：
+Khi viết, giữ mấy điều này:
 
-- **落到谁身上要说清**。书把受益人分四档，按好处回到自己身上的可能性从高到低：① 你自己；② 配偶和直系亲属；③ 朋友、同事和其他亲属；④ 陌生人。写到第 ④ 档（救陌生人、替人担保、帮人转账）要把风险面和好处一起写：被讹、被卷进案子、被报复，不能只写好处，也不能写成一律别管。
-- **「法律支持你」的事必须连过程成本一起说**。只说结果不说过程，等于把胜诉率当成收益。要交代要不要打官司、大概多久（一审普通程序按规定 6 个月内审完、可以延长，简易程序 3 个月，这是法定审限不是实际耗时）、律师费谁掏（律师费不在诉讼费用里，败诉方负担不包括它）。
-- **数字照抄条目**，一个不改。条目里写了置信区间、人群、年份就一并留着；HR、RR、OR 这类写法旁边就地翻成「低约 28%」，原值不删。条目里没有的数字、症状、机制解读一律不加。
-- **口语化**：按没受过专业训练的成年人能一遍读懂来写。专业名词当场用日常话解释一句，法条落到「会摊上什么后果、该怎么做」。来源栏照原样给，方便核对。
-- **语气克制**，不说教，不用感叹号，简体中文。用户不按建议做是他自己的事，不追着劝。
-- **政策会变**：第 7、19、21、24、31、32 节里那些金额、时限、名单，正文写了截至日期，答复里把日期带上并提醒用户自查官方渠道。
-- 有「争议」标注的条目，把反方证据也说一句；标了「TODO 待核实」的，别当结论用。
-- 不引知乎、公众号、搜狐这类二手转述，只给条目「来源」栏里已有的链接。
+- **Nói rõ lợi ích rơi vào ai.** Sách chia người được lợi thành bốn bậc, xếp theo khả năng lợi ích đó quay lại với chính bạn, từ cao xuống thấp: ① bản thân bạn; ② vợ chồng và người thân trực hệ; ③ bạn bè, đồng nghiệp và họ hàng khác; ④ người lạ. Khi viết đến bậc ④ (cứu người lạ, bảo lãnh cho người khác, chuyển tiền hộ) phải viết cả rủi ro lẫn lợi ích: bị vu vạ, bị kéo vào vụ án, bị trả thù. Không chỉ viết lợi ích, cũng không viết thành «người lạ thì mặc kệ».
+- **Việc «luật bảo vệ bạn» phải kèm chi phí quá trình.** Chỉ nói kết quả mà không nói quá trình là coi khả năng thắng kiện như lợi ích. Phải nói có cần kiện không, mất khoảng bao lâu, ai trả phí luật sư. Thời hạn lấy theo mục đang dẫn. Thủ tục thường của vụ án dân sự: luật cho toà 4 tháng chuẩn bị xét xử từ ngày thụ lý, có thể gia hạn tối đa 2 tháng; vụ án lao động là 2 tháng, gia hạn không quá 1 tháng. Đây là thời hạn luật định, không phải thời gian thật sự phải chờ, thực tế thường lâu hơn. Phí luật sư do bên thuê luật sư tự trả, trừ khi các bên thoả thuận khác.
+- **Chép đúng số trong mục**, không đổi một số nào. Mục có ghi khoảng tin cậy, nhóm người, năm thì giữ cả. Cạnh HR, RR, OR thì giải thích tại chỗ theo cách sách viết: HR 0.72 là «nguy cơ thấp hơn khoảng 28%»; RR thì được viết «xác suất bằng khoảng X lần»; OR không đổi thành «khả năng gấp X lần». Giá trị gốc không xoá. Số, triệu chứng, cách giải thích cơ chế mà mục không có thì không thêm.
+- **Viết dễ hiểu**: viết sao cho người lớn không học chuyên ngành đọc một lần là hiểu. Mỗi câu một ý. Thuật ngữ thì giải thích ngay bằng lời thường. Điều luật thì nói ra «sẽ gặp hậu quả gì, phải làm gì». Dòng Nguồn đưa nguyên văn để người dùng đối chiếu.
+- **Giọng điềm đạm**, không lên lớp, không dùng dấu chấm than, viết bằng tiếng Việt. Người dùng không làm theo là việc của họ, đừng khuyên mãi.
+- **Chính sách thay đổi**: số tiền, thời hạn, danh sách ở các Chương 7, 19, 21, 24, 31, 32 có ghi ngày kiểm trong nội dung. Câu trả lời ghi kèm ngày đó và nhắc người dùng tự kiểm lại ở kênh chính thức.
+- Mục có ghi «Tranh cãi» thì nói thêm một câu về bằng chứng phía ngược lại. Chỗ ghi «cần kiểm» thì đừng dùng làm kết luận.
+- Không dẫn mạng xã hội, trang tổng hợp, bài thuật lại. Chỉ đưa link đã có trong dòng «Nguồn» của mục.
 
-## 边界
+## Giới hạn
 
-这本书给的是通用口径，不替代医生、律师、会计。涉及具体病情、具体案件、具体税务的，按书里的条目给方向和该找谁，别替专业人士下判断。不给个性化投资建议。
+Sách chỉ đưa hướng chung, không thay bác sĩ, luật sư, kế toán. Với bệnh cụ thể, vụ việc cụ thể, thuế cụ thể, hãy theo các mục trong sách để chỉ hướng và nói nên tìm ai, đừng thay người có chuyên môn để kết luận. Không đưa lời khuyên đầu tư riêng cho từng người.
 
-书的观点是作者的，性价比档怎么划也是作者的判断。用户不同意某一条时，把书里的依据摆出来就够了，不辩论。
+Quan điểm trong sách là của người viết, cách chia mức hiệu quả trên chi phí cũng là đánh giá của người viết. Người dùng không đồng ý với mục nào thì chỉ cần đưa ra căn cứ trong sách, không tranh luận.
