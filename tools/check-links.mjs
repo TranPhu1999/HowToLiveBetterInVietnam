@@ -23,7 +23,7 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 // 链接从哪来：book/ 每节、docs/ 根下的长文（核实记录是历史状态，不查）、README。
 const files = [
   ...readdirSync(resolve(ROOT, 'book')).filter(f => /^\d\d-.*\.md$/.test(f)).map(f => `book/${f}`),
-  ...readdirSync(resolve(ROOT, 'docs')).filter(f => f.endsWith('.md') && f !== '引用对照.md').map(f => `docs/${f}`),
+  ...readdirSync(resolve(ROOT, 'docs')).filter(f => f.endsWith('.md') && f !== '引用对照.md' && f !== 'doi-chieu-tham-chieu.md').map(f => `docs/${f}`),
   'README.md',
 ];
 

@@ -4,7 +4,7 @@
 
 Chương này có hai nửa. Nửa đầu nói về karaoke, quán bar, vũ trường, phòng chơi thoát hiểm: lối thoát khi cháy ở đâu, khoản tiền nào dễ bị «chặt chém», và những thứ người khác mời có thể kéo bạn vào ma tuý. Nửa đầu tính bằng tiền và tự do thân thể, riêng mục lối thoát và mục bóng cười tính bằng sức khoẻ. Nửa sau nói những cách giảm căng thẳng có bằng chứng: vận động, lớp chánh niệm, bài thở, giữ liên lạc với người khác, sống gần cây xanh, có một sở thích sau tuổi 50. Nửa sau tính bằng sức lực và tỷ lệ tử vong chung. Số của hai nửa không quy đổi cho nhau.
 
-Mục 10 và 11 nói chuyện đi chơi cho khỏi gặp nạn: uống rượu thì đừng ngâm nước nóng, xông hơi; trượt tuyết, đạp xe thì đội mũ bảo hiểm. Hai mục này tính bằng tử vong. Luật Việt Nam dẫn trong chương là bản đang có hiệu lực ngày 15/12/2026. Bộ luật Hình sự mới có hiệu lực từ 1/3/2027, nên số điều và mức án ở các mục về ma tuý có thể đổi. Khi tâm trạng sa sút thì làm gì trước, xem Chương 3, mục 18 (khi tâm trạng sa sút); chương này nói cụ thể hơn.
+Mục 10 (uống rượu rồi đừng ngâm nước nóng, xông hơi) và mục 11 (đội mũ khi trượt tuyết, đạp xe) nói chuyện đi chơi cho khỏi gặp nạn. Hai mục này tính bằng tử vong. Luật Việt Nam dẫn trong chương là bản đang có hiệu lực ngày 15/12/2026. Bộ luật Hình sự mới có hiệu lực từ 1/3/2027, nên số điều và mức án ở các mục về ma tuý có thể đổi. Khi tâm trạng sa sút thì làm gì trước, xem Chương 3, mục 18 (khi tâm trạng sa sút); chương này nói cụ thể hơn.
 
 ### 1. Vào karaoke, quán bar, vũ trường, phòng chơi thoát hiểm thì nhìn trước lối thoát hiểm ở đâu; lối thoát bị khoá, bị chặn thì đổi chỗ khác
 <!-- 成本标签: 钱=0 时间=少 毅力=否 收益=大 口径=死亡率 -->

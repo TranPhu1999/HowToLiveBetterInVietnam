@@ -140,7 +140,7 @@ for (const [file, text] of texts) if (text !== read(file)) writeFileSync(join(RO
 const runTool = name => spawnSync(process.execPath, [join(ROOT, 'tools', name)], { stdio: 'inherit' }).status;
 console.log('');
 if (runTool('check-refs.mjs') !== 0) throw new Error('check-refs.mjs 失败');
-console.log('提交前扫一眼 docs/引用对照.md 的 diff：条号没动而「指向的条目」变了，就是被顺延撞歪的引用。');
+console.log('Trước khi commit, xem diff của docs/doi-chieu-tham-chieu.md: số mục không đổi mà cột «Trỏ tới mục» đổi là tham chiếu bị lệch.');
 
 // 最近更新：检索页的「新增」「改过」标记，工作区里没提交的改动算今天
 console.log('');

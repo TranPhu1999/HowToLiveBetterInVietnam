@@ -6,7 +6,7 @@ File này ghi các quyết định khi chuyển cuốn sách sang bối cảnh V
 
 | # | Quyết định | Ghi chú |
 |---|---|---|
-| 1 | Viết bằng tiếng Việt | Tools kiểm tra (check-refs, check-plain, split rules) dựa trên chữ Hán, sẽ viết lại ở giai đoạn sau |
+| 1 | Viết bằng tiếng Việt | Tools kiểm tra dựa trên chữ Hán: check-refs đã viết lại cho «Chương N, mục M» (12/2026); check-plain, split rules sẽ viết lại sau |
 | 2 | Ghi đè `book/`, repo riêng | Không merge ngược về repo tiếng Trung |
 | 3 | Mục chỉ có ở Trung Quốc: thay bằng thứ tương đương ở Việt Nam, không có thì xoá | Lý do xoá ghi trong file kiểm chứng |
 | 4 | Pilot chương 1 và chương 9 trước, duyệt xong mới làm 33 chương còn lại | Pilot đã duyệt 2026-12-15 |

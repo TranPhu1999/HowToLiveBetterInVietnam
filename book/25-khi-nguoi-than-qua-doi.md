@@ -2,7 +2,7 @@
 
 # 25. Khi người thân qua đời: cần làm những việc gì
 
-Chương này chủ yếu tính theo tiền. Chương chỉ nói thủ tục làm thế nào và tiền nhận ở đâu: người thân vừa mất thì làm gì trước, khoản phí nào phải có giá niêm yết để đối chiếu, khoản tiền nào gia đình được nhận, việc gì người thân có quyền đứng ra làm. Bốn mục đầu đi theo thứ tự việc xảy ra: hiện trường, giấy báo tử và khai tử, giữ thi hài và hoả táng, nghi ngờ nguyên nhân chết. Mục 1 và mục 10 tính theo trách nhiệm pháp lý, mục 2 tính theo thời gian, không so với các mục khác.
+Chương này chủ yếu tính theo tiền. Chương chỉ nói thủ tục làm thế nào và tiền nhận ở đâu: người thân vừa mất thì làm gì trước, khoản phí nào phải có giá niêm yết để đối chiếu, khoản tiền nào gia đình được nhận, việc gì người thân có quyền đứng ra làm. Bốn mục đầu đi theo thứ tự việc xảy ra: hiện trường, giấy báo tử và khai tử, giữ thi hài và hoả táng, nghi ngờ nguyên nhân chết. Mục 1 (gọi công an ngay) và mục 7 (bịa đặt, bôi nhọ người đã mất) tính theo trách nhiệm pháp lý, mục 2 (giấy báo tử) tính theo thời gian, không so với các mục khác.
 
 Luật và chế độ dẫn trong chương là bản đang có hiệu lực ngày 15/12/2026. Luật Hộ tịch mới (số 03/2026/QH16) có hiệu lực từ 01/3/2027 và thay Luật Hộ tịch 2014, nên thủ tục khai tử còn có thể đổi. Việc cha mẹ nên sắp xếp khi còn minh mẫn, như chọn người giám hộ và lập di chúc, xem Chương 17. Các khoản tiền khi người nhà chết vì tai nạn lao động xem Chương 19. Cú sốc và nỗi đau khi mất người thân xem Chương 29.
 
