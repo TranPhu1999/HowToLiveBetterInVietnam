@@ -722,58 +722,102 @@ function renderText(el, text, terms, withTerms = true, urlsLast = false){
   for (const a of held) el.appendChild(a);
   if (withTerms) termify(el);
 }
-// <split-rules> 这一段和 tools/lib/split-items.mjs 是同一套规则，EPUB、PDF 用那份，网页和离线版用这份。
-// 改一边要同步改另一边，`node tools/check-split.mjs` 会拿全书逐条比对两边拆出来的结果。
-// 收益、备注超过 300 字的，在句号处、且下一句开始引用新的依据时拆成几块，一块一行
-const GAIN_MIN_LEN = 300, GAIN_MIN_CHUNK = 25;
+// <split-rules> Đoạn này và tools/lib/split-items.mjs là cùng một bộ quy tắc: EPUB, PDF dùng bản bên đó,
+// trang tra cứu và bản offline dùng bản này. Sửa bên nào thì sửa y hệt bên kia;
+// `node tools/check-split.mjs` so kết quả hai bên trên từng trường của cả cuốn sách.
+// Lý do chọn ngưỡng và các mẫu câu xem chú thích đầu file tools/lib/split-items.mjs.
+const GAIN_MIN_LEN = 800;  // Lợi ích, Ghi chú ngắn hơn số ký tự này thì không tách
+const GAIN_MIN_CHUNK = 80; // khối tách ra ngắn hơn số này thì gộp vào khối trước
+
+// Sau một dấu chấm kết thúc câu, câu tiếp theo mở đầu bằng một trong các mẫu này thì coi là sang căn cứ mới
 const GAIN_TOPIC_START = [
-  /^[^，。「」《》：；（）的]{1,12}看(《|[^，。「」的]{0,10}法[：「（第])/,
-  /^《[^》]{2,40}》/,
-  /^(?!该|本|此|这|同|上述|但|而|所以|因此|并且|也)[一-龥]{1,12}法(第[一二三四五六七八九十百零]+条|「)/,
-  /^(另一|另有一|还有一|再一|又一)(项|篇)/,
-  /^(国内|国外|国内外)也有/,
-  /^案例[一二三四五六七八九十]/,
-  /^(同一天|同一试验|同一指南|同一研究)/,
-  /^(美国|英国|欧洲|世界卫生组织|WHO|中国)[^，。]{0,20}(指南|共识|建议|学会)/,
-  /^(先说|再说|最后说|先看|再看|最后看)/,
-  /^一(项|篇)[^，。]{0,20}(试验|研究|综述|分析|调查)/,
-  /^(芬兰|北欧|英国|美国|日本|韩国|瑞典|丹麦|挪威|德国|法国|澳大利亚|加拿大|荷兰|台湾|香港|上海|北京)[^，。]{0,25}(研究|数据库|试验|队列|调查)/,
+  // văn bản pháp luật mới: «Nghị định 168/2024/NĐ-CP …», «Bộ luật Hình sự, Điều 22 …», «Theo Thông tư 64/2025 …»,
+  // «Ở Việt Nam, Luật …». Sau tên loại văn bản phải là chữ hoa, chữ số hoặc «số», để «Luật cũng …», «Nghị định này …» không tính
+  /^(?:(?:Theo|Còn theo|Ngoài ra,? theo)\s+|(?:Ở|Tại) Việt Nam,?\s+(?:theo\s+)?)?(?:Bộ luật|Luật|Pháp lệnh|Hiến pháp|Nghị định|Nghị quyết|Thông tư(?: liên tịch)?|Quyết định|Công văn|Chỉ thị|Văn bản hợp nhất|Án lệ|Bản án|Quy chuẩn|Tiêu chuẩn)\s+(?:\p{Lu}|\d|số\s)/u,
+  // nghiên cứu khác: «Một nghiên cứu …», «Một phân tích gộp khác …», «Thêm một thử nghiệm …»
+  /^(?:Một|Thêm một|Còn một|Lại một)\s+(?:nghiên cứu|thử nghiệm|phân tích(?: gộp)?|tổng quan(?: hệ thống)?|tổng hợp|khảo sát|điều tra|báo cáo|đoàn hệ|bài tổng quan|bài báo|hướng dẫn)(?=[\s,:.;)]|$)/u,
+  // thứ tự: «Nghiên cứu thứ hai …», «Phân tích gộp thứ ba …», «Vụ thứ hai …»
+  /^(?:Nghiên cứu|Thử nghiệm|Phân tích(?: gộp)?|Tổng quan|Khảo sát|Điều tra|Báo cáo|Vụ(?: án| việc)?|Trường hợp|Bản án)\s+thứ\s+(?:hai|ba|tư|năm|sáu|bảy|tám|chín|mười|[2-9])(?=[\s,:.;)]|$)/u,
+  // vụ việc: «Vụ việc: theo Báo …», «Vụ khác …»
+  /^(?:Vụ|Vụ án|Vụ việc|Trường hợp)(?::|\s+khác)/u,
+  /^(?:Tổng quan|Bản tổng quan|Bài tổng quan)\s+Cochrane/u,
+  // hướng dẫn chuyên môn: «Hướng dẫn NICE …», «Hướng dẫn của Bộ Y tế …», «Hướng dẫn năm 2020 …»; «Hướng dẫn cũng …» không tính
+  /^(?:Hướng dẫn|Khuyến cáo|Khuyến nghị|Đồng thuận)\s+(?:của\s+|năm\s+)?(?:\p{Lu}|\d)/u,
+  // cơ quan y tế kèm hướng dẫn, báo cáo, số liệu trong vài chục ký tự đầu: «WHO khuyến cáo …», «Bộ Y tế chưa có khuyến nghị …»
+  /^(?:Tổ chức Y tế Thế giới|WHO|Trung tâm Kiểm soát[^.,]{0,40}|CDC|NICE|NHS|USPSTF|FDA|IARC|UNICEF|Bộ Y tế)[^.]{0,40}?(?:hướng dẫn|khuyến cáo|khuyến nghị|đồng thuận|báo cáo|thống kê|số liệu|dữ liệu|ước tính)/u,
+  // căn cứ ở một nước khác: «Ở Đan Mạch, một nghiên cứu …», «Ở Việt Nam, hướng dẫn năm 2014 của Bộ Y tế …»
+  /^(?:Ở|Tại)\s+(?:Mỹ|Hoa Kỳ|Anh|Pháp|Đức|Ý|Nhật(?: Bản)?|Hàn Quốc|Trung Quốc|Đài Loan|Hồng Kông|Singapore|Thái Lan|Úc|Canada|Hà Lan|Đan Mạch|Thuỵ Điển|Thụy Điển|Na Uy|Phần Lan|Thuỵ Sĩ|Thụy Sĩ|Tây Ban Nha|Bỉ|Ấn Độ|châu Âu|Bắc Âu|Việt Nam)[^.]{0,40}?(?:nghiên cứu|thử nghiệm|phân tích(?: gộp)?|tổng quan|tổng hợp|khảo sát|điều tra|báo cáo|đoàn hệ|hướng dẫn|khuyến cáo|tài liệu)(?=[\s,:.;)]|$)/u,
+  /^(?:Dữ liệu|Số liệu)\s+(?:của|từ)\s+\p{Lu}/u,
+  /^Điều tra\s+(?:\p{Lu}|quốc gia|dân số)/u,
 ];
-function splitGain(text){
+
+// Ngoặc và dấu trích dẫn: dấu chấm hay dấu «;» ở bên trong không phải chỗ tách
+const SPLIT_OPEN = '(«“「『《（', SPLIT_CLOSE = ')»”」』》）';
+// Từ đứng ngay trước dấu chấm mà là chữ viết tắt thì dấu chấm đó không kết thúc câu:
+// «TP. Hồ Chí Minh», «St. John's wort», «et al.», «v.v.», «U.S.»
+const SPLIT_ABBR = /(?:^|[\s(«“])(?:TP|Tp|TS|PGS|GS|ThS|BS|CN|KS|St|Dr|Mr|Mrs|Ms|Jr|Sr|Inc|Ltd|Co|Corp|No|Vol|tr|pp|vs|al|(?:\p{L}\.)+\p{L})$/u;
+
+// Lợi ích, Ghi chú: cắt câu ở dấu «. » (chấm + dấu cách) nằm ngoài ngoặc, ngoài «…», "…", ngoài **đậm**
+// và ngoài link <https://…>; số như 0.88 hay 1.366.200 không có dấu cách sau dấu chấm nên không bị cắt.
+// Câu nào mở đầu bằng căn cứ mới thì bắt đầu một khối mới.
+function splitGain(text) {
   if (!text || text.length < GAIN_MIN_LEN) return [text];
-  const sentences = []; let buf = '', depth = 0;
-  for (const c of text){
-    if ('「『《（'.includes(c)) depth++;
-    else if ('」』》）'.includes(c)) depth = Math.max(0, depth - 1);
+  const sentences = [];
+  let buf = '', depth = 0, quote = false, bold = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (c === '<' && text.startsWith('<http', i)) {
+      const j = text.indexOf('>', i);
+      if (j > 0) { buf += text.slice(i, j + 1); i = j; continue; }
+    }
+    if (c === '*' && text[i + 1] === '*') { bold = !bold; buf += '**'; i++; continue; }
+    if (c === '"') quote = !quote;
+    else if (SPLIT_OPEN.includes(c)) depth++;
+    else if (SPLIT_CLOSE.includes(c)) depth = Math.max(0, depth - 1);
     buf += c;
-    if (c === '。' && depth === 0){ sentences.push(buf); buf = ''; }
+    if (c === '.' && depth === 0 && !quote && !bold && text[i + 1] === ' ' && !SPLIT_ABBR.test(buf.slice(0, -1))) {
+      while (text[i + 1] === ' ') buf += text[++i];
+      sentences.push(buf); buf = '';
+    }
   }
   if (buf) sentences.push(buf);
   const chunks = [];
-  for (const s of sentences){
-    if (chunks.length && GAIN_TOPIC_START.some(re => re.test(s))) chunks.push(s);
+  for (const s of sentences) {
+    const head = s.replace(/^\*\*/, '');
+    if (chunks.length && GAIN_TOPIC_START.some(re => re.test(head))) chunks.push(s);
     else if (chunks.length) chunks[chunks.length - 1] += s;
     else chunks.push(s);
   }
   const out = [];
-  for (const c of chunks){
+  for (const c of chunks) {
     if (out.length && c.length < GAIN_MIN_CHUNK) out[out.length - 1] += c;
     else out.push(c);
   }
   if (out.length > 1 && out[0].length < GAIN_MIN_CHUNK) out.splice(0, 2, out[0] + out[1]);
   return out;
 }
-// 来源栏是「；」串起来的若干条文献，拆成带序号的列表，一条一行
-// 括号和引号里的分号不算分隔符：法条原文里有「……代理或者追认；……」，条款注里有「第五项，修改刑法第三百九十条；自 2024 年 3 月 1 日起施行」
-const SRC_OPEN = '「『（', SRC_CLOSE = '」』）';
-function splitSrc(text){
-  const parts = []; let buf = '', depth = 0;
-  for (let i = 0; i < text.length; i++){
+
+// Nguồn: mỗi tài liệu một dòng. Các tài liệu ngăn nhau bằng «; » hoặc « ; », và mỗi tài liệu kết thúc
+// bằng link <https://…> (có khi kèm một chú thích trong ngoặc). Vì vậy chỉ tách ở dấu «;» theo sau là
+// khoảng trắng, nằm ngoài ngoặc, ngoài «…», "…", và đoạn từ dấu «;» trước đó đến đây có chứa link.
+// Dấu «;» không kèm link là nằm giữa một tài liệu: giữa hai đoạn trích «…»; «…», giữa các điều khoản
+// «Điều 7 khoản 6; Điều 32 khoản 10», hay sau «et al.» trong danh sách tác giả.
+function splitSrc(text) {
+  const parts = [];
+  let buf = '', seg = '', depth = 0, quote = false;
+  for (let i = 0; i < text.length; i++) {
     const c = text[i];
-    if (SRC_OPEN.includes(c)) depth++;
-    if (SRC_CLOSE.includes(c)) depth = Math.max(0, depth - 1);
-    const semi = c === '；' || (c === ';' && /\s/.test(text[i-1] || '') && /\s/.test(text[i+1] || ''));
-    if (semi && depth === 0){ parts.push(buf); buf = ''; continue; }
+    if (c === '<' && text.startsWith('<http', i)) {
+      const j = text.indexOf('>', i);
+      if (j > 0) { buf += text.slice(i, j + 1); seg += text.slice(i, j + 1); i = j; continue; }
+    }
+    if (c === '"') quote = !quote;
+    else if (SPLIT_OPEN.includes(c)) depth++;
+    else if (SPLIT_CLOSE.includes(c)) depth = Math.max(0, depth - 1);
+    if (c === ';' && depth === 0 && !quote && /\s/.test(text[i + 1] || ' ')) {
+      if (seg.includes('<http')) { parts.push(buf); buf = ''; seg = ''; continue; }
+      seg = '';
+    } else seg += c;
     buf += c;
   }
   parts.push(buf);

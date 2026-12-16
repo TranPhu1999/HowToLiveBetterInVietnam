@@ -1,7 +1,8 @@
-// 收益、备注、来源的拆分规则有两份：tools/lib/split-items.mjs（EPUB、PDF）和 index.html 里
-// <split-rules> 那一段（检索网页、离线单文件）。这个脚本拿全书每一条比对两边拆出来的结果，
-// 顺带查拆完能不能逐字拼回原文、加粗的 ** 有没有被拆到两块里。
-// 用法：node tools/check-split.mjs     有问题退出码 1
+// Quy tắc tách Lợi ích, Ghi chú, Nguồn có hai bản: tools/lib/split-items.mjs (EPUB, PDF) và đoạn
+// <split-rules> trong index.html (trang tra cứu, bản offline một file). Script này chạy cả hai bản trên
+// từng trường của cả cuốn sách và so kết quả; đồng thời kiểm tra các khối nối lại có trùng từng ký tự
+// với bản gốc không, dấu đậm ** có bị tách sang hai khối không.
+// Cách dùng: node tools/check-split.mjs     có lỗi thì thoát với mã 1
 import { readdirSync } from 'node:fs';
 import vm from 'node:vm';
 import { read, readBook } from './lib/book.mjs';
@@ -9,29 +10,35 @@ import { splitGain, splitSrc } from './lib/split-items.mjs';
 
 const html = read('index.html');
 const m = html.match(/\/\/ <split-rules>[\s\S]*?\/\/ <\/split-rules>/);
-if (!m) { console.error('index.html 里找不到 // <split-rules> … // </split-rules> 这一段'); process.exit(1); }
+if (!m) { console.error('Không tìm thấy đoạn // <split-rules> … // </split-rules> trong index.html'); process.exit(1); }
 const ctx = {};
 vm.runInNewContext(`${m[0]}\nthis.splitGain = splitGain; this.splitSrc = splitSrc;`, ctx);
 
 const { docFiles } = readBook();
 const files = [...readdirSync(new URL('../book/', import.meta.url)).filter(f => f.endsWith('.md')).map(f => `book/${f}`), ...docFiles];
 const problems = [];
+const pieces = { 'Lợi ích': {}, 'Ghi chú': {}, 'Nguồn': {} };
 let total = 0, split = 0;
 for (const f of files) {
   read(f).split('\n').forEach((line, i) => {
-    const mm = line.match(/^\s*- (收益|备注|来源)：(.*)$/);
+    const mm = line.match(/^\s*- (Lợi ích|Ghi chú|Nguồn): ?(.*)$/);
     if (!mm) return;
     const [, label, body] = mm;
-    const at = `${f}:${i + 1}（${label}）`;
-    const lib = label === '来源' ? splitSrc(body) : splitGain(body);
-    const web = label === '来源' ? ctx.splitSrc(body) : ctx.splitGain(body);
+    const at = `${f}:${i + 1} (${label})`;
+    const lib = label === 'Nguồn' ? splitSrc(body) : splitGain(body);
+    const web = label === 'Nguồn' ? ctx.splitSrc(body) : ctx.splitGain(body);
     total++;
+    pieces[label][lib.length] = (pieces[label][lib.length] || 0) + 1;
     if (lib.length > 1) split++;
-    if (JSON.stringify(lib) !== JSON.stringify(web)) problems.push(`${at}：split-items.mjs 拆成 ${lib.length} 块，index.html 拆成 ${web.length} 块`);
-    if (label !== '来源' && lib.join('') !== body) problems.push(`${at}：拆完拼不回原文`);
-    if (lib.length > 1 && lib.some(c => (c.match(/\*\*/g) || []).length % 2)) problems.push(`${at}：有一块里的 ** 不成对，加粗被拆开了`);
+    if (JSON.stringify(lib) !== JSON.stringify(web)) problems.push(`${at}: split-items.mjs tách thành ${lib.length} khối, index.html tách thành ${web.length} khối`);
+    if (label !== 'Nguồn' && lib.join('') !== body) problems.push(`${at}: nối các khối lại không ra đúng bản gốc`);
+    // Nguồn: chỉ được bỏ dấu «;» ngăn cách và khoảng trắng ở hai đầu mỗi khối
+    if (label === 'Nguồn' && lib.join(';').replace(/\s+/g, '') !== body.trim().replace(/;\s*$/, '').replace(/\s+/g, '')) problems.push(`${at}: nối các khối lại (kèm dấu «;») không ra đúng bản gốc`);
+    if (lib.length > 1 && lib.some(c => (c.match(/\*\*/g) || []).length % 2)) problems.push(`${at}: có khối chứa số dấu ** lẻ, chữ đậm bị tách đôi`);
   });
 }
 for (const p of problems) console.log(p);
-console.log(`${files.length} 个文件，${total} 个收益/备注/来源字段，拆开 ${split} 个，问题 ${problems.length} 处`);
+const dist = o => Object.entries(o).map(([n, v]) => `${n} khối: ${v}`).join(', ');
+for (const [label, o] of Object.entries(pieces)) console.log(`${label}: ${dist(o)}`);
+console.log(`${files.length} file, ${total} trường Lợi ích/Ghi chú/Nguồn, tách ${split} trường, ${problems.length} lỗi`);
 process.exit(problems.length ? 1 : 0);
