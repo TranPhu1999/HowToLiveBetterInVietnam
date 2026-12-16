@@ -13,7 +13,7 @@ Mở Claude Code trong kho này thì không cần cài, `.claude/skills/life-dec
 Muốn dùng ở bất kỳ thư mục nào thì chép vào thư mục skill cá nhân:
 
 ```bash
-mkdir -p ~/.claude/skills/life-decision-guide && curl -fsSL -o ~/.claude/skills/life-decision-guide/SKILL.md "https://raw.githubusercontent.com/TranPhu1999/HowToLiveBetterAtVietnam/main/skills/life-decision-guide/SKILL.md"
+mkdir -p ~/.claude/skills/life-decision-guide && curl -fsSL -o ~/.claude/skills/life-decision-guide/SKILL.md "https://raw.githubusercontent.com/TranPhu1999/HowToLiveBetterInVietnam/main/skills/life-decision-guide/SKILL.md"
 ```
 
 Sau đó hỏi thẳng «mỗi ngày đi làm mất hai tiếng có đáng không», «bạn nhờ tôi ký bảo lãnh vay tiền, có nên ký không» là skill tự chạy. Bạn cũng có thể nói rõ «dùng life-decision-guide để trả lời».
@@ -25,7 +25,7 @@ Mở Codex trong kho này thì không cần cài, file `AGENTS.md` ở thư mụ
 Muốn dùng ở bất kỳ thư mục nào thì chép vào thư mục skill cá nhân của Codex là `~/.agents/skills`:
 
 ```bash
-mkdir -p ~/.agents/skills/life-decision-guide && curl -fsSL -o ~/.agents/skills/life-decision-guide/SKILL.md "https://raw.githubusercontent.com/TranPhu1999/HowToLiveBetterAtVietnam/main/skills/life-decision-guide/SKILL.md"
+mkdir -p ~/.agents/skills/life-decision-guide && curl -fsSL -o ~/.agents/skills/life-decision-guide/SKILL.md "https://raw.githubusercontent.com/TranPhu1999/HowToLiveBetterInVietnam/main/skills/life-decision-guide/SKILL.md"
 ```
 
 Sau đó hỏi thẳng là skill tự chạy theo phần mô tả. Bạn cũng có thể gõ `$life-decision-guide` để gọi rõ. Lưu ý là `$`, không phải `/`. Codex bản mới gõ `/life-decision-guide` sẽ báo `Unrecognized command`. Không thấy skill thì khởi động lại Codex một lần.
@@ -37,7 +37,7 @@ Codex bản cũ chưa có skill, chỉ dùng được lời nhắc tuỳ chỉnh
 Trên máy có kho này thì đọc `book/` trong kho. Không có thì tải về:
 
 ```bash
-git clone --depth 1 https://github.com/TranPhu1999/HowToLiveBetterAtVietnam.git "${TMPDIR:-/tmp}/hltb-vn"
+git clone --depth 1 https://github.com/TranPhu1999/HowToLiveBetterInVietnam.git "${TMPDIR:-/tmp}/hltb-vn"
 ```
 
 Phần chữ của các chương khoảng 3 MB, clone nông một lần mất vài giây. Không có mạng thì nói thật là không lấy được, không dùng thứ khác thay cho nội dung sách.

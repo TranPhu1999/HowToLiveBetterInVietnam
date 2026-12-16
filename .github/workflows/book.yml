@@ -1,8 +1,8 @@
 # Nội dung sách đổi thì tạo lại bốn bản, đưa lên Release cố định «epub-latest»; link tải không đổi:
-#   EPUB        https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.epub
-#   PDF         https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.pdf
-#   HTML offline https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.html
-#   Bộ thẻ Anki https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.apkg
+#   EPUB        https://github.com/TranPhu1999/HowToLiveBetterInVietnam/releases/download/epub-latest/HowToLiveBetter.epub
+#   PDF         https://github.com/TranPhu1999/HowToLiveBetterInVietnam/releases/download/epub-latest/HowToLiveBetter.pdf
+#   HTML offline https://github.com/TranPhu1999/HowToLiveBetterInVietnam/releases/download/epub-latest/HowToLiveBetter.html
+#   Bộ thẻ Anki https://github.com/TranPhu1999/HowToLiveBetterInVietnam/releases/download/epub-latest/HowToLiveBetter.apkg
 # Với PR thì chỉ tạo và kiểm tra, không phát hành; bản tạo ra nằm ở mục artifact của trang Actions.
 name: Sách điện tử
 
@@ -14,7 +14,6 @@ on:
       - index.html
       - selfcheck.html
       - og.png
-      - ads/**
       - book/**
       - docs/*.md
       - tools/**
@@ -25,7 +24,6 @@ on:
       - index.html
       - selfcheck.html
       - og.png
-      - ads/**
       - book/**
       - docs/*.md
       - tools/**

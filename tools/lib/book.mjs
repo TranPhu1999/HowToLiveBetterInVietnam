@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { execSync } from 'node:child_process';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
-export const REPO = 'https://github.com/TranPhu1999/HowToLiveBetterAtVietnam';
+export const REPO = 'https://github.com/TranPhu1999/HowToLiveBetterInVietnam';
 export const SITE = 'https://meotomo.com/howtolivebetterinvietnam/';
 // Tên sách tiếng Việt; các bản xuất EPUB/PDF/Anki/skill import nó làm TITLE.
 export const BOOK_TITLE = 'Cẩm nang sống ở Việt Nam';

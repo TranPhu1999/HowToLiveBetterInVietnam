@@ -11,7 +11,7 @@ Sách nói cách sống lâu, bớt ốm, và khi gặp nạn thì cứu thế n
 
 Bạn không cần làm hết. Đây là danh sách để chọn, không phải danh sách việc phải làm. Chọn được một hai mục là đủ. Chính người viết cũng chưa làm được phần lớn các mục này.
 
-Nội dung có thể đã cũ, cũng có thể có chỗ sai. Nhiều chính sách mỗi địa phương làm một kiểu. Khi thật sự đi làm thủ tục, đi khám hay ra toà, hãy lấy lời của cơ quan địa phương, bác sĩ và luật sư làm chuẩn. Thấy chỗ sai, mời bạn [mở issue](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/issues).
+Nội dung có thể đã cũ, cũng có thể có chỗ sai. Nhiều chính sách mỗi địa phương làm một kiểu. Khi thật sự đi làm thủ tục, đi khám hay ra toà, hãy lấy lời của cơ quan địa phương, bác sĩ và luật sư làm chuẩn. Thấy chỗ sai, mời bạn [mở issue](https://github.com/TranPhu1999/HowToLiveBetterInVietnam/issues).
 
 [![Tra cứu trực tuyến](https://img.shields.io/badge/Tra%20c%E1%BB%A9u%20tr%E1%BB%B1c%20tuy%E1%BA%BFn-b%E1%BA%A5m%20v%C3%A0o%20%C4%91%C3%A2y-3451b2?style=flat-square)](https://meotomo.com/howtolivebetterinvietnam/)
 [![Số mục](https://img.shields.io/badge/S%E1%BB%91%20m%E1%BB%A5c-771%20m%E1%BB%A5c-18794e?style=flat-square)](#mục-lục)
@@ -27,7 +27,7 @@ Skill cho trợ lý AI chạy được trên Claude Code và Codex. Cài xong, b
 <table>
 <tr><td align="right"><b>Tải về</b></td><td align="left">
 
-[PDF](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.pdf) · [EPUB](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.epub) · [Một file HTML đọc offline](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.html) · [Bộ thẻ Anki](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.apkg)
+[PDF](https://github.com/TranPhu1999/HowToLiveBetterInVietnam/releases/download/epub-latest/HowToLiveBetter.pdf) · [EPUB](https://github.com/TranPhu1999/HowToLiveBetterInVietnam/releases/download/epub-latest/HowToLiveBetter.epub) · [Một file HTML đọc offline](https://github.com/TranPhu1999/HowToLiveBetterInVietnam/releases/download/epub-latest/HowToLiveBetter.html) · [Bộ thẻ Anki](https://github.com/TranPhu1999/HowToLiveBetterInVietnam/releases/download/epub-latest/HowToLiveBetter.apkg)
 
 </td></tr>
 <tr><td align="right"><b>Tra cứu</b></td><td align="left">
@@ -98,10 +98,10 @@ Skill cho trợ lý AI chạy được trên Claude Code và Codex. Cài xong, b
 - **Muốn lọc theo điều kiện**: mở [trang tra cứu trực tuyến](https://meotomo.com/howtolivebetterinvietnam/). Bạn lọc được theo từ khoá, chương và mức bằng chứng. Bạn cũng lọc được theo ba loại chi phí: có tốn tiền không, mất bao nhiêu thời gian, có cần kiên trì không. Các điều kiện dùng chồng lên nhau được. Nội dung trên trang lấy thẳng từ các file trong thư mục book/, nên sách sửa thì trang cũng đổi theo.
 - **Các mục trỏ sang nhau** (kiểu «xem Chương 8, mục 17 (giấy vay nợ)»): trên trang tra cứu, chỗ trỏ này có gạch chân nét đứt. Bấm vào thì trang hiện ngay tiêu đề và phần «Nói dễ hiểu» của mục được trỏ tới. Muốn chuyển hẳn sang mục đó thì bấm «Nhảy tới». Nếu mục đó đang bị bộ lọc ẩn, trang tự bỏ bộ lọc. Đọc thẳng trên GitHub thì không bấm được, nhưng sau mỗi chỗ trỏ đều có từ khoá trong ngoặc. Không chuyển sang vẫn biết đang nói mục nào.
 - **Muốn đọc theo thứ tự**: thứ tự các mục trong một chương không phản ánh hiệu quả cao hay thấp. Chương có nhiều mục thì đầu chương có phần chia nhóm theo chủ đề, bạn chọn nhóm cần đọc.
-- **Muốn đọc offline hoặc gửi cho người khác**: tải [một file HTML đọc offline](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.html). Cả cuốn sách, kèm chức năng tra cứu và lọc, nằm trong một file này. Bấm đúp là mở, không cần máy chủ, không cần mạng, gửi qua Zalo cũng được.
-- **Muốn in hoặc đọc trên điện thoại**: tải [PDF](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.pdf). Bản PDF dàn trang khổ A4, có mục lục kèm số trang và dấu trang, mỗi chương bắt đầu ở trang mới.
-- **Muốn đọc trên Kindle hoặc máy đọc sách khác**: tải [sách điện tử EPUB](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.epub). Với Kindle, gửi file qua Send to Kindle là được.
-- **Muốn nhớ lâu, vài ngày ôn lại một lần**: tải [bộ thẻ Anki](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.apkg), mở bằng Anki là nhập được. Mỗi mục là một thẻ, chia thành bộ con theo chương. Mặt trước là lời khuyên, mặt sau là phần «Nói dễ hiểu», chi phí và mức bằng chứng. Bạn có thể chỉ học vài chương, hoặc lọc theo nhãn. Sau này tải lại và nhập lần nữa thì nội dung thẻ được cập nhật, lịch sử ôn tập vẫn còn.
+- **Muốn đọc offline hoặc gửi cho người khác**: tải [một file HTML đọc offline](https://github.com/TranPhu1999/HowToLiveBetterInVietnam/releases/download/epub-latest/HowToLiveBetter.html). Cả cuốn sách, kèm chức năng tra cứu và lọc, nằm trong một file này. Bấm đúp là mở, không cần máy chủ, không cần mạng, gửi qua Zalo cũng được.
+- **Muốn in hoặc đọc trên điện thoại**: tải [PDF](https://github.com/TranPhu1999/HowToLiveBetterInVietnam/releases/download/epub-latest/HowToLiveBetter.pdf). Bản PDF dàn trang khổ A4, có mục lục kèm số trang và dấu trang, mỗi chương bắt đầu ở trang mới.
+- **Muốn đọc trên Kindle hoặc máy đọc sách khác**: tải [sách điện tử EPUB](https://github.com/TranPhu1999/HowToLiveBetterInVietnam/releases/download/epub-latest/HowToLiveBetter.epub). Với Kindle, gửi file qua Send to Kindle là được.
+- **Muốn nhớ lâu, vài ngày ôn lại một lần**: tải [bộ thẻ Anki](https://github.com/TranPhu1999/HowToLiveBetterInVietnam/releases/download/epub-latest/HowToLiveBetter.apkg), mở bằng Anki là nhập được. Mỗi mục là một thẻ, chia thành bộ con theo chương. Mặt trước là lời khuyên, mặt sau là phần «Nói dễ hiểu», chi phí và mức bằng chứng. Bạn có thể chỉ học vài chương, hoặc lọc theo nhãn. Sau này tải lại và nhập lần nữa thì nội dung thẻ được cập nhật, lịch sử ôn tập vẫn còn.
 - **Bốn bản tải về này tự tạo lại mỗi lần sách được sửa**, đường link tải không đổi. Bản đã gửi cho người khác thì không tự cập nhật, nên lấy bản trực tuyến làm chuẩn.
 - **Không hiểu dãy số**: mỗi mục có một dòng «Nói dễ hiểu». Dòng này dịch cách viết của nghiên cứu ở cột «Lợi ích» thành lời thường, kiểu «nguy cơ tử vong thấp hơn khoảng 12%» hay «bị phạt bao nhiêu tiền». Dòng này chỉ dùng điều đã có ở cột «Lợi ích», không thêm số mới. Chỉ đọc dòng này cũng đủ để quyết định. Cột «Lợi ích» giữ nguyên mọi con số, muốn tự đối chiếu thì xem cột đó.
 - **Chỉ muốn xem kết luận chắc nhất**: trên trang tra cứu, chọn mức bằng chứng A, chỉ còn 448 mục có con số cụ thể, lấy từ phân tích gộp hoặc thử nghiệm lớn.
@@ -125,19 +125,19 @@ Dòng chú thích `<!-- 成本标签: ... -->` không hiện trên GitHub. Trang
 
 ## Tự chạy một bản
 
-Phần lớn người đọc không cần tự dựng: [trang tra cứu trực tuyến](https://meotomo.com/howtolivebetterinvietnam/) đã có sẵn. Muốn đọc offline thì tải [một file HTML đọc offline](https://github.com/TranPhu1999/HowToLiveBetterAtVietnam/releases/download/epub-latest/HowToLiveBetter.html), bấm đúp là mở.
+Phần lớn người đọc không cần tự dựng: [trang tra cứu trực tuyến](https://meotomo.com/howtolivebetterinvietnam/) đã có sẵn. Muốn đọc offline thì tải [một file HTML đọc offline](https://github.com/TranPhu1999/HowToLiveBetterInVietnam/releases/download/epub-latest/HowToLiveBetter.html), bấm đúp là mở.
 
 Nếu thật sự muốn chạy trên máy mình hoặc máy chủ của mình:
 
 ```bash
-git clone https://github.com/TranPhu1999/HowToLiveBetterAtVietnam.git
-cd HowToLiveBetterAtVietnam
+git clone https://github.com/TranPhu1999/HowToLiveBetterInVietnam.git
+cd HowToLiveBetterInVietnam
 python -m http.server 8000
 ```
 
 Sau đó mở trình duyệt ở `http://localhost:8000/`. Trang tra cứu là trang tĩnh. Dữ liệu của nó chính là `README.md` và thư mục `book/`, không có máy chủ ứng dụng, không có cơ sở dữ liệu, không cần cài gói nào. Đặt cả thư mục lên bất kỳ máy chủ tĩnh nào (Nginx, GitHub Pages, kho lưu trữ đối tượng) cũng chạy như nhau. Lưu ý `index.html` phải mở qua http. Bấm đúp file trên máy thì trang trắng, vì trình duyệt không cho trang web đọc file trên máy. Trường hợp đó hãy dùng bản một file HTML ở trên.
 
-Muốn tự tạo bốn bản tải về (thường không cần, bản trong Release đã được tạo tự động), chạy các lệnh dưới đây ở thư mục gốc của kho (`HowToLiveBetterAtVietnam/`):
+Muốn tự tạo bốn bản tải về (thường không cần, bản trong Release đã được tạo tự động), chạy các lệnh dưới đây ở thư mục gốc của kho (`HowToLiveBetterInVietnam/`):
 
 ```bash
 npm --prefix tools/epub ci                 # cài thư viện cho EPUB
@@ -302,7 +302,7 @@ Nội dung chia theo chương thành 35 file trong [book/](book/), bấm tên ch
 
 Nội dung phát hành theo [CC BY 4.0](LICENSE), gồm phần chữ trong book/, docs/ và README này. Bạn được đăng lại, chỉnh sửa, dùng vào việc thương mại mà không cần hỏi người viết, nhưng phải làm ba việc:
 
-- Ghi nguồn: «Cẩm nang sống ở Việt Nam», kèm link kho https://github.com/TranPhu1999/HowToLiveBetterAtVietnam . Bản này phỏng theo «高性价比人生指南» của eternity4719 (https://github.com/eternity4719/HowToLiveBetter), cũng theo giấy phép CC BY 4.0.
+- Ghi nguồn: «Cẩm nang sống ở Việt Nam», kèm link kho https://github.com/TranPhu1999/HowToLiveBetterInVietnam . Bản này phỏng theo «高性价比人生指南» của eternity4719 (https://github.com/eternity4719/HowToLiveBetter), cũng theo giấy phép CC BY 4.0.
 - Kèm link giấy phép https://creativecommons.org/licenses/by/4.0/deed.vi .
 - Nếu đã sửa nội dung thì ghi rõ là đã sửa. Điều luật, mức hỗ trợ và hạn chót trong sách thay đổi thường xuyên, nên ghi thêm bạn lấy bản của ngày nào.
 
@@ -310,5 +310,5 @@ Mã nguồn dùng giấy phép [MIT](LICENSE-CODE), gồm tools/, skills/, index
 
 ## Lượt gắn sao theo thời gian
 
-[![Star History Chart](https://api.star-history.com/svg?repos=TranPhu1999/HowToLiveBetterAtVietnam&type=Date)](https://star-history.com/#TranPhu1999/HowToLiveBetterAtVietnam&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=TranPhu1999/HowToLiveBetterInVietnam&type=Date)](https://star-history.com/#TranPhu1999/HowToLiveBetterInVietnam&Date)
 

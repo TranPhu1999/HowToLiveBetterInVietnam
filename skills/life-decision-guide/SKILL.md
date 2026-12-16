@@ -1,6 +1,6 @@
 ---
 name: life-decision-guide
-description: Dùng nội dung cuốn «Cẩm nang sống ở Việt Nam» (github.com/TranPhu1999/HowToLiveBetterAtVietnam) để trả lời các quyết định cụ thể trong cuộc sống ở Việt Nam về sức khoẻ, tiền bạc, pháp luật, công việc, gia đình, con cái: có nên làm không, có đáng không, chọn cái nào, gặp chuyện thì làm gì trước, được nhận khoản tiền nào, làm vậy có phạm luật không. Tra các mục liên quan trong sách trước rồi mới trả lời, xếp theo chi phí (tiền/thời gian/kiên trì), độ lớn lợi ích và mức bằng chứng A/B/C, mỗi ý đều ghi lấy từ chương mấy, mục mấy. Từ kích hoạt: có nên, có đáng không, đáng không, có cần không, có lợi không, chọn cái nào, giúp tôi quyết định, làm vậy có phạm pháp không, có bị phạt không, được nhận gì, được hưởng chế độ gì, làm gì trước, hiệu quả trên chi phí.
+description: Dùng nội dung cuốn «Cẩm nang sống ở Việt Nam» (github.com/TranPhu1999/HowToLiveBetterInVietnam) để trả lời các quyết định cụ thể trong cuộc sống ở Việt Nam về sức khoẻ, tiền bạc, pháp luật, công việc, gia đình, con cái: có nên làm không, có đáng không, chọn cái nào, gặp chuyện thì làm gì trước, được nhận khoản tiền nào, làm vậy có phạm luật không. Tra các mục liên quan trong sách trước rồi mới trả lời, xếp theo chi phí (tiền/thời gian/kiên trì), độ lớn lợi ích và mức bằng chứng A/B/C, mỗi ý đều ghi lấy từ chương mấy, mục mấy. Từ kích hoạt: có nên, có đáng không, đáng không, có cần không, có lợi không, chọn cái nào, giúp tôi quyết định, làm vậy có phạm pháp không, có bị phạt không, được nhận gì, được hưởng chế độ gì, làm gì trước, hiệu quả trên chi phí.
 ---
 
 # Quyết định trong cuộc sống: tra «Cẩm nang sống ở Việt Nam» rồi mới trả lời
@@ -31,13 +31,13 @@ Xét ba trường hợp dưới theo thứ tự, gặp trường hợp nào thì
 **Lấy từ xa**: không có cả hai thì tải về. Clone nông một lần là gọn nhất, các lệnh sau vẫn dùng bình thường:
 
 ```bash
-git clone --depth 1 https://github.com/TranPhu1999/HowToLiveBetterAtVietnam.git "${TMPDIR:-/tmp}/hltb-vn"
+git clone --depth 1 https://github.com/TranPhu1999/HowToLiveBetterInVietnam.git "${TMPDIR:-/tmp}/hltb-vn"
 ```
 
 Không dùng được git thì tải từng file (tên file chương là chữ không dấu):
 
 ```bash
-curl -fsSL --compressed "https://raw.githubusercontent.com/TranPhu1999/HowToLiveBetterAtVietnam/main/book/02-dung-chet-dan-mon.md"
+curl -fsSL --compressed "https://raw.githubusercontent.com/TranPhu1999/HowToLiveBetterInVietnam/main/book/02-dung-chet-dan-mon.md"
 ```
 
 Cả hai cách đều không được thì nói thật với người dùng là không lấy được nội dung sách. Đừng kể lại nội dung sách theo ấn tượng.
