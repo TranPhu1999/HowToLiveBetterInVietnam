@@ -1,5 +1,22 @@
 {
   "framework": null,
-  "buildCommand": "mkdir -p public && cp -R index.html selfcheck.html README.md VIETNAM.md LICENSE book docs og.png updates.json robots.txt sitemap.xml public/",
-  "outputDirectory": "public"
+  "buildCommand": "mkdir -p public && cp -R index.html selfcheck.html README.md VIETNAM.md LICENSE book docs og.png updates.json robots.txt sitemap.xml public/ && node tools/agent/build.mjs public",
+  "outputDirectory": "public",
+  "headers": [
+    {
+      "source": "/(data/.*|e/.*|llms.txt|llms-full.txt|openapi.json|feed.xml)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Cache-Control", "value": "public, max-age=600, s-maxage=3600, stale-while-revalidate=86400" }
+      ]
+    },
+    {
+      "source": "/(llms.txt|llms-full.txt|e/.*)",
+      "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }]
+    },
+    {
+      "source": "/feed.xml",
+      "headers": [{ "key": "Content-Type", "value": "application/rss+xml; charset=utf-8" }]
+    }
+  ]
 }

@@ -6,3 +6,7 @@ dist/
 .env*
 public/
 drafts/
+# Sinh ra bởi tools/agent/build.mjs, không nhập kho
+api/_data/
+mcp/data/
+*.tgz
