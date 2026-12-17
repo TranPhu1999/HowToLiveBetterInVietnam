@@ -563,7 +563,7 @@ function parseReadme(md){
     if (!sec) continue;
     if ((m = /^### (\d+)\. (.+)$/.exec(line))) { flush(); entry = {sec:sec.n, n:m[1], title:m[2].trim(), cost:'', human:'', gain:'', grade:'', src:'', note:'', money:'', time:'', will:'', level:'', lens:'', who:[]}; continue; }
     if ((m = /^\x3c!--\s*成本标签:\s*(.*?)\s*-->/.exec(line)) && entry){
-      for (const kv of m[1].split(/\s+/)){ const [k,v] = kv.split('='); if(k==='钱') entry.money=v; if(k==='时间') entry.time=v; if(k==='毅力') entry.will=v; if(k==='收益') entry.level=v; if(k==='口径') entry.lens=v; if(k==='人群') entry.who=v.split(',').map(g => g.split('+')); }
+      for (const kv of m[1].split(/\s+/)){ const [k,v] = kv.split('='); if(k==='钱') entry.money=v; if(k==='时间') entry.time=v; if(k==='毅力') entry.will=v; if(k==='收益') entry.level=v; if(k==='口径') entry.lens=v; if(k==='人群') entry.who=v.split(',').map(g => g.split('+')); if(k==='id') entry.id=v; if(k==='aliases') entry.aliases=v.split(','); }
       continue;
     }
     if (entry){
@@ -1669,6 +1669,13 @@ document.addEventListener('keydown', ev => {
     PERF.log('解析正文', t1, files.length + ' 个文件');
     status.remove();
     const t2 = performance.now(); build(sections); PERF.log('建 DOM', t2, CARDS.length + ' 张卡');
+    // Link cố định #m-<mã> (tools/ids.mjs): mã không đổi khi số thứ tự mục đổi, nên đổi sang neo theo vị trí hiện tại.
+    // Phải làm trước apply(): writeUrl() trong đó xoá mọi hash không trỏ tới phần tử nào trên trang.
+    const perm = /^#m-([2-9a-hjkmnp-z]{6})$/.exec(location.hash);
+    if (perm){
+      const hit = sections.flatMap(s => s.entries).find(e => e.id === perm[1] || e.aliases?.includes(perm[1]));
+      if (hit) history.replaceState(history.state, '', location.pathname + location.search + `#e-${hit.sec}-${hit.n}`);
+    }
     buildGlossary(); buildUpdLine(); readUrl(); wire(); apply();
     PERF.mark(`DOM 节点 ${document.getElementsByTagName('*').length}，术语 ${GLOSS.length}`);
     if (location.hash){

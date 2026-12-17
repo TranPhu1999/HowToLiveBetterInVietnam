@@ -29,7 +29,7 @@ File này ghi các quyết định khi chuyển cuốn sách sang bối cảnh V
 
 ```
 ### 3. <Lời khuyên, bắt đầu bằng động từ, nêu rõ tình huống và đối tượng>
-<!-- 成本标签: 钱=0|少|多 时间=少|中|多 毅力=否|些|是 收益=大|中|小 口径=死亡率|金钱|时间|自由 -->
+<!-- 成本标签: 钱=0|少|多 时间=少|中|多 毅力=否|些|是 收益=大|中|小 口径=死亡率|金钱|时间|自由 id=xxxxxx -->
 - Chi phí: ...
 - Nói dễ hiểu: ...
 - Lợi ích: ...
@@ -39,6 +39,16 @@ File này ghi các quyết định khi chuyển cuốn sách sang bối cảnh V
 ```
 
 Đầu file chương: `[← Về mục lục](../README.md)`, dòng trống, `# N. Tên chương`.
+
+**Mã mục cố định `id=`** (2026-12-17 thêm, để bot, agent và đường link bên ngoài trỏ được vào một mục mà không vỡ khi số mục dồn):
+
+- Mỗi mục có một mã 6 ký tự trong dòng chú thích, ví dụ `id=zb3u4t`. Bảng chữ: `23456789abcdefghjkmnpqrstuvwxyz` (bỏ 0, 1, i, l, o cho khỏi nhầm).
+- Mục mới không cần tự viết mã. `node tools/sync-stats.mjs` gọi `tools/ids.mjs`, tự gắn mã cho mục chưa có. CI chạy `node tools/ids.mjs --check`: thiếu mã, trùng mã hoặc sai định dạng thì đỏ.
+- **Không bao giờ đổi mã của mục đã có, kể cả khi sửa tiêu đề hay chuyển mục sang chương khác.** Mã gắn với nội dung, không gắn với vị trí.
+- **Không bao giờ dùng lại mã của mục đã xoá.**
+- Gộp hai mục thì giữ mã của mục còn lại, ghi mã của mục bị xoá vào `aliases=` (ví dụ `id=zb3u4t aliases=k7m2qp`). Đường link và agent dùng mã cũ vẫn tới đúng mục.
+- Đường link cố định trên trang tra cứu là `#m-<mã>`. Trang tự đổi sang `#e-<chương>-<mục>` khi mở. `#e-…` vẫn dùng được, nhưng nó đổi khi số mục dồn.
+- Mã dùng ở: `data/entries.json`, `llms.txt`, `e/<mã>.md`, `/api/entry?id=`, gói MCP `cam-nang-song-vn-mcp` (xem [mcp/README.md](mcp/README.md)).
 
 Ngưỡng tiền cho `收益` khi thước đo là tiền (quy đổi từ ngưỡng của CLAUDE.md, cũng là chú giải trên trang tra cứu): `大` = hàng chục triệu đồng; `中` = một đến vài triệu đồng; `小` = vài trăm nghìn đồng.
 
