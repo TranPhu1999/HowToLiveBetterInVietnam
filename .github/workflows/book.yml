@@ -17,6 +17,9 @@ on:
       - book/**
       - docs/*.md
       - tools/**
+      - api/**
+      - mcp/**
+      - vercel.json
       - .github/workflows/book.yml
   pull_request:
     paths:
@@ -27,6 +30,9 @@ on:
       - book/**
       - docs/*.md
       - tools/**
+      - api/**
+      - mcp/**
+      - vercel.json
       - .github/workflows/book.yml
   workflow_dispatch:
 
@@ -94,6 +100,24 @@ jobs:
           node-version: 22
       - run: node tools/sync-stats.mjs --check
       - run: node tools/updates.mjs --check
+      - run: node tools/ids.mjs --check
+
+  # Dữ liệu cho máy (entries.json, llms.txt, RSS, OpenAPI) và MCP server: build thử rồi chạy MCP thật qua stdio.
+  # Vercel build lại phần dữ liệu khi deploy; job này chỉ bắt lỗi trước khi merge. Không chặn phát hành sách.
+  agent:
+    name: Dữ liệu cho agent và MCP
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/agent/build.mjs public
+      - run: node tools/agent/build.mjs --snapshot
+      - run: npm ci --no-audit --no-fund
+        working-directory: mcp
+      - run: npm test
+        working-directory: mcp
 
   selfcheck:
     name: Kiểm tra trang tự kiểm tra
