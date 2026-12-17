@@ -12,8 +12,8 @@ const HEADERS = {
 
 export default {
   fetch(request) {
-    if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: { ...HEADERS, 'access-control-allow-methods': 'GET, OPTIONS' } });
-    if (request.method !== 'GET') return Response.json({ error: 'Chỉ nhận GET' }, { status: 405, headers: HEADERS });
+    if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: { ...HEADERS, 'access-control-allow-methods': 'GET, HEAD, OPTIONS' } });
+    if (request.method !== 'GET' && request.method !== 'HEAD') return Response.json({ error: 'Chỉ nhận GET' }, { status: 405, headers: HEADERS });
     const p = new URL(request.url).searchParams;
     const q = (p.get('q') ?? '').slice(0, 200);
     const r = searchEntries(data, {

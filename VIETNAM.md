@@ -48,7 +48,7 @@ File này ghi các quyết định khi chuyển cuốn sách sang bối cảnh V
 - **Không bao giờ dùng lại mã của mục đã xoá.**
 - Gộp hai mục thì giữ mã của mục còn lại, ghi mã của mục bị xoá vào `aliases=` (ví dụ `id=zb3u4t aliases=k7m2qp`). Đường link và agent dùng mã cũ vẫn tới đúng mục.
 - Đường link cố định trên trang tra cứu là `#m-<mã>`. Trang tự đổi sang `#e-<chương>-<mục>` khi mở. `#e-…` vẫn dùng được, nhưng nó đổi khi số mục dồn.
-- Mã dùng ở: `data/entries.json`, `llms.txt`, `e/<mã>.md`, `/api/entry?id=`, gói MCP `cam-nang-song-vn-mcp` (xem [mcp/README.md](mcp/README.md)).
+- Mã dùng ở: `data/entries.json`, `llms.txt`, `e/<mã>.md`, `/api/entry?ref=`, gói MCP `cam-nang-song-vn-mcp` (xem [mcp/README.md](mcp/README.md)).
 
 Ngưỡng tiền cho `收益` khi thước đo là tiền (quy đổi từ ngưỡng của CLAUDE.md, cũng là chú giải trên trang tra cứu): `大` = hàng chục triệu đồng; `中` = một đến vài triệu đồng; `小` = vài trăm nghìn đồng.
 

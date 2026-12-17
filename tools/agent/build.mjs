@@ -17,6 +17,9 @@ import { join, resolve, dirname } from 'node:path';
 import { ROOT, SITE, REPO, BOOK_TITLE, ORIGINAL, read, readBook, stripBackLink, gitCommit, COST_W, ratioOf } from '../lib/book.mjs';
 import { splitSrc } from '../lib/split-items.mjs';
 
+// API (Vercel Functions) gọi thẳng host Vercel: proxy meotomo.com chuyển /api/search thành /api/search/ rồi trả 404
+const API_HOST = 'https://howtolivebetterinvietnam.vercel.app';
+
 const SNAPSHOT = process.argv.includes('--snapshot');
 const OUT = resolve(ROOT, process.argv.slice(2).find(a => !a.startsWith('--')) ?? 'public');
 const SCHEMA_VERSION = 1;
@@ -254,7 +257,8 @@ const openapi = {
     description: `Tra cứu ${out.length} mục của «${BOOK_TITLE}»: lời khuyên về sức khoẻ, tiền bạc, pháp luật, công việc, gia đình ở Việt Nam, mỗi mục có chi phí, lợi ích, mức bằng chứng A/B/C và nguồn. ${data.usage_notes.join(' ')} Giấy phép nội dung: CC BY 4.0.`,
     license: { name: 'CC BY 4.0', url: LICENSE.url },
   },
-  servers: [{ url: base }, { url: 'https://howtolivebetterinvietnam.vercel.app' }],
+  // meotomo.com thêm dấu / vào cuối đường dẫn (trailingSlash của site đó) nên /api/* qua proxy bị 404; để host Vercel lên đầu
+  servers: [{ url: API_HOST }, { url: base }],
   paths: {
     '/api/search': {
       get: {
@@ -322,8 +326,8 @@ const llms = [
   '## Dữ liệu cho máy',
   '',
   `- [entries.json](${SITE}data/entries.json): toàn bộ mục có cấu trúc (mã cố định, thẻ chi phí, mức bằng chứng, nguồn). Schema: ${SITE}data/entries.schema.json`,
-  `- [API tìm kiếm](${SITE}api/search?q=bao%20hiem%20xa%20hoi): tìm không phân biệt dấu, có bộ lọc. Mô tả OpenAPI: ${SITE}openapi.json`,
-  `- [Một mục theo mã](${SITE}api/entry?ref=${out[0].id}): hoặc file tĩnh ${SITE}e/<mã>.md`,
+  `- [API tìm kiếm](${API_HOST}/api/search?q=bao%20hiem%20xa%20hoi): tìm không phân biệt dấu, có bộ lọc. Mô tả OpenAPI: ${SITE}openapi.json`,
+  `- [Một mục theo mã](${API_HOST}/api/entry?ref=${out[0].id}): hoặc file tĩnh ${SITE}e/<mã>.md`,
   `- [RSS cập nhật](${SITE}feed.xml)`,
   `- [MCP server, gói npm cam-nang-song-vn-mcp](${REPO}/tree/main/mcp): công cụ search_entries, get_entry, list_chapters, get_updates, emergency`,
   '',
