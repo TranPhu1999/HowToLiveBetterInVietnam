@@ -140,6 +140,8 @@ for (const [file, text] of texts) if (text !== read(file)) writeFileSync(join(RO
 // diff 才看得见。放在截图之前，--no-screenshot 也要跑到
 const runTool = name => spawnSync(process.execPath, [join(ROOT, 'tools', name)], { stdio: 'inherit' }).status;
 console.log('');
+// Mục mới chưa có mã cố định thì gắn luôn (tools/ids.mjs); mã cũ không bao giờ bị đổi
+if (runTool('ids.mjs') !== 0) throw new Error('ids.mjs thất bại: có mã trùng hoặc sai định dạng, sửa tay rồi chạy lại');
 if (runTool('check-refs.mjs') !== 0) throw new Error('check-refs.mjs thất bại');
 console.log('Trước khi commit, xem diff của docs/doi-chieu-tham-chieu.md: số mục không đổi mà cột «Trỏ tới mục» đổi là tham chiếu bị lệch.');
 

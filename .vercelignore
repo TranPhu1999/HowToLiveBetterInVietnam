@@ -1,7 +1,9 @@
 .omc
 .claude
 .github
-tools
 ads
 node_modules
 dist
+drafts
+mcp/data
+mcp/test
