@@ -16,7 +16,7 @@ Gói có trên npm: [cam-nang-song-vn-mcp](https://www.npmjs.com/package/cam-nan
 
 ```bash
 cd mcp && npm pack                     # tạo cam-nang-song-vn-mcp-<phiên bản>.tgz, kèm bản dữ liệu mới nhất
-npm install -g ./cam-nang-song-vn-mcp-0.1.0.tgz
+npm install -g ./cam-nang-song-vn-mcp-*.tgz
 ```
 
 ## Cấu hình
