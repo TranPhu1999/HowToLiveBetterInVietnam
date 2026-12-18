@@ -18,6 +18,7 @@ Nội dung có thể đã cũ, cũng có thể có chỗ sai. Nhiều chính sá
 [![Mức bằng chứng](https://img.shields.io/badge/M%E1%BB%A9c%20b%E1%BA%B1ng%20ch%E1%BB%A9ng-A%20448%20%C2%B7%20B%20258%20%C2%B7%20C%2065-915930?style=flat-square)](#mức-bằng-chứng)
 [![Tài liệu gốc](https://img.shields.io/badge/T%C3%A0i%20li%E1%BB%87u%20g%E1%BB%91c-2593%20link-565a5f?style=flat-square)](docs/kiem-chung/)
 [![Giấy phép](https://img.shields.io/badge/Gi%E1%BA%A5y%20ph%C3%A9p-CC%20BY%204.0-565a5f?style=flat-square)](#giấy-phép)
+[![Máy chủ MCP trên npm](https://img.shields.io/npm/v/cam-nang-song-vn-mcp?style=flat-square&label=MCP%20tr%C3%AAn%20npm&color=cb3837)](https://www.npmjs.com/package/cam-nang-song-vn-mcp)
 [![Claude Code hỗ trợ viết](https://img.shields.io/badge/Claude%20Code-h%E1%BB%97%20tr%E1%BB%A3%20vi%E1%BA%BFt-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.com/claude-code)
 
 ### [Mở trang tra cứu trực tuyến](https://meotomo.com/howtolivebetterinvietnam/) · [Nhờ AI trả lời theo sách (skill)](skills/life-decision-guide/README.md)
@@ -38,6 +39,11 @@ Skill cho trợ lý AI chạy được trên Claude Code và Codex. Cài xong, b
 <tr><td align="right"><b>Tự kiểm tra</b></td><td align="left">
 
 [Tự kiểm tra cuộc sống](https://meotomo.com/howtolivebetterinvietnam/selfcheck.html): trả lời vài chục câu có hoặc không, xem việc nào trong sách bạn chưa làm và nên làm việc nào trước
+
+</td></tr>
+<tr><td align="right"><b>Cho AI và lập trình</b></td><td align="left">
+
+[Máy chủ MCP](mcp/README.md) · [Dữ liệu JSON](https://meotomo.com/howtolivebetterinvietnam/data/entries.json) · [API](https://howtolivebetterinvietnam.vercel.app/api/search?q=bao%20hiem%20that%20nghiep) · [llms.txt](https://meotomo.com/howtolivebetterinvietnam/llms.txt) · [RSS](https://meotomo.com/howtolivebetterinvietnam/feed.xml) · [Chi tiết](#nối-sách-vào-ai-bot-và-dịch-vụ)
 
 </td></tr>
 <tr><td align="right"><b>Bài dài</b></td><td align="left">
@@ -95,8 +101,8 @@ Skill cho trợ lý AI chạy được trên Claude Code và Codex. Cài xong, b
 
 - **Không cần làm hết**: đây là danh sách để chọn, không phải danh sách việc phải làm. Chọn một hai mục là đủ, phần còn lại khi cần thì quay lại tra. Nhiều người nói «nói thì dễ, làm mới khó», và nói vậy là đúng. Chính người viết cũng chưa làm được phần lớn các mục, viết ra để khi cần thì tìm được. Muốn chọn việc đỡ tốn công, xem gạch đầu dòng «Chỉ muốn xem việc đáng làm nhất» ở dưới.
 - **Muốn nhờ AI tra giúp**: kho có sẵn một skill ([skills/life-decision-guide](skills/life-decision-guide/)), cài được vào Claude Code và Codex. Cài xong, bạn hỏi thẳng «có nên ký bảo lãnh cho bạn vay tiền không», «mỗi ngày đi làm mất hai tiếng có đáng không». Skill tra các mục liên quan trong sách trước, rồi xếp câu trả lời theo cách tính của sách, và ghi rõ chương mấy, mục mấy. Không tìm thấy thì nói không tìm thấy, không tự bịa số. Cách cài xem [hướng dẫn trong thư mục đó](skills/life-decision-guide/README.md).
-- **Muốn nối sách vào bot, agent hoặc dịch vụ của mình**: có sẵn năm lối vào, đều miễn phí, không cần khoá. ① Máy chủ MCP [cam-nang-song-vn-mcp](mcp/README.md), chạy trên máy bạn, dùng được với Claude, Hermes và mọi agent hỗ trợ MCP. ② Toàn bộ dữ liệu dạng JSON ở [data/entries.json](https://meotomo.com/howtolivebetterinvietnam/data/entries.json), kèm [JSON Schema](https://meotomo.com/howtolivebetterinvietnam/data/entries.schema.json). ③ API tìm kiếm [`/api/search?q=…`](https://howtolivebetterinvietnam.vercel.app/api/search?q=bao%20hiem%20that%20nghiep) và `/api/entry?ref=<mã>` trên host howtolivebetterinvietnam.vercel.app, mô tả trong [openapi.json](https://meotomo.com/howtolivebetterinvietnam/openapi.json). ④ [llms.txt](https://meotomo.com/howtolivebetterinvietnam/llms.txt) và [llms-full.txt](https://meotomo.com/howtolivebetterinvietnam/llms-full.txt) cho mô hình ngôn ngữ đọc thẳng. ⑤ [RSS](https://meotomo.com/howtolivebetterinvietnam/feed.xml) báo mục mới và mục vừa sửa. Mỗi mục có một mã cố định 6 ký tự, không đổi khi số mục dồn, nên lưu mã này thay cho «chương mấy, mục mấy». Đường link cố định tới một mục có dạng `…/howtolivebetterinvietnam/#m-<mã>`.
-- **Muốn lọc theo điều kiện**: mở [trang tra cứu trực tuyến](https://meotomo.com/howtolivebetterinvietnam/). Bạn lọc được theo từ khoá, chương và mức bằng chứng. Bạn cũng lọc được theo ba loại chi phí: có tốn tiền không, mất bao nhiêu thời gian, có cần kiên trì không. Các điều kiện dùng chồng lên nhau được. Nội dung trên trang lấy thẳng từ các file trong thư mục book/, nên sách sửa thì trang cũng đổi theo.
+- **Muốn nối sách vào bot, agent hoặc dịch vụ của mình**: có máy chủ MCP trên npm, dữ liệu JSON, API, llms.txt và RSS, đều miễn phí, không cần khoá. Xem phần «Nối sách vào AI, bot và dịch vụ» ngay bên dưới.
+- **Muốn gửi ai đó đúng một mục**: trên trang tra cứu, bấm nút hình mắt xích ở góc phải mỗi thẻ. Trang chép sẵn một link cố định dạng `…/howtolivebetterinvietnam/#m-<mã>`, dán vào Zalo hay tin nhắn là được. Sách thêm hay bớt mục thì link vẫn mở đúng mục đó.- **Muốn lọc theo điều kiện**: mở [trang tra cứu trực tuyến](https://meotomo.com/howtolivebetterinvietnam/). Bạn lọc được theo từ khoá, chương và mức bằng chứng. Bạn cũng lọc được theo ba loại chi phí: có tốn tiền không, mất bao nhiêu thời gian, có cần kiên trì không. Các điều kiện dùng chồng lên nhau được. Nội dung trên trang lấy thẳng từ các file trong thư mục book/, nên sách sửa thì trang cũng đổi theo.
 - **Các mục trỏ sang nhau** (kiểu «xem Chương 8, mục 17 (giấy vay nợ)»): trên trang tra cứu, chỗ trỏ này có gạch chân nét đứt. Bấm vào thì trang hiện ngay tiêu đề và phần «Nói dễ hiểu» của mục được trỏ tới. Muốn chuyển hẳn sang mục đó thì bấm «Nhảy tới». Nếu mục đó đang bị bộ lọc ẩn, trang tự bỏ bộ lọc. Đọc thẳng trên GitHub thì không bấm được, nhưng sau mỗi chỗ trỏ đều có từ khoá trong ngoặc. Không chuyển sang vẫn biết đang nói mục nào.
 - **Muốn đọc theo thứ tự**: thứ tự các mục trong một chương không phản ánh hiệu quả cao hay thấp. Chương có nhiều mục thì đầu chương có phần chia nhóm theo chủ đề, bạn chọn nhóm cần đọc.
 - **Muốn đọc offline hoặc gửi cho người khác**: tải [một file HTML đọc offline](https://github.com/TranPhu1999/HowToLiveBetterInVietnam/releases/download/epub-latest/HowToLiveBetter.html). Cả cuốn sách, kèm chức năng tra cứu và lọc, nằm trong một file này. Bấm đúp là mở, không cần máy chủ, không cần mạng, gửi qua Zalo cũng được.
@@ -113,7 +119,7 @@ Mỗi lời khuyên trông như thế này (Chương 5, mục 4, chép nguyên v
 
 ```markdown
 ### 4. Không mua vé số
-<!-- 成本标签: 钱=0 时间=少 毅力=否 收益=中 口径=金钱 -->
+<!-- 成本标签: 钱=0 时间=少 毅力=否 收益=中 口径=金钱 id=tdvxtd -->
 - Chi phí: Không tốn tiền. Không mua là tiết kiệm.
 - Nói dễ hiểu: Với xổ số kiến thiết truyền thống, tổng giải thưởng tối đa chỉ bằng 50% tổng giá trị vé phát hành. Nghĩa là cứ 10.000 đồng tiền vé, lâu dài trung bình lấy lại nhiều nhất 5.000 đồng. Trúng giải lớn còn bị trừ thuế 10% trên phần vượt 20 triệu đồng.
 - Lợi ích: Thông tư 75/2013/TT-BTC (bản hợp nhất 2025), Điều 9 khoản 1, quy định tỷ lệ trả thưởng của xổ số truyền thống "tối đa là 50% trên tổng giá trị vé xổ số phát hành". Xổ số cào, bóc biết kết quả ngay tối đa 55%. Xổ số lô tô thủ công tối đa 60%. Tự tính: mỗi 10.000 đồng mua vé xổ số truyền thống, về lâu dài trung bình quay lại người chơi nhiều nhất 5.000 đồng, mất ít nhất một nửa. Nghị định 253/2026/NĐ-CP, Điều 58: tiền trúng thưởng chịu thuế 10% trên phần "vượt trên 20 triệu đồng", tính theo từng vé, từng lần quay (Việt Nam, quy định hiện hành).
@@ -122,7 +128,31 @@ Mỗi lời khuyên trông như thế này (Chương 5, mục 4, chép nguyên v
 - Ghi chú: Lâu dài chắc chắn lỗ là do luật định sẵn tỷ lệ trả thưởng, không liên quan đến may rủi. Muốn mua thì coi đó là tiền chơi, không coi là cách để dành tiền. Tỷ lệ trả thưởng của xổ số điện toán (Vietlott) theo văn bản riêng, chưa kiểm.
 ```
 
-Dòng chú thích `<!-- 成本标签: ... -->` không hiện trên GitHub. Trang tra cứu đọc dòng này để lọc theo chi phí, nên dòng này vẫn giữ cú pháp gốc.
+Dòng chú thích `<!-- 成本标签: ... -->` không hiện trên GitHub. Trang tra cứu đọc dòng này để lọc theo chi phí, nên dòng này vẫn giữ cú pháp gốc. Phần `id=tdvxtd` ở cuối là mã cố định của mục, giải thích ở phần dưới.
+
+## Nối sách vào AI, bot và dịch vụ
+
+Sách có năm lối vào cho máy đọc. Tất cả đều miễn phí, không cần đăng ký, không cần khoá API. Dữ liệu tự cập nhật mỗi lần sách được sửa.
+
+| Lối vào | Dùng khi | Địa chỉ |
+| --- | --- | --- |
+| Máy chủ MCP | Cho Claude, Cursor, Hermes hay agent khác tự tra sách khi trả lời | Gói npm [`cam-nang-song-vn-mcp`](https://www.npmjs.com/package/cam-nang-song-vn-mcp), hướng dẫn ở [mcp/README.md](mcp/README.md) |
+| Dữ liệu JSON | Muốn tải cả sách về tự xử lý | [data/entries.json](https://meotomo.com/howtolivebetterinvietnam/data/entries.json), cấu trúc ở [entries.schema.json](https://meotomo.com/howtolivebetterinvietnam/data/entries.schema.json) |
+| API tìm kiếm | Bot hay web của bạn gọi qua HTTP | [`/api/search?q=…`](https://howtolivebetterinvietnam.vercel.app/api/search?q=bao%20hiem%20that%20nghiep) và [`/api/entry?ref=<mã>`](https://howtolivebetterinvietnam.vercel.app/api/entry?ref=tdvxtd), mô tả ở [openapi.json](https://meotomo.com/howtolivebetterinvietnam/openapi.json) |
+| llms.txt | Đưa thẳng cho mô hình ngôn ngữ đọc | [llms.txt](https://meotomo.com/howtolivebetterinvietnam/llms.txt) (mục lục) và [llms-full.txt](https://meotomo.com/howtolivebetterinvietnam/llms-full.txt) (cả sách) |
+| RSS | Theo dõi mục mới và mục vừa sửa | [feed.xml](https://meotomo.com/howtolivebetterinvietnam/feed.xml) |
+
+Cách nhanh nhất là máy chủ MCP. Máy bạn cần Node.js 20 trở lên. Với Claude Code, chạy một lệnh:
+
+```bash
+claude mcp add cam-nang-song-vn -- npx -y cam-nang-song-vn-mcp
+```
+
+Máy chủ có năm công cụ: tìm mục theo từ khoá và bộ lọc, lấy một mục theo mã, xem danh sách chương, xem mục mới sửa, và tra nhanh khi gặp tình huống khẩn cấp. Công cụ khẩn cấp luôn đưa số khẩn cấp (115 cấp cứu, 113 công an, 114 cứu hoả, 111 bảo vệ trẻ em) lên trước, rồi mới đến các mục liên quan. Máy chủ chạy trên máy bạn và không gửi câu hỏi của bạn đi đâu. Cấu hình cho Claude Desktop, Cursor và Hermes xem [mcp/README.md](mcp/README.md).
+
+API phải gọi qua host `howtolivebetterinvietnam.vercel.app`. Gọi qua `meotomo.com` thì bị chuyển hướng rồi trả lỗi 404. Các file tĩnh (JSON, llms.txt, RSS) thì mở được ở cả hai host.
+
+**Mã cố định của mục.** Mỗi mục có một mã 6 ký tự, ví dụ `tdvxtd` là mục «Không mua vé số». Thêm hay bớt mục làm số thứ tự mục dồn đi, nhưng mã thì không đổi. Hai mục gộp làm một thì mã cũ vẫn trỏ tới mục mới. Muốn lưu, chia sẻ hay trích dẫn một mục, hãy dùng mã này thay cho «chương mấy, mục mấy». Mã có trong mọi lối vào ở bảng trên, và trong dòng chú thích dưới tiêu đề mục ở file `book/`. Link cố định tới một mục có dạng `https://meotomo.com/howtolivebetterinvietnam/#m-<mã>`, ví dụ [#m-tdvxtd](https://meotomo.com/howtolivebetterinvietnam/#m-tdvxtd).
 
 ## Tự chạy một bản
 
@@ -146,6 +176,12 @@ npm --prefix tools/epub run build          # EPUB
 node tools/offline/build.mjs               # một file HTML đọc offline
 node tools/pdf/build.mjs                   # PDF, cần thêm pandoc ≥ 3.1 và typst ≥ 0.13
 node tools/anki/build.mjs                  # bộ thẻ Anki, cần Node ≥ 22.13 (dùng node:sqlite có sẵn)
+```
+
+Dữ liệu cho AI (JSON, llms.txt, RSS, OpenAPI) do một script riêng tạo. Lệnh dưới đây ghi các file vào `public/`. Trên Vercel, lệnh này chạy tự động mỗi lần sách đổi.
+
+```bash
+node tools/agent/build.mjs public
 ```
 
 Các file tạo ra nằm trong `dist/`.

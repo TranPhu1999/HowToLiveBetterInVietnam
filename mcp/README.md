@@ -12,7 +12,7 @@ Cần Node.js 20 trở lên.
 npx -y cam-nang-song-vn-mcp
 ```
 
-Gói chưa lên npm thì cài từ file nén tạo trong kho:
+Gói có trên npm: [cam-nang-song-vn-mcp](https://www.npmjs.com/package/cam-nang-song-vn-mcp). Lệnh trên tự tải bản mới nhất. Muốn chạy bản đang sửa trong kho thì cài từ file nén:
 
 ```bash
 cd mcp && npm pack                     # tạo cam-nang-song-vn-mcp-<phiên bản>.tgz, kèm bản dữ liệu mới nhất

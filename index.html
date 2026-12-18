@@ -190,6 +190,13 @@ html.dark .switch .sun{display:none} html.dark .switch .moon{display:block}
 .card-h .idx{flex:none;min-width:26px;height:26px;margin-top:1px;padding:0 6px;border-radius:7px;background:var(--gray-soft);color:var(--t2);font-size:13px;font-weight:600;line-height:26px;text-align:center;font-variant-numeric:tabular-nums}
 .card-h .anchor{opacity:0;color:var(--brand-1);font-size:16px;line-height:28px;font-weight:500;transition:opacity .2s}
 .card:hover .anchor,.anchor:focus-visible{opacity:1}
+.copy-link{flex:none;display:inline-flex;align-items:center;gap:4px;height:28px;min-width:28px;justify-content:center;padding:0 6px;margin-right:-6px;border:0;border-radius:7px;background:none;color:var(--t2);font:inherit;font-size:12px;font-weight:600;line-height:28px;cursor:pointer;transition:background .2s,color .2s}
+.copy-link:hover,.copy-link:focus-visible{background:var(--gray-soft);color:var(--brand-1)}
+.copy-link svg{width:16px;height:16px;flex:none}
+.copy-link .lbl{display:none}
+.copy-link.done{color:var(--green-1)}
+.copy-link.done .lbl{display:inline}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
 .badge{display:inline-block;border-radius:10px;padding:0 10px;line-height:20px;font-size:12px;font-weight:600;white-space:nowrap;transform:translateY(0)}
 .badge.tip{background:var(--brand-soft);color:var(--brand-1)}
@@ -1057,6 +1064,36 @@ addEventListener('popstate', ev => {
   if (back) scrollToEl(back);
   else if (typeof st.xrefY === 'number') scrollTo({ top: st.xrefY });
 });
+// 卡片上的「复制链接」：复制 canonical 地址 + #m-<固定编号>，离线版和 vercel.app 上复制出来的也是公开地址
+const PERMA_BASE = document.querySelector('link[rel=canonical]')?.href || location.href.split('#')[0];
+const SR_LIVE = Object.assign(document.createElement('div'), { className: 'sr' });
+SR_LIVE.setAttribute('aria-live', 'polite');
+document.body.appendChild(SR_LIVE);
+function copyText(text){
+  if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text).then(() => true, () => copyFallback(text));
+  return Promise.resolve(copyFallback(text));
+}
+function copyFallback(text){
+  const ta = Object.assign(document.createElement('textarea'), { value: text, readOnly: true });
+  ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+  document.body.appendChild(ta); ta.select();
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch { ok = false; }
+  ta.remove();
+  return ok;
+}
+document.addEventListener('click', ev => {
+  const b = ev.target.closest?.('.copy-link');
+  if (!b) return;
+  const url = PERMA_BASE + '#' + b.dataset.hash;
+  copyText(url).then(ok => {
+    if (!ok) { window.prompt('Chép link này:', url); return; }
+    b.classList.add('done');
+    SR_LIVE.textContent = 'Đã chép link tới mục này';
+    clearTimeout(b._t);
+    b._t = setTimeout(() => { b.classList.remove('done'); SR_LIVE.textContent = ''; }, 1800);
+  });
+});
 document.addEventListener('click', ev => {
   const a = ev.target.closest?.('.xref');
   if (a){ showXref(a); return; }
@@ -1160,7 +1197,7 @@ function build(sections){
       const id = `e-${e.sec}-${e.n}`;
       const c = document.createElement('article'); c.className='card'; c.id = id;
       c.innerHTML = `
-        <div class="card-h"><span class="idx">${e.n}</span><h3 class="t"></h3><a class="anchor" href="#${id}" aria-label="Link tới mục này">#</a></div>
+        <div class="card-h"><span class="idx">${e.n}</span><h3 class="t"></h3><a class="anchor" href="#${id}" aria-label="Link tới mục này">#</a><button type="button" class="copy-link" data-hash="${e.id ? 'm-' + e.id : id}" title="Sao chép link cố định tới mục này" aria-label="Sao chép link tới mục này"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg><span class="lbl">Đã chép</span></button></div>
         <div class="badges"></div>
         <p class="human"></p>
         <div class="rows">
