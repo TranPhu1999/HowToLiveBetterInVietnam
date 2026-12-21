@@ -1,6 +1,6 @@
 {
   "name": "cam-nang-song-vn-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server tra cứu «Cẩm nang sống ở Việt Nam»: 770+ lời khuyên về sức khoẻ, tiền bạc, pháp luật, công việc, gia đình, có mức bằng chứng và nguồn",
   "type": "module",
   "bin": {
